@@ -5,7 +5,7 @@ const projects = [
         title: "Martyrs",
         category: "Painting",
         year: "2026",
-        size: "30%",
+        size: "60%",
        align: "center",
 
         image: "images/martyrs/Martyrs.jpg",
