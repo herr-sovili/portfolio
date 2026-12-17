@@ -41,6 +41,13 @@ function createGalleryItem(project, index) {
 
     image.src = project.image;
     image.style.width = project.size || "100%";
+    if (project.align === "center") {
+    image.style.marginInline = "auto";
+}
+
+if (project.align === "right") {
+    image.style.marginLeft = "auto";
+}
     image.alt = project.title;
     image.loading = index < 2 ? "eager" : "lazy";
     image.decoding = "async";
