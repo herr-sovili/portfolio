@@ -9,10 +9,28 @@
 
 const projects = [
     {
-        id: "project-01",
-        title: "Project 01",
+       
+    {
+        id: "martyrs",
+        title: "Martyrs",
         category: "Painting",
-        image: "https://picsum.photos/seed/art01/1000/1300"
+        year: "2026",
+
+        image: "images/martyrs/Flötenspieler heller.jpg",
+
+        images: [
+            "images/martyrs/Flötenspieler heller.jpg",
+            "images/martyrs/MartyrsCloseUp.jpg",
+            "images/martyrs/MartyrsMockup.jpg"
+        ],
+
+        details: "2026\n150 × 100 × 4 cm",
+
+        description: "Hovering somewhere between a still life, a ritual, and an absurd theatrical performance, *Martyrs* depicts two flute players emerging from flower-filled vases, their legs transformed into the legs of a table. As they continue playing, the thorns of the roses pierce their skin, drawing blood. Yet the music never stops.Blending beauty with cruelty, humor with suffering, the painting explores the uneasy relationship between devotion, sacrifice, and endurance. It leaves open whether the musicians are prisoners of their performance or willing participants in their own martyrdom.",
+
+        autoplay: true
+    },
+
     },
     {
         id: "project-02",
@@ -184,6 +202,8 @@ document.addEventListener("DOMContentLoaded", () => {
 // TEMPORARY PROJECT CONTENT
 
 projects.forEach((project) => {
+        
+    if (project.images?.length) return;
 
     project.year = "2026";
 
