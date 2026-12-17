@@ -159,7 +159,7 @@ function buildGallery() {
 
     if (!gallery) return;
 
-    const shuffled = shuffleProjects(projects);
+    const shuffled = [...projects];
 
     const sectionSize = 6;
 
