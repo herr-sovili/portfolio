@@ -14,7 +14,7 @@ const projects = [
         title: "Martyrs",
         category: "Painting",
         year: "2026",
-        size: "70%",
+        size: "30%",
 
         image: "images/martyrs/Martyrs.jpg",
 
