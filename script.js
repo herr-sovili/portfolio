@@ -15,10 +15,10 @@ const projects = [
         category: "Painting",
         year: "2026",
 
-        image: "images/martyrs/Flötenspieler heller.jpg",
+        image: "images/martyrs/Martyrs.jpg",
 
         images: [
-            "images/martyrs/Flötenspieler heller.jpg",
+            "images/martyrs/Martyrs.jpg",
             "images/martyrs/MartyrsCloseUp.jpg",
             "images/martyrs/MartyrsMockup.jpg"
         ],
