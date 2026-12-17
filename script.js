@@ -14,6 +14,7 @@ const projects = [
         title: "Martyrs",
         category: "Painting",
         year: "2026",
+        size: "70%",
 
         image: "images/martyrs/Martyrs.jpg",
 
@@ -134,6 +135,7 @@ function createGalleryItem(project, index) {
     const image = document.createElement("img");
 
     image.src = project.image;
+    image.style.width = project.size || "100%";
     image.alt = project.title;
     image.loading = index < 2 ? "eager" : "lazy";
     image.decoding = "async";
