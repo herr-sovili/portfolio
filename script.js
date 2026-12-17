@@ -175,3 +175,567 @@ document.addEventListener("DOMContentLoaded", () => {
     buildGallery();
 
 });
+
+// =========================================
+// INDIVIDUAL PROJECT PAGES
+// =========================================
+
+
+// TEMPORARY PROJECT CONTENT
+
+projects.forEach((project) => {
+
+    project.year = "2026";
+
+    project.details =
+        "2026\nMaterials and dimensions\nAdditional project information";
+
+    project.description =
+        "This is a temporary project description. " +
+        "The final text will introduce the artwork, its concept, " +
+        "context and creative process.\n\n" +
+        "Additional information can be added here without " +
+        "affecting the position of the image gallery.";
+
+    project.images = [
+        project.image,
+        `https://picsum.photos/seed/${project.id}-detail/1000/1200`,
+        `https://picsum.photos/seed/${project.id}-view/1400/900`
+    ];
+
+    project.autoplay = true;
+
+});
+
+
+// PROJECT PAGE SETTINGS
+
+const projectSettings = {
+    carouselSpeed: 6000,
+    homeLabel: "← Back to home",
+    nextLabel: "Next project →"
+};
+
+
+// LOAD SELECTED PROJECT
+
+function buildProjectPage() {
+
+    const page = document.getElementById("project-page");
+
+    if (!page) return;
+
+    const params = new URLSearchParams(window.location.search);
+    const projectId = params.get("id");
+
+    const project = projects.find(
+        item => item.id === projectId
+    );
+
+    if (!project) {
+
+        document.getElementById("project-title").textContent =
+            "Project not found";
+
+        return;
+
+    }
+
+    document.title = `${project.title} — Igor Sovilj`;
+
+    document.getElementById("project-category").textContent =
+        project.category;
+
+    document.getElementById("project-title").textContent =
+        project.title;
+
+    document.getElementById("project-details").textContent =
+        project.details || project.year || "";
+
+    document.getElementById("project-description").textContent =
+        project.description || "";
+
+
+    // BOTTOM NAVIGATION
+
+    const currentIndex = projects.indexOf(project);
+
+    const nextProject =
+        projects[(currentIndex + 1) % projects.length];
+
+    const nextLink = document.getElementById("next-project");
+
+    nextLink.href =
+        `project.html?id=${encodeURIComponent(nextProject.id)}`;
+
+    nextLink.textContent = projectSettings.nextLabel;
+
+    document.querySelector(
+        ".project-navigation a:first-child"
+    ).textContent = projectSettings.homeLabel;
+
+
+    // BUILD IMAGE CAROUSEL
+
+    buildCarousel(project);
+
+}
+
+
+// IMAGE CAROUSEL
+
+function buildCarousel(project) {
+
+    const gallery = document.getElementById("project-images");
+
+    const images = project.images?.length
+        ? project.images
+        : [project.image];
+
+    const stage = document.createElement("div");
+    stage.className = "carousel-stage";
+
+    gallery.appendChild(stage);
+
+    let current = 0;
+    let timer = null;
+    let hovered = false;
+    let focused = false;
+    let lightboxOpen = false;
+
+    const reducedMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+    ).matches;
+
+    let playing =
+        project.autoplay !== false && !reducedMotion;
+
+    const slides = [];
+    const dots = [];
+
+    let playButton = null;
+
+
+    // CREATE IMAGES
+
+    images.forEach((source, index) => {
+
+        const image = document.createElement("img");
+
+        image.src = source;
+        image.alt = `${project.title} — Image ${index + 1}`;
+
+        image.classList.toggle("active", index === 0);
+
+        image.tabIndex = index === 0 ? 0 : -1;
+
+        image.setAttribute(
+            "aria-hidden",
+            String(index !== 0)
+        );
+
+        image.addEventListener("click", () => {
+            openLightbox(source, image.alt, image);
+        });
+
+        image.addEventListener("keydown", event => {
+
+            if (event.key === "Enter" || event.key === " ") {
+
+                event.preventDefault();
+
+                openLightbox(source, image.alt, image);
+
+            }
+
+        });
+
+        stage.appendChild(image);
+        slides.push(image);
+
+    });
+
+
+    // SWITCH IMAGE
+
+    function showSlide(index) {
+
+        current =
+            (index + images.length) % images.length;
+
+        slides.forEach((slide, i) => {
+
+            slide.classList.toggle("active", i === current);
+
+            slide.tabIndex = i === current ? 0 : -1;
+
+            slide.setAttribute(
+                "aria-hidden",
+                String(i !== current)
+            );
+
+        });
+
+        dots.forEach((dot, i) => {
+
+            dot.classList.toggle("active", i === current);
+
+            dot.setAttribute(
+                "aria-pressed",
+                String(i === current)
+            );
+
+        });
+
+    }
+
+
+    // AUTOMATIC PLAYBACK
+
+    function stopAutoplay() {
+
+        clearInterval(timer);
+        timer = null;
+
+    }
+
+    function startAutoplay() {
+
+        stopAutoplay();
+
+        if (
+            images.length < 2 ||
+            !playing ||
+            hovered ||
+            focused ||
+            lightboxOpen ||
+            document.hidden
+        ) return;
+
+        timer = setInterval(() => {
+
+            showSlide(current + 1);
+
+        }, projectSettings.carouselSpeed);
+
+    }
+
+    function navigate(index) {
+
+        showSlide(index);
+        startAutoplay();
+
+    }
+
+
+    // FULLSCREEN IMAGE VIEWER
+
+    function openLightbox(source, alt, trigger) {
+
+        lightboxOpen = true;
+        stopAutoplay();
+
+        const overlay = document.createElement("div");
+
+        overlay.className = "image-lightbox";
+
+        overlay.setAttribute("role", "dialog");
+        overlay.setAttribute("aria-modal", "true");
+        overlay.setAttribute("aria-label", alt);
+
+        const image = document.createElement("img");
+
+        image.src = source;
+        image.alt = alt;
+
+        const close = document.createElement("button");
+
+        close.className = "lightbox-close";
+        close.textContent = "×";
+        close.setAttribute("aria-label", "Close image");
+
+        const previousOverflow = document.body.style.overflow;
+
+        function closeLightbox() {
+
+            overlay.remove();
+
+            document.body.style.overflow = previousOverflow;
+
+            document.removeEventListener(
+                "keydown", handleEscape
+            );
+
+            lightboxOpen = false;
+
+            trigger.focus();
+
+            startAutoplay();
+
+        }
+
+        function handleEscape(event) {
+
+            if (event.key === "Escape") {
+
+                closeLightbox();
+
+            }
+
+            if (event.key === "Tab") {
+
+                event.preventDefault();
+                close.focus();
+
+            }
+
+        }
+
+        close.addEventListener("click", closeLightbox);
+
+        overlay.addEventListener("click", event => {
+
+            if (event.target !== close) {
+
+                closeLightbox();
+
+            }
+
+        });
+
+        overlay.appendChild(image);
+        overlay.appendChild(close);
+
+        document.body.appendChild(overlay);
+
+        document.body.style.overflow = "hidden";
+
+        document.addEventListener(
+            "keydown", handleEscape
+        );
+
+        close.focus();
+
+    }
+
+
+    // SINGLE IMAGE: NO CAROUSEL CONTROLS
+
+    if (images.length < 2) return;
+
+
+    // PREVIOUS AND NEXT ARROWS
+
+    const previous = document.createElement("button");
+
+    previous.className = "carousel-arrow carousel-prev";
+    previous.textContent = "‹";
+
+    previous.setAttribute("aria-label", "Previous image");
+
+    previous.addEventListener("click", () => {
+
+        navigate(current - 1);
+
+    });
+
+    const next = document.createElement("button");
+
+    next.className = "carousel-arrow carousel-next";
+    next.textContent = "›";
+
+    next.setAttribute("aria-label", "Next image");
+
+    next.addEventListener("click", () => {
+
+        navigate(current + 1);
+
+    });
+
+    stage.appendChild(previous);
+    stage.appendChild(next);
+
+
+    // IMAGE INDICATORS
+
+    const indicators = document.createElement("div");
+
+    indicators.className = "carousel-dots";
+
+    images.forEach((_, index) => {
+
+        const dot = document.createElement("button");
+
+        dot.className = "carousel-dot";
+
+        dot.classList.toggle("active", index === 0);
+
+        dot.setAttribute(
+            "aria-label",
+            `Show image ${index + 1}`
+        );
+
+        dot.setAttribute(
+            "aria-pressed",
+            String(index === 0)
+        );
+
+        dot.addEventListener("click", () => {
+
+            navigate(index);
+
+        });
+
+        indicators.appendChild(dot);
+        dots.push(dot);
+
+    });
+
+
+    // PLAY AND PAUSE BUTTON
+
+    playButton = document.createElement("button");
+
+    playButton.className = "carousel-play";
+
+    function updatePlayButton() {
+
+        playButton.textContent = playing ? "Ⅱ" : "▶";
+
+        playButton.setAttribute(
+            "aria-label",
+            playing ? "Pause slideshow" : "Play slideshow"
+        );
+
+    }
+
+    playButton.addEventListener("click", () => {
+
+        playing = !playing;
+
+        updatePlayButton();
+        startAutoplay();
+
+    });
+
+    updatePlayButton();
+
+    indicators.appendChild(playButton);
+
+    gallery.appendChild(indicators);
+
+
+    // PAUSE WHEN EXAMINING AN IMAGE
+
+    gallery.addEventListener("mouseenter", () => {
+
+        hovered = true;
+        stopAutoplay();
+
+    });
+
+    gallery.addEventListener("mouseleave", () => {
+
+        hovered = false;
+        startAutoplay();
+
+    });
+
+    gallery.addEventListener("focusin", () => {
+
+        focused = true;
+        stopAutoplay();
+
+    });
+
+    gallery.addEventListener("focusout", event => {
+
+        if (!gallery.contains(event.relatedTarget)) {
+
+            focused = false;
+            startAutoplay();
+
+        }
+
+    });
+
+
+    // KEYBOARD NAVIGATION
+
+    gallery.addEventListener("keydown", event => {
+
+        if (lightboxOpen) return;
+
+        if (event.key === "ArrowLeft") {
+
+            event.preventDefault();
+            navigate(current - 1);
+
+        }
+
+        if (event.key === "ArrowRight") {
+
+            event.preventDefault();
+            navigate(current + 1);
+
+        }
+
+    });
+
+
+    // MOBILE SWIPE NAVIGATION
+
+    let touchStartX = 0;
+    let touchStartY = 0;
+
+    stage.addEventListener("touchstart", event => {
+
+        touchStartX = event.changedTouches[0].screenX;
+        touchStartY = event.changedTouches[0].screenY;
+
+    }, { passive: true });
+
+    stage.addEventListener("touchend", event => {
+
+        const differenceX =
+            touchStartX - event.changedTouches[0].screenX;
+
+        const differenceY =
+            touchStartY - event.changedTouches[0].screenY;
+
+        if (
+            Math.abs(differenceX) > 50 &&
+            Math.abs(differenceX) > Math.abs(differenceY)
+        ) {
+
+            navigate(current + (differenceX > 0 ? 1 : -1));
+
+        }
+
+    }, { passive: true });
+
+
+    // PAUSE WHEN BROWSER TAB IS INACTIVE
+
+    document.addEventListener("visibilitychange", () => {
+
+        startAutoplay();
+
+    });
+
+
+    // START CAROUSEL
+
+    startAutoplay();
+
+}
+
+
+// INITIALIZE PROJECT PAGE
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    buildProjectPage();
+
+});
+
