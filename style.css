@@ -606,4 +606,16 @@ body:has(#project-page) .site-footer {
     }
 
 }
+@media (min-width: 601px) {
+    .gallery-item.position-left {
+        grid-column: 1 / span 6;
+    }
 
+    .gallery-item.position-center {
+        grid-column: 4 / span 6;
+    }
+
+    .gallery-item.position-right {
+        grid-column: 7 / span 6;
+    }
+}
