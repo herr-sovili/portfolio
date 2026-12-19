@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Index — Igor Sovilj</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="projects.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <a class="site-name" href="./">Igor Sovilj</a>
+
+        <nav class="navigation">
+            <a href="index-of-work.html">Index</a>
+            <a href="archive.html">Archive</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main id="work-index">
+
+        <section id="category-list"
+                 aria-label="Project categories">
+        </section>
+
+        <section id="category-preview"
+                 aria-hidden="true">
+
+            <svg id="preview-eye"
+                 viewBox="0 0 900 480"
+                 xmlns="http://www.w3.org/2000/svg">
+
+                <defs>
+                    <clipPath id="eye-clip">
+                        <path id="eye-shape"
+                              d="M 0 240
+                                 C 180 240, 720 240, 900 240
+                                 C 720 240, 180 240, 0 240 Z"/>
+                    </clipPath>
+                </defs>
+
+                <image id="eye-image"
+                       x="0"
+                       y="0"
+                       width="900"
+                       height="480"
+                       preserveAspectRatio="xMidYMid slice"
+                       clip-path="url(#eye-clip)"/>
+
+            </svg>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
