@@ -47,6 +47,34 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
     {
         id: "project-05",
         title: "Project 05",
+        layout: "editorial",
+
+content: [
+    {
+        type: "image",
+        src: "https://picsum.photos/seed/test01/1400/800",
+    },
+    {
+        type: "row",
+        images: [
+            "https://picsum.photos/seed/test02/800/800",
+            "https://picsum.photos/seed/test03/800/800",
+        ],
+    },
+    {
+        type: "text",
+        heading: "The creative process",
+        text: `This is an additional text block.
+
+I can place text anywhere between my images.`,
+    },
+    {
+        type: "image",
+        src: "https://picsum.photos/seed/test04/1400/900",
+        size: "70%",
+        align: "center",
+    },
+],
         category: "Drawing",
         image: "https://picsum.photos/seed/drawing05/800/1200",
        size: "80%",
