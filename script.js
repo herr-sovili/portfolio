@@ -1012,8 +1012,6 @@ document.addEventListener("DOMContentLoaded", buildArchive);
 
 function buildCustomCursor() {
 
-    if (document.body.classList.contains("archive-page")) return;
-
     if (!window.matchMedia(
         "(hover: hover) and (pointer: fine)"
     ).matches) return;
