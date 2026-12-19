@@ -1170,3 +1170,20 @@ body:has(#homepage) {
 body.archive-page {
     font-family: var(--font-mono);
 }
+/* SECONDARY BACKGROUND COLOUR */
+
+:root {
+    --secondary-background: #efeee8;
+}
+
+/* FOOTER BACKGROUND */
+
+.site-footer {
+    background-color: var(--secondary-background);
+}
+
+/* CAROUSEL BACKGROUND */
+
+.carousel-stage {
+    background-color: var(--secondary-background);
+}
