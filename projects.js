@@ -111,6 +111,7 @@ I can place text anywhere between my images.`,
         id: "project-10",
         title: "Project 10",
         category: "Other Projects",
+        year: "2025",
         image: "https://picsum.photos/seed/other10/1400/800"
     },
     {
