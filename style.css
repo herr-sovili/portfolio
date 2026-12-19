@@ -132,7 +132,7 @@ img {
 }
 
 .gallery-item:nth-child(6n + 3) {
-    grid-column: 7 / span 6;
+    grid-column: 4 / span 6;
 }
 
 .gallery-item:nth-child(6n + 4) {
