@@ -1273,3 +1273,14 @@ body.archive-page {
 .gallery-item .gallery-caption {
     pointer-events: auto;
 }
+
+/* MINIMAL CAROUSEL CONTROLS */
+
+.carousel-dot,
+.carousel-arrow {
+    display: none;
+}
+
+.carousel-stage img.active {
+    cursor: pointer;
+}
