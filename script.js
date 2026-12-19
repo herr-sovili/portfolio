@@ -79,7 +79,15 @@ function buildGallery() {
 
     if (!gallery) return;
 
-    const shuffled = [...projects];
+    const selectedCategory =
+    new URLSearchParams(window.location.search).get("category");
+
+const shuffled = selectedCategory
+    ? projects.filter((project) =>
+        project.type !== "decoration" &&
+        getProjectCategories(project).includes(selectedCategory)
+    )
+    : [...projects];
 
     const sectionSize = 6;
 
