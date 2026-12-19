@@ -1242,3 +1242,23 @@ body.archive-page {
         display: flex;
     }
 }
+/* PROJECT NAVIGATION TYPOGRAPHY */
+
+.project-navigation {
+    font-family: var(--font-body);
+    font-size: 24px;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.project-navigation a {
+    transition: color 0.2s ease;
+}
+
+@media (max-width: 768px) {
+    .project-navigation {
+        font-size: 13px;
+        letter-spacing: 1px;
+    }
+}
