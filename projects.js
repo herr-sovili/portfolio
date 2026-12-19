@@ -35,13 +35,15 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
     {
         id: "project-03",
         title: "Project 03",
-        category: "Illustration",
+        category: "Drawing",
+       visibility: "archive",
         image: "https://picsum.photos/seed/illustration03/900/900"
     },
     {
         id: "project-04",
         title: "Project 04",
         category: "Packaging",
+        visibility: "portfolio",
         image: "https://picsum.photos/seed/packaging04/1200/900"
     },
     {
