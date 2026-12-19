@@ -85,9 +85,14 @@ function buildGallery() {
 const shuffled = selectedCategory
     ? projects.filter((project) =>
         project.type !== "decoration" &&
+        project.visibility !== "archive" &&
         getProjectCategories(project).includes(selectedCategory)
     )
-    : [...projects];
+    : projects.filter((project) =>
+        project.type === "decoration" ||
+        !project.visibility ||
+        project.visibility === "featured"
+    );
 
     const sectionSize = 6;
 
