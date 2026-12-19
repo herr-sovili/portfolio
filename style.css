@@ -619,3 +619,45 @@ body:has(#project-page) .site-footer {
         grid-column: 7 / span 6;
     }
 }
+/* EDITORIAL PROJECT LAYOUT */
+
+body:has(#project-page.layout-editorial) {
+    height: auto;
+    min-height: 100dvh;
+    overflow: visible;
+}
+
+#project-page.layout-editorial {
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+}
+
+.layout-editorial .project-intro {
+    order: 1;
+    overflow: visible;
+    padding: 0;
+    max-width: 800px;
+}
+
+.layout-editorial #project-description {
+    max-width: 800px;
+}
+
+.layout-editorial #project-images {
+    order: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    width: 100%;
+}
+
+.layout-editorial #project-images img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.layout-editorial .project-navigation {
+    order: 3;
+}
