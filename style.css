@@ -1147,6 +1147,7 @@ body:has(#homepage) {
     font-size: var(--caption-size);
     font-weight: var(--caption-weight);
     text-transform: uppercase;
+    letter-spacing: 2px;
 }
 
 #project-title,
