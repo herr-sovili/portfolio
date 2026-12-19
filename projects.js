@@ -47,7 +47,7 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
         id: "project-05",
         title: "Project 05",
         category: "Drawing",
-        image: "https://picsum.photos/seed/drawing05/800/1200"
+        image: "https://picsum.photos/seed/drawing05/800/1200",
        size: "80%",
        position: "center",
        align: "center",
