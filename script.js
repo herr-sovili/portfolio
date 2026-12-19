@@ -885,3 +885,121 @@ function buildWorkIndex() {
 }
 
 document.addEventListener("DOMContentLoaded", buildWorkIndex);
+
+
+// ARCHIVE — AUTOMATIC PROJECT REGISTER
+
+function buildArchive() {
+    const records = document.getElementById("archive-records");
+    const count = document.getElementById("archive-count");
+
+    if (!records || !count) return;
+
+    const archiveProjects = projects
+        .filter(project => project.type !== "decoration")
+        .sort((a, b) => (parseInt(b.year) || 0) - (parseInt(a.year) || 0));
+
+    let currentYear = null;
+
+    archiveProjects.forEach((project, index) => {
+
+        const year = project.year || "Undated";
+        const number = String(archiveProjects.length - index).padStart(3, "0");
+        const url = `project.html?id=${encodeURIComponent(project.id)}`;
+
+        // YEAR SEPARATOR
+
+        if (year !== currentYear) {
+            const yearRow = document.createElement("tr");
+            yearRow.className = "archive-year";
+
+            const yearCell = document.createElement("td");
+            yearCell.colSpan = 7;
+            yearCell.textContent = year;
+
+            yearRow.appendChild(yearCell);
+            records.appendChild(yearRow);
+
+            currentYear = year;
+        }
+
+        // PROJECT RECORD
+
+        const row = document.createElement("tr");
+        row.className = "archive-record";
+
+        function addCell(text, className) {
+            const cell = document.createElement("td");
+            cell.className = className;
+            cell.textContent = text;
+            row.appendChild(cell);
+            return cell;
+        }
+
+        // NUMBER
+
+        addCell(number, "archive-number");
+
+        // THUMBNAIL
+
+        const previewCell = addCell("", "archive-preview");
+        const previewLink = document.createElement("a");
+        previewLink.href = url;
+
+        const image = document.createElement("img");
+        image.src = project.thumbnail || project.image;
+        image.alt = project.title;
+        image.loading = "lazy";
+
+        previewLink.appendChild(image);
+        previewCell.appendChild(previewLink);
+
+        // YEAR
+
+        addCell(year, "archive-date");
+
+        // TITLE
+
+        const titleCell = addCell("", "archive-title");
+        const titleLink = document.createElement("a");
+
+        titleLink.href = url;
+        titleLink.textContent = project.title;
+        titleCell.appendChild(titleLink);
+
+        // MEDIUM
+
+        addCell(
+            project.medium || project.category || "—",
+            "archive-medium"
+        );
+
+        // SHORT DESCRIPTION
+
+        const description = project.description || "";
+
+        const intro = project.intro || (
+            description.length > 120
+                ? description.slice(0, 120).trim() + "…"
+                : description
+        );
+
+        addCell(intro || "—", "archive-description");
+
+        // REFERENCE LINK
+
+        const referenceCell = addCell("", "archive-reference");
+        const referenceLink = document.createElement("a");
+
+        referenceLink.href = url;
+        referenceLink.textContent = "View ↗";
+
+        referenceCell.appendChild(referenceLink);
+        records.appendChild(row);
+    });
+
+    count.textContent =
+        String(archiveProjects.length).padStart(3, "0") + " records";
+}
+
+document.addEventListener("DOMContentLoaded", buildArchive);
