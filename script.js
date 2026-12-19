@@ -228,6 +228,59 @@ function buildProjectPage() {
         ? project.images
         : [project.image];
 
+    if (project.content?.length) {
+
+    project.content.forEach((block) => {
+
+        const element = document.createElement("div");
+        element.className = "editorial-block";
+
+        element.style.width = block.size || "100%";
+        element.style.alignSelf = {
+            left: "flex-start",
+            center: "center",
+            right: "flex-end"
+        }[block.align] || "center";
+
+        if (block.type === "image") {
+            const image = document.createElement("img");
+            image.src = block.src;
+            image.alt = block.alt || project.title;
+            image.loading = "lazy";
+            element.appendChild(image);
+        }
+
+        if (block.type === "row") {
+            element.classList.add("editorial-row");
+
+            block.images.forEach((src, index) => {
+                const image = document.createElement("img");
+                image.src = src;
+                image.alt = project.title;
+                image.loading = "lazy";
+                image.style.flex = block.widths?.[index] || 1;
+                element.appendChild(image);
+            });
+        }
+
+        if (block.type === "text") {
+            element.classList.add("editorial-text");
+
+            if (block.heading) {
+                const heading = document.createElement("h2");
+                heading.textContent = block.heading;
+                element.appendChild(heading);
+            }
+
+            const text = document.createElement("p");
+            text.textContent = block.text;
+            element.appendChild(text);
+        }
+
+        container.appendChild(element);
+    });
+
+} else {
     images.forEach((src) => {
         const image = document.createElement("img");
         image.src = src;
@@ -235,6 +288,8 @@ function buildProjectPage() {
         image.loading = "lazy";
         container.appendChild(image);
     });
+
+}
 } else {
     buildCarousel(project);
 }
