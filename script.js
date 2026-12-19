@@ -1045,7 +1045,15 @@ function buildCustomCursor() {
             Boolean(clickable)
         );
 
-        cursor.textContent = clickable ? "↗" : "";
+        const carouselImage = event.target.closest(
+    ".carousel-stage img.active"
+);
+
+cursor.textContent = carouselImage
+    ? "→"
+    : clickable
+        ? "↗"
+        : "";
 
     });
 
