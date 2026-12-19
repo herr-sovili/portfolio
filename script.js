@@ -35,6 +35,9 @@ function createGalleryItem(project, index) {
     const link = document.createElement("a");
 
     link.className = "gallery-item";
+    if (project.position) {
+    link.classList.add("position-" + project.position);
+}
     link.href = `project.html?id=${encodeURIComponent(project.id)}`;
 
     const image = document.createElement("img");
