@@ -55,10 +55,13 @@ if (project.align === "right") {
     image.loading = index < 2 ? "eager" : "lazy";
     image.decoding = "async";
 
-    const caption = document.createElement("div");
+  const caption = document.createElement("div");
+caption.className = "gallery-caption";
+caption.textContent = project.title;
 
-    caption.className = "gallery-caption";
-    caption.textContent = project.title;
+caption.style.width = image.style.width;
+caption.style.marginInline = image.style.marginInline;
+caption.style.marginLeft = image.style.marginLeft;
 
     link.appendChild(image);
     link.appendChild(caption);
