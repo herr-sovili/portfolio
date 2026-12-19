@@ -363,20 +363,16 @@ function buildCarousel(project) {
         );
 
         image.addEventListener("click", () => {
-            openLightbox(source, image.alt, image);
-        });
+    navigate(current + 1);
+});
 
         image.addEventListener("keydown", event => {
-
-            if (event.key === "Enter" || event.key === " ") {
-
-                event.preventDefault();
-
-                openLightbox(source, image.alt, image);
-
-            }
-
-        });
+    if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        navigate(current + 1);
+        slides[current].focus();
+    }
+});
 
         stage.appendChild(image);
         slides.push(image);
