@@ -833,3 +833,211 @@ body:has(#work-index) .site-header {
         display: none;
     }
 }
+
+
+
+/* ARCHIVE — DESIGN SETTINGS */
+
+:root {
+    --archive-background: #efeee8;
+    --archive-text: #252525;
+    --archive-line: #cccac2;
+    --archive-strong-line: #77776e;
+    --archive-hover: #e5e4dc;
+
+    --archive-font-size: 13px;
+    --archive-year-size: 38px;
+    --archive-thumbnail-width: 100px;
+    --archive-thumbnail-height: 80px;
+    --archive-row-padding: 16px;
+    --archive-mono: "Courier New", monospace;
+}
+
+
+/* ARCHIVE — PAGE LAYOUT */
+
+body.archive-page {
+    background: var(--archive-background);
+    color: var(--archive-text);
+}
+
+#archive {
+    padding: 40px var(--page-margin) 80px;
+}
+
+.archive-heading {
+    margin-bottom: 45px;
+}
+
+.archive-heading h1 {
+    font-size: 48px;
+    font-weight: 400;
+    letter-spacing: -2px;
+    margin: 0 0 12px;
+}
+
+.archive-heading p {
+    font-family: var(--archive-mono);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+
+/* ARCHIVE — TABLE */
+
+.archive-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+#archive-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    font-size: var(--archive-font-size);
+    text-align: left;
+}
+
+#archive-table th {
+    font-family: var(--archive-mono);
+    font-size: 11px;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 14px 12px;
+    border-top: 1px solid var(--archive-strong-line);
+    border-bottom: 1px solid var(--archive-strong-line);
+    background: var(--archive-background);
+}
+
+#archive-table td {
+    padding: var(--archive-row-padding) 12px;
+    vertical-align: middle;
+}
+
+.archive-record td {
+    border-bottom: 1px solid var(--archive-line);
+    transition: background 0.2s ease;
+}
+
+.archive-record:hover td {
+    background: var(--archive-hover);
+}
+
+
+/* ARCHIVE — YEAR SEPARATORS */
+
+#archive-table .archive-year td {
+    font-size: var(--archive-year-size);
+    font-weight: 400;
+    letter-spacing: -1.5px;
+    padding: 45px 12px 12px;
+    border-bottom: 1px solid var(--archive-strong-line);
+}
+
+
+/* ARCHIVE — INDIVIDUAL COLUMNS */
+
+.archive-number {
+    width: 5%;
+    font-family: var(--archive-mono);
+    color: #77776e;
+}
+
+.archive-preview {
+    width: 12%;
+}
+
+.archive-preview a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: var(--archive-thumbnail-width);
+    height: var(--archive-thumbnail-height);
+}
+
+.archive-preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.archive-date {
+    width: 7%;
+    font-family: var(--archive-mono);
+}
+
+.archive-title {
+    width: 20%;
+    font-size: 15px;
+}
+
+.archive-medium {
+    width: 16%;
+}
+
+.archive-description {
+    width: 30%;
+    line-height: 1.6;
+}
+
+.archive-reference {
+    width: 10%;
+    white-space: nowrap;
+    font-family: var(--archive-mono);
+}
+
+.archive-reference a {
+    color: var(--accent);
+}
+
+.archive-title a:hover {
+    color: var(--accent);
+}
+
+.archive-reference a:hover {
+    text-decoration: underline;
+}
+
+
+/* ARCHIVE — END OF REGISTER */
+
+.archive-end {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid var(--archive-strong-line);
+    padding-top: 16px;
+    margin-top: 35px;
+    font-family: var(--archive-mono);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+
+/* ARCHIVE — MOBILE */
+
+@media (max-width: 768px) {
+
+    #archive {
+        padding-top: 25px;
+    }
+
+    .archive-heading h1 {
+        font-size: 36px;
+    }
+
+    #archive-table {
+        min-width: 800px;
+    }
+
+    :root {
+        --archive-thumbnail-width: 75px;
+        --archive-thumbnail-height: 65px;
+        --archive-year-size: 30px;
+        --archive-row-padding: 12px;
+    }
+
+}
