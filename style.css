@@ -1140,6 +1140,8 @@ body:has(#homepage) {
     font-family: var(--font-body);
     font-size: var(--navigation-size);
     font-weight: var(--navigation-weight);
+    text-transform: uppercase;
+    letter-spacing: 2px;
 }
 
 .gallery-caption {
