@@ -1187,3 +1187,9 @@ body.archive-page {
 .carousel-stage {
     background-color: var(--secondary-background);
 }
+
+/* HIDE CAROUSEL ARROWS */
+
+.carousel-arrow {
+    display: none;
+}
