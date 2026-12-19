@@ -28,6 +28,7 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
     {
         id: "project-02",
         title: "Project 02",
+        layout: "editorial",
         category: "Graphic Design",
         image: "https://picsum.photos/seed/design02/1200/800"
     },
