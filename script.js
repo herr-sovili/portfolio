@@ -754,3 +754,126 @@ document.addEventListener("DOMContentLoaded", () => {
 
 });
 
+
+// CATEGORY INDEX
+
+function getProjectCategories(project) {
+    return [
+        ...new Set([
+            project.category,
+            ...(project.tags || [])
+        ].filter(Boolean))
+    ];
+}
+
+function buildWorkIndex() {
+    const list = document.getElementById("category-list");
+    const eyeShape = document.getElementById("eye-shape");
+    const eyeImage = document.getElementById("eye-image");
+
+    if (!list || !eyeShape || !eyeImage) return;
+
+    const categories = new Map();
+
+    projects.forEach((project) => {
+        if (project.type === "decoration") return;
+
+        getProjectCategories(project).forEach((category) => {
+            if (!categories.has(category)) {
+                categories.set(category, project);
+            }
+        });
+    });
+
+    let openness = 0;
+    let animationFrame;
+    let activeCategory = null;
+
+    const blinkSpeed = 350;
+
+    function drawEye(value) {
+        const top = 240 - 320 * value;
+        const bottom = 240 + 320 * value;
+
+        eyeShape.setAttribute("d",
+            `M 0 240
+             C 180 ${top}, 720 ${top}, 900 240
+             C 720 ${bottom}, 180 ${bottom}, 0 240 Z`
+        );
+    }
+
+    function animateEye(target, callback) {
+        cancelAnimationFrame(animationFrame);
+
+        const start = openness;
+        const startTime = performance.now();
+
+        function animate(now) {
+            const progress = Math.min(
+                (now - startTime) / blinkSpeed, 1
+            );
+
+            const eased = progress * progress *
+                (3 - 2 * progress);
+
+            openness = start + (target - start) * eased;
+
+            drawEye(openness);
+
+            if (progress < 1) {
+                animationFrame = requestAnimationFrame(animate);
+            } else if (callback) {
+                callback();
+            }
+        }
+
+        animationFrame = requestAnimationFrame(animate);
+    }
+
+    function showPreview(category, project) {
+        if (activeCategory === category) return;
+
+        activeCategory = category;
+
+        const source = project.categoryPreview || project.image;
+
+        animateEye(0, () => {
+            if (activeCategory !== category) return;
+
+            eyeImage.setAttribute("href", source);
+
+            animateEye(1);
+        });
+    }
+
+    function hidePreview() {
+        activeCategory = null;
+        animateEye(0);
+    }
+
+    categories.forEach((project, category) => {
+        const link = document.createElement("a");
+
+        link.className = "category-link";
+        link.textContent = category;
+
+        link.href =
+            `index.html?category=${encodeURIComponent(category)}`;
+
+        link.addEventListener("mouseenter", () => {
+            showPreview(category, project);
+        });
+
+        link.addEventListener("focus", () => {
+            showPreview(category, project);
+        });
+
+        link.addEventListener("blur", hidePreview);
+
+        list.appendChild(link);
+    });
+
+    list.addEventListener("mouseleave", hidePreview);
+}
+
+document.addEventListener("DOMContentLoaded", buildWorkIndex);
