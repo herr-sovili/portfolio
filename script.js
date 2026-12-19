@@ -218,7 +218,26 @@ function buildProjectPage() {
 
     // BUILD IMAGE CAROUSEL
 
+    if (project.layout === "editorial") {
+    document.getElementById("project-page")
+        .classList.add("layout-editorial");
+
+    const container = document.getElementById("project-images");
+
+    const images = project.images?.length
+        ? project.images
+        : [project.image];
+
+    images.forEach((src) => {
+        const image = document.createElement("img");
+        image.src = src;
+        image.alt = project.title;
+        image.loading = "lazy";
+        container.appendChild(image);
+    });
+} else {
     buildCarousel(project);
+}
 
 }
 
