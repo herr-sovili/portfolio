@@ -139,10 +139,10 @@ projects.forEach((project) => {
         
     if (project.images?.length) return;
 
-    project.year = "2026";
+project.year = project.year || "2026";
 
-    project.details =
-        "2026\nMaterials and dimensions\nAdditional project information";
+project.details = project.details ||
+    `${project.year}\nMaterials and dimensions\nAdditional project information`;
 
     project.description =
         "This is a temporary project description. " +
