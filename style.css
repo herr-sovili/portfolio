@@ -1104,3 +1104,66 @@ body:has(#homepage) {
     );
     background-size: 24px 24px;
 }
+
+/* TYPOGRAPHY SETTINGS */
+
+:root {
+    --font-body: "Space Grotesk", sans-serif;
+    --font-heading: "Syne", sans-serif;
+    --font-mono: "IBM Plex Mono", monospace;
+
+    --font: var(--font-body);
+    --archive-mono: var(--font-mono);
+
+    --name-size: 28px;
+    --name-weight: 700;
+
+    --navigation-size: 15px;
+    --navigation-weight: 400;
+
+    --caption-size: 12px;
+    --caption-weight: 400;
+
+    --heading-weight: 600;
+    --index-weight: 500;
+}
+
+/* TYPOGRAPHY APPLICATION */
+
+.site-name {
+    font-family: var(--font-heading);
+    font-size: var(--name-size);
+    font-weight: var(--name-weight);
+}
+
+.navigation a {
+    font-family: var(--font-body);
+    font-size: var(--navigation-size);
+    font-weight: var(--navigation-weight);
+}
+
+.gallery-caption {
+    font-family: var(--font-body);
+    font-size: var(--caption-size);
+    font-weight: var(--caption-weight);
+}
+
+#project-title,
+.editorial-text h2 {
+    font-family: var(--font-heading);
+    font-weight: var(--heading-weight);
+}
+
+.category-link {
+    font-family: var(--font-heading);
+    font-weight: var(--index-weight);
+}
+
+#project-category,
+#project-details {
+    font-family: var(--font-mono);
+}
+
+body.archive-page {
+    font-family: var(--font-mono);
+}
