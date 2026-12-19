@@ -788,8 +788,11 @@ function buildWorkIndex() {
 
     const categories = new Map();
 
-    projects.forEach((project) => {
-        if (project.type === "decoration") return;
+projects.forEach((project) => {
+    if (
+        project.type === "decoration" ||
+        project.visibility === "archive"
+    ) return;
 
         getProjectCategories(project).forEach((category) => {
             if (!categories.has(category)) {
