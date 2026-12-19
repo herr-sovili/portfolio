@@ -1262,3 +1262,14 @@ body.archive-page {
         letter-spacing: 1px;
     }
 }
+
+/* PRECISE GALLERY CLICKABLE AREA */
+
+.gallery-item {
+    pointer-events: none;
+}
+
+.gallery-item img,
+.gallery-item .gallery-caption {
+    pointer-events: auto;
+}
