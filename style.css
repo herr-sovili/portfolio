@@ -1041,3 +1041,15 @@ body.archive-page {
     }
 
 }
+
+// DOTTED BACKGROUND
+/* EXPERIMENT — DOTTED HOMEPAGE */
+
+body:has(#homepage) {
+    background-image: radial-gradient(
+        circle,
+        #cccccc 0.8px,
+        transparent 0.8px
+    );
+    background-size: 12px 12px;
+}
