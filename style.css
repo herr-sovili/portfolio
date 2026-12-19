@@ -1121,7 +1121,7 @@ body:has(#homepage) {
     --navigation-size: 15px;
     --navigation-weight: 400;
 
-    --caption-size: 12px;
+    --caption-size: 36px;
     --caption-weight: 400;
 
     --heading-weight: 600;
@@ -1146,6 +1146,7 @@ body:has(#homepage) {
     font-family: var(--font-body);
     font-size: var(--caption-size);
     font-weight: var(--caption-weight);
+    text-transform: uppercase;
 }
 
 #project-title,
@@ -1157,6 +1158,7 @@ body:has(#homepage) {
 .category-link {
     font-family: var(--font-heading);
     font-weight: var(--index-weight);
+   text-transform: uppercase;
 }
 
 #project-category,
