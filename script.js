@@ -1011,3 +1011,65 @@ function buildArchive() {
 }
 
 document.addEventListener("DOMContentLoaded", buildArchive);
+
+// CUSTOM INTERACTIVE CURSOR
+
+function buildCustomCursor() {
+
+    if (document.body.classList.contains("archive-page")) return;
+
+    if (!window.matchMedia(
+        "(hover: hover) and (pointer: fine)"
+    ).matches) return;
+
+    const cursor = document.createElement("div");
+
+    cursor.className = "custom-cursor";
+    cursor.setAttribute("aria-hidden", "true");
+    cursor.style.opacity = "0";
+
+    document.body.appendChild(cursor);
+
+    document.addEventListener("pointermove", event => {
+
+        if (event.pointerType === "touch") return;
+
+        document.body.classList.add("custom-cursor-active");
+
+        cursor.style.left = event.clientX + "px";
+        cursor.style.top = event.clientY + "px";
+        cursor.style.opacity = "1";
+
+        const clickable = event.target.closest(
+            "a, button, .carousel-stage img.active"
+        );
+
+        cursor.classList.toggle(
+            "is-hovering",
+            Boolean(clickable)
+        );
+
+        cursor.textContent = clickable ? "↗" : "";
+
+    });
+
+    document.documentElement.addEventListener("pointerleave", () => {
+
+        cursor.style.opacity = "0";
+        document.body.classList.remove("custom-cursor-active");
+
+    });
+
+    window.addEventListener("blur", () => {
+
+        cursor.style.opacity = "0";
+        document.body.classList.remove("custom-cursor-active");
+
+    });
+
+}
+
+document.addEventListener(
+    "DOMContentLoaded",
+    buildCustomCursor
+);
