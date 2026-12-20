@@ -104,3 +104,43 @@ body:has(#homepage) {
         display: none;
     }
 }
+
+/* SCROLL LINES */
+
+.scroll-lines {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    pointer-events: none;
+}
+
+.scroll-lines span {
+    display: block;
+    flex-shrink: 0;
+    width: 100%;
+    transform: scaleX(0);
+}
+
+.scroll-lines.from-right {
+    right: 0;
+    align-items: flex-end;
+}
+
+.scroll-lines.from-right span {
+    transform-origin: right center;
+}
+
+.scroll-lines.from-left {
+    left: 0;
+    align-items: flex-start;
+}
+
+.scroll-lines.from-left span {
+    transform-origin: left center;
+}
+
+@media (max-width: 768px) {
+    .scroll-lines {
+        display: none;
+    }
+}
