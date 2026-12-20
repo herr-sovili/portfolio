@@ -96,3 +96,74 @@ document.addEventListener(
     "DOMContentLoaded",
     buildColourPalette
 );
+
+// SCROLL WAVE SETTINGS
+
+const waveSettings = {
+    bars: 11,
+    darkest: 26,
+    lightest: 90,
+    speed: 0.008
+};
+
+// SCROLL WAVE
+
+function buildScrollWave() {
+    const homepage = document.getElementById("homepage");
+
+    if (!homepage) return;
+
+    const category = new URLSearchParams(
+        window.location.search
+    ).get("category");
+
+    if (category) return;
+
+    const wave = document.createElement("div");
+    wave.id = "scroll-wave";
+    wave.setAttribute("aria-hidden", "true");
+
+    const bars = [];
+
+    for (let i = 0; i < waveSettings.bars; i++) {
+        const bar = document.createElement("div");
+        bar.className = "wave-bar";
+        wave.appendChild(bar);
+        bars.push(bar);
+    }
+
+    homepage.appendChild(wave);
+
+    function updateWave() {
+        const phase = window.scrollY * waveSettings.speed;
+
+        bars.forEach((bar, i) => {
+            const angle =
+                i / waveSettings.bars * Math.PI * 2 - phase;
+
+            const value = 0.5 + 0.5 * Math.sin(angle);
+
+            const lightness =
+                waveSettings.darkest +
+                (waveSettings.lightest -
+                waveSettings.darkest) * value;
+
+            bar.style.backgroundColor =
+                `hsl(0, 0%, ${lightness}%)`;
+        });
+    }
+
+    updateWave();
+
+    if (!window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+    ).matches) {
+        window.addEventListener("scroll", updateWave, {
+            passive: true
+        });
+    }
+}
+
+document.addEventListener(
+    "DOMContentLoaded", buildScrollWave
+);
