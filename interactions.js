@@ -167,3 +167,95 @@ function buildScrollWave() {
 document.addEventListener(
     "DOMContentLoaded", buildScrollWave
 );
+
+// SCROLL LINES SETTINGS
+
+const scrollLinesSettings = [
+    {
+        side: "right",
+        position: 2200,
+        length: "60%",
+        thickness: 1.5,
+        gap: 12,
+        colour: "#171717",
+        difference: 0.975,
+        distance: 500
+    }
+];
+
+// SCROLL LINES
+
+function buildScrollLines() {
+    const homepage = document.getElementById("homepage");
+
+    if (!homepage) return;
+
+    const category = new URLSearchParams(
+        window.location.search
+    ).get("category");
+
+    if (category) return;
+
+    const reducedMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+    ).matches;
+
+    scrollLinesSettings.forEach(settings => {
+        const element = document.createElement("div");
+
+        element.className =
+            "scroll-lines from-" + settings.side;
+
+        element.setAttribute("aria-hidden", "true");
+
+        element.style.top = settings.position + "px";
+        element.style.width = settings.length;
+        element.style.gap = settings.gap + "px";
+
+        const lines = [];
+
+        for (let i = 0; i < 2; i++) {
+            const line = document.createElement("span");
+
+            line.style.height = settings.thickness + "px";
+            line.style.backgroundColor = settings.colour;
+
+            if (i === 1) {
+                line.style.width =
+                    settings.difference * 100 + "%";
+            }
+
+            element.appendChild(line);
+            lines.push(line);
+        }
+
+        homepage.appendChild(element);
+
+        function updateLines() {
+            const rect = element.getBoundingClientRect();
+
+            const progress = reducedMotion ? 1 :
+                Math.max(0, Math.min(1,
+                    (window.innerHeight * 0.9 - rect.top)
+                    / settings.distance
+                ));
+
+            lines.forEach(line => {
+                line.style.transform =
+                    `scaleX(${progress})`;
+            });
+        }
+
+        updateLines();
+
+        window.addEventListener("scroll", updateLines, {
+            passive: true
+        });
+
+        window.addEventListener("resize", updateLines);
+    });
+}
+
+document.addEventListener(
+    "DOMContentLoaded", buildScrollLines
+);
