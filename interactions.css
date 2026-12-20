@@ -1,10 +1,10 @@
 /* COLOUR PALETTE SETTINGS */
 
 :root {
-    --palette-dot-size: 18px;
-    --palette-gap: 8px;
+    --palette-dot-size: 24px;
+    --palette-gap: 12px;
     --palette-position-x: 55%;
-    --palette-position-y: 200px;
+    --palette-position-y: 400px;
 }
 
 /* COLOUR PALETTE */
