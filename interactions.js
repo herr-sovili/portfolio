@@ -179,7 +179,7 @@ const scrollLinesSettings = [
         gap: 12,
         colour: "#171717",
         difference: 0.975,
-        distance: 500
+        distance: 1000
     }
 ];
 
