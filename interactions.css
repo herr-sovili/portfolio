@@ -1,0 +1,70 @@
+/* COLOUR PALETTE SETTINGS */
+
+:root {
+    --palette-dot-size: 18px;
+    --palette-gap: 8px;
+    --palette-position-x: 55%;
+    --palette-position-y: 100px;
+}
+
+/* COLOUR PALETTE */
+
+#homepage {
+    position: relative;
+}
+
+#colour-palette {
+    position: absolute;
+    top: var(--palette-position-y);
+    left: var(--palette-position-x);
+    transform: translateX(-50%);
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--palette-gap);
+    z-index: 5;
+}
+
+.palette-dot {
+    width: var(--palette-dot-size);
+    height: var(--palette-dot-size);
+    border-radius: 50%;
+    border: 1px solid rgba(0, 0, 0, 0.15);
+    padding: 0;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.palette-dot:hover {
+    transform: scale(1.2);
+}
+
+.palette-dot[aria-pressed="true"] {
+    outline: 1px solid #777777;
+    outline-offset: 3px;
+}
+
+/* BACKGROUND TRANSITION */
+
+body:has(#homepage) {
+    transition: background-color 0.5s ease;
+}
+
+/* MOBILE PALETTE */
+
+@media (max-width: 768px) {
+    #colour-palette {
+        position: relative;
+        top: auto;
+        left: auto;
+        transform: none;
+        width: max-content;
+        margin: 0 auto 40px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .palette-dot,
+    body:has(#homepage) {
+        transition: none;
+    }
+}
