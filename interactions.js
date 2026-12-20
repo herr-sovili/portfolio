@@ -173,7 +173,7 @@ document.addEventListener(
 const scrollLinesSettings = [
     {
         side: "right",
-        position: 2200,
+        position: 2600,
         length: "60%",
         thickness: 1.5,
         gap: 12,
