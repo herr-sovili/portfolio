@@ -229,83 +229,138 @@ function buildProjectPage() {
     ).textContent = projectSettings.homeLabel;
 
 
+ 
     // BUILD IMAGE CAROUSEL
 
     if (project.layout === "editorial") {
-    document.getElementById("project-page")
-        .classList.add("layout-editorial");
 
-    const container = document.getElementById("project-images");
+        document.getElementById("project-page")
+            .classList.add("layout-editorial");
 
-    const images = project.images?.length
-        ? project.images
-        : [project.image];
+        const container = document.getElementById("project-images");
 
-    if (project.content?.length) {
+        const images = project.images?.length
+            ? project.images
+            : [project.image];
 
-    project.content.forEach((block) => {
+        if (project.content?.length) {
 
-        const element = document.createElement("div");
-        element.className = "editorial-block";
+            project.content.forEach((block) => {
 
-        element.style.width = block.size || "100%";
-        element.style.alignSelf = {
-            left: "flex-start",
-            center: "center",
-            right: "flex-end"
-        }[block.align] || "center";
+                const element = document.createElement("div");
+                element.className = "editorial-block";
+                element.style.width = block.size || "100%";
 
-        if (block.type === "image") {
-            const image = document.createElement("img");
-            image.src = block.src;
-            image.alt = block.alt || project.title;
-            image.loading = "lazy";
-            element.appendChild(image);
-        }
+                element.style.alignSelf = {
+                    left: "flex-start",
+                    center: "center",
+                    right: "flex-end"
+                }[block.align] || "center";
 
-        if (block.type === "row") {
-            element.classList.add("editorial-row");
+                if (block.type === "image") {
 
-            block.images.forEach((src, index) => {
-                const image = document.createElement("img");
-                image.src = src;
-                image.alt = project.title;
-                image.loading = "lazy";
-                image.style.flex = block.widths?.[index] || 1;
-                element.appendChild(image);
+                    element.appendChild(
+                        createProjectFigure(block, project.title)
+                    );
+
+                }
+
+                if (block.type === "row") {
+
+                    element.classList.add("editorial-row");
+
+                    block.images.forEach((source, index) => {
+
+                        const figure = createProjectFigure(
+                            source, project.title
+                        );
+
+                        figure.style.flex = block.widths?.[index] || 1;
+
+                        element.appendChild(figure);
+
+                    });
+
+                }
+
+                if (block.type === "text") {
+
+                    element.classList.add("editorial-text");
+
+                    if (block.heading) {
+
+                        const heading = document.createElement("h2");
+                        heading.textContent = block.heading;
+                        element.appendChild(heading);
+
+                    }
+
+                    const text = document.createElement("p");
+                    text.textContent = block.text;
+                    element.appendChild(text);
+
+                }
+
+                container.appendChild(element);
+
             });
+
+        } else {
+
+            images.forEach((source) => {
+
+                container.appendChild(
+                    createProjectFigure(source, project.title)
+                );
+
+            });
+
         }
 
-        if (block.type === "text") {
-            element.classList.add("editorial-text");
+    } else {
 
-            if (block.heading) {
-                const heading = document.createElement("h2");
-                heading.textContent = block.heading;
-                element.appendChild(heading);
-            }
+        buildCarousel(project);
 
-            const text = document.createElement("p");
-            text.textContent = block.text;
-            element.appendChild(text);
-        }
-
-        container.appendChild(element);
-    });
-
-} else {
-    images.forEach((src) => {
-        const image = document.createElement("img");
-        image.src = src;
-        image.alt = project.title;
-        image.loading = "lazy";
-        container.appendChild(image);
-    });
+    }
 
 }
-} else {
-    buildCarousel(project);
+
+
+// PROJECT IMAGE AND CAPTION
+
+function normalizeProjectImage(source) {
+
+    return typeof source === "string"
+        ? { src: source, caption: "" }
+        : source;
+
 }
+
+function createProjectFigure(source, title) {
+
+    const data = normalizeProjectImage(source);
+
+    const figure = document.createElement("figure");
+    figure.className = "project-image-figure";
+
+    const image = document.createElement("img");
+    image.src = data.src;
+    image.alt = data.alt || title;
+    image.loading = "lazy";
+
+    figure.appendChild(image);
+
+    if (data.caption) {
+
+        const caption = document.createElement("figcaption");
+        caption.className = "project-image-caption";
+        caption.textContent = data.caption;
+
+        figure.appendChild(caption);
+
+    }
+
+    return figure;
 
 }
 
@@ -316,9 +371,11 @@ function buildCarousel(project) {
 
     const gallery = document.getElementById("project-images");
 
-    const images = project.images?.length
-        ? project.images
-        : [project.image];
+    const images = (
+        project.images?.length
+            ? project.images
+            : [project.image]
+    ).map(normalizeProjectImage);
 
     const stage = document.createElement("div");
     stage.className = "carousel-stage";
@@ -340,6 +397,7 @@ function buildCarousel(project) {
 
     const slides = [];
     const dots = [];
+    const captionSlides = [];
 
     let playButton = null;
 
@@ -350,11 +408,10 @@ function buildCarousel(project) {
 
         const image = document.createElement("img");
 
-        image.src = source;
-        image.alt = `${project.title} — Image ${index + 1}`;
+        image.src = source.src;
+        image.alt = source.alt || `${project.title} — Image ${index + 1}`;
 
         image.classList.toggle("active", index === 0);
-
         image.tabIndex = index === 0 ? 0 : -1;
 
         image.setAttribute(
@@ -363,16 +420,20 @@ function buildCarousel(project) {
         );
 
         image.addEventListener("click", () => {
-    navigate(current + 1);
-});
+            navigate(current + 1);
+        });
 
         image.addEventListener("keydown", event => {
-    if (event.key === "Enter" || event.key === " ") {
-        event.preventDefault();
-        navigate(current + 1);
-        slides[current].focus();
-    }
-});
+
+            if (event.key === "Enter" || event.key === " ") {
+
+                event.preventDefault();
+                navigate(current + 1);
+                slides[current].focus();
+
+            }
+
+        });
 
         stage.appendChild(image);
         slides.push(image);
@@ -380,23 +441,51 @@ function buildCarousel(project) {
     });
 
 
+    // CREATE CAROUSEL CAPTIONS
+
+    if (images.some(source => source.caption)) {
+
+        const captions = document.createElement("div");
+        captions.className = "project-image-caption carousel-caption";
+
+        images.forEach((source, index) => {
+
+            const caption = document.createElement("span");
+
+            caption.textContent = source.caption || "";
+            caption.classList.toggle("active", index === 0);
+
+            captions.appendChild(caption);
+            captionSlides.push(caption);
+
+        });
+
+        gallery.appendChild(captions);
+
+    }
+
+
     // SWITCH IMAGE
 
     function showSlide(index) {
 
-        current =
-            (index + images.length) % images.length;
+        current = (index + images.length) % images.length;
 
         slides.forEach((slide, i) => {
 
             slide.classList.toggle("active", i === current);
-
             slide.tabIndex = i === current ? 0 : -1;
 
             slide.setAttribute(
                 "aria-hidden",
                 String(i !== current)
             );
+
+        });
+
+        captionSlides.forEach((caption, i) => {
+
+            caption.classList.toggle("active", i === current);
 
         });
 
@@ -412,6 +501,8 @@ function buildCarousel(project) {
         });
 
     }
+
+
 
 
     // AUTOMATIC PLAYBACK
