@@ -11,7 +11,10 @@ const projects = [
 
         images: [
             "images/martyrs/Martyrs.jpg",
-            "images/martyrs/MartyrsCloseUp.jpg",
+           {
+        src: "images/martyrs/MartyrsCloseUp.jpg",
+        caption: "Martyrs, 2026 — Detail"
+    },
             "images/martyrs/MartyrsMockup.jpg"
         ],
 
