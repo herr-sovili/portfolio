@@ -1284,3 +1284,48 @@ body.archive-page {
 .carousel-stage img.active {
     cursor: pointer;
 }
+/* PROJECT IMAGE CAPTIONS */
+
+.project-image-caption {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #777777;
+    text-align: left;
+    margin: 8px 0 0;
+    width: 100%;
+    overflow-wrap: anywhere;
+}
+
+.project-image-figure {
+    margin: 0;
+    width: 100%;
+    min-width: 0;
+}
+
+.layout-editorial #project-images .project-image-figure img {
+    width: 100%;
+    height: auto;
+}
+
+.carousel-caption {
+    display: grid;
+    flex-shrink: 0;
+}
+
+.carousel-caption span {
+    grid-area: 1 / 1;
+    visibility: hidden;
+}
+
+.carousel-caption span.active {
+    visibility: visible;
+}
+
+@media (max-width: 768px) {
+    .editorial-row .project-image-figure {
+        width: 100%;
+        flex: none !important;
+    }
+}
