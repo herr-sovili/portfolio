@@ -56,13 +56,17 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
 
 content: [
     {
-        type: "image",
-        src: "https://picsum.photos/seed/test01/1400/800",
-    },
+    type: "image",
+    src: "https://picsum.photos/seed/test01/1400/800",
+    caption: "Editorial caption test"
+},
     {
         type: "row",
         images: [
-            "https://picsum.photos/seed/test02/800/800",
+             {
+            src: "https://picsum.photos/seed/test02/800/800",
+            caption: "First image — Detail"
+        },
             "https://picsum.photos/seed/test03/800/800",
         ],
     },
