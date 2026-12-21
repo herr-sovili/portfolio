@@ -144,3 +144,40 @@ body:has(#homepage) {
         display: none;
     }
 }
+/* WOLF INTERACTION SETTINGS */
+
+:root {
+    --wolf-position-x: 18%;
+    --wolf-position-y: 940px;
+    --wolf-width: 280px;
+}
+
+/* WOLF INTERACTION */
+
+#wolf-interaction {
+    position: absolute;
+    top: var(--wolf-position-y);
+    left: var(--wolf-position-x);
+    transform: translateX(-50%);
+    width: var(--wolf-width);
+    max-width: 24%;
+    aspect-ratio: 460 / 345;
+    height: auto;
+    border: none;
+    background: transparent;
+    display: block;
+    z-index: 5;
+}
+
+/* MOBILE WOLF */
+
+@media (max-width: 768px) {
+    #wolf-interaction {
+        position: relative;
+        top: auto;
+        left: auto;
+        transform: none;
+        max-width: 90%;
+        margin: 0 auto;
+    }
+}
