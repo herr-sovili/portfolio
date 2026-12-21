@@ -295,3 +295,167 @@ document.addEventListener(
     "DOMContentLoaded",
     buildWolfInteraction
 );
+
+// COLLISION PROTECTION SETTINGS
+
+const collisionSettings = {
+    gap: 20,
+    maxShift: 180,
+    step: 20
+};
+
+
+// AUTOMATIC COLLISION PROTECTION
+
+function buildCollisionProtection() {
+
+    const homepage = document.getElementById("homepage");
+
+    if (!homepage) return;
+
+    const decorations = [...homepage.querySelectorAll(
+        "#colour-palette, #scroll-wave, #wolf-interaction, .scroll-lines"
+    )];
+
+    const artworks = [...homepage.querySelectorAll(
+        ".gallery-item img, .gallery-caption"
+    )];
+
+    const offsets = [];
+
+    for (let x = -collisionSettings.maxShift;
+        x <= collisionSettings.maxShift;
+        x += collisionSettings.step) {
+
+        for (let y = -collisionSettings.maxShift;
+            y <= collisionSettings.maxShift;
+            y += collisionSettings.step) {
+
+            if (Math.hypot(x, y) <= collisionSettings.maxShift) {
+                offsets.push({ x, y });
+            }
+
+        }
+
+    }
+
+    offsets.sort((a, b) =>
+        Math.hypot(a.x, a.y) - Math.hypot(b.x, b.y)
+    );
+
+    function overlaps(a, b) {
+
+        const gap = collisionSettings.gap;
+
+        return (
+            a.left < b.right + gap &&
+            a.right > b.left - gap &&
+            a.top < b.bottom + gap &&
+            a.bottom > b.top - gap
+        );
+
+    }
+
+    function updateCollisions() {
+
+        decorations.forEach(element => {
+            element.style.translate = "";
+            element.style.visibility = "";
+        });
+
+        const occupied = artworks
+            .map(element => element.getBoundingClientRect())
+            .filter(rect => rect.width > 0 && rect.height > 0);
+
+        const bounds = homepage.getBoundingClientRect();
+
+        decorations.forEach(element => {
+
+            const style = getComputedStyle(element);
+
+            if (
+                style.display === "none" ||
+                style.position !== "absolute"
+            ) return;
+
+            const rect = element.getBoundingClientRect();
+
+            const isLine = element.classList.contains("scroll-lines");
+
+            const safe = offsets.find(offset => {
+
+                if (isLine && offset.x !== 0) return false;
+
+                const candidate = {
+                    left: rect.left + offset.x,
+                    right: rect.right + offset.x,
+                    top: rect.top + offset.y,
+                    bottom: rect.bottom + offset.y
+                };
+
+                return (
+                    candidate.left >= bounds.left - 1 &&
+                    candidate.right <= bounds.right + 1 &&
+                    candidate.top >= bounds.top &&
+                    candidate.bottom <= bounds.bottom &&
+                    !occupied.some(item =>
+                        overlaps(candidate, item)
+                    )
+                );
+
+            });
+
+            if (safe) {
+
+                element.style.translate =
+                    `${safe.x}px ${safe.y}px`;
+
+                occupied.push(
+                    element.getBoundingClientRect()
+                );
+
+            } else {
+
+                element.style.visibility = "hidden";
+
+            }
+
+        });
+
+    }
+
+    let pending = false;
+
+    function scheduleUpdate() {
+
+        if (pending) return;
+
+        pending = true;
+
+        requestAnimationFrame(() => {
+            pending = false;
+            updateCollisions();
+        });
+
+    }
+
+    window.addEventListener("resize", scheduleUpdate);
+
+    const observer = new ResizeObserver(scheduleUpdate);
+
+    observer.observe(homepage);
+
+    [...artworks, ...decorations].forEach(element => {
+        observer.observe(element);
+    });
+
+    document.fonts?.ready.then(scheduleUpdate);
+
+    scheduleUpdate();
+
+}
+
+document.addEventListener(
+    "DOMContentLoaded",
+    buildCollisionProtection
+);
