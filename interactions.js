@@ -259,3 +259,39 @@ function buildScrollLines() {
 document.addEventListener(
     "DOMContentLoaded", buildScrollLines
 );
+
+// WOLF INTERACTION
+
+function buildWolfInteraction() {
+
+    const homepage = document.getElementById("homepage");
+
+    if (!homepage) return;
+
+    const category = new URLSearchParams(
+        window.location.search
+    ).get("category");
+
+    if (category) return;
+
+    const wolf = document.createElement("iframe");
+
+    wolf.id = "wolf-interaction";
+    wolf.src = "wolf-interaction.html";
+    wolf.title = "Interactive wolf animation";
+    wolf.loading = "lazy";
+
+    const firstSection = document.querySelector(".gallery-section");
+
+    if (firstSection) {
+        firstSection.after(wolf);
+    } else {
+        homepage.appendChild(wolf);
+    }
+
+}
+
+document.addEventListener(
+    "DOMContentLoaded",
+    buildWolfInteraction
+);
