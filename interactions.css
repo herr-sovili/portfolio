@@ -147,8 +147,8 @@ body:has(#homepage) {
 /* WOLF INTERACTION SETTINGS */
 
 :root {
-    --wolf-position-x: 18%;
-    --wolf-position-y: 940px;
+    --wolf-position-x: 25%;
+    --wolf-position-y: 2250px;
     --wolf-width: 280px;
 }
 
