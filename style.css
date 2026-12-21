@@ -1214,7 +1214,7 @@ body.archive-page {
     width: var(--cursor-size);
     height: var(--cursor-size);
     background-color: var(--cursor-color);
-    border-radius: 50%;
+    border-radius: 0%;
     transform: translate(-50%, -50%);
     pointer-events: none;
     z-index: 9999;
