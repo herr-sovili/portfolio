@@ -247,25 +247,26 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
         id: "project-09",
         title: "Project 09",
         category: "Painting",
-        image: "https://picsum.photos/seed/art09/1200/1200"
+        size: "80%",
+        image: "images/neithermidwives/neithermidwives"
     },
     {
         id: "project-10",
         title: "Project 10",
         category: "Other Projects",
         year: "2025",
-        image: "https://picsum.photos/seed/other10/1400/800"
+        image: "images/notfordeco/notfordeco1"
     },
     {
         id: "project-11",
         title: "Project 11",
         category: "Illustration",
-        image: "https://picsum.photos/seed/illustration11/800/1100"
+        image: "images/wine/wine1"
     },
     {
         id: "project-12",
         title: "Project 12",
         category: "Packaging",
-        image: "https://picsum.photos/seed/packaging12/1200/1000"
+        image: "images/wandschmuck/wandschmuck1"
     }
 ];
