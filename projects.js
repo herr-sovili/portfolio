@@ -35,7 +35,7 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
         title: "Algorithm",
         category: "Painting",
         year: "2026",
-        size: "120%",
+        size: "100%",
         image: "images/algorithm/algorithm3.jpg",
        
        images: [
