@@ -181,13 +181,12 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
 
 
   
-   // PROJECT 07
   // AVAK KARTEN
 {
     id: "avakkarten",
     title: "Collages X Menschenerfolg AG",
     category: "Illustration",
-    year: "2024",
+    year: "2020",
 
     details: "Digital collage",
 
@@ -201,7 +200,7 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
     overlay: true,
     overlayText: "COLLAGES X MENSCHENERFOLG AG",
     overlayColor: "#ffffff",
-    overlaySize: "48px",
+    overlaySize: "120px",
     overlayPosition: "center",
 
     // Carousel
