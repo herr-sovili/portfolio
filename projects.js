@@ -182,12 +182,42 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
 
   
    // PROJECT 07
-    {
-        id: "project-07",
-        title: "Project 07",
-        category: "Photography",
-        image: "https://picsum.photos/seed/photo07/1200/800"
-    },
+  // AVAK KARTEN
+{
+    id: "avakkarten",
+    title: "Collages X Menschenerfolg AG",
+    category: "Illustration",
+    year: "2024",
+
+    details: "Digital collage",
+
+    description: `Your project description goes here.`,
+
+    // Homepage cover
+    image: "images/avakkarten/avakkarten7.jpg",
+    size: "100%",
+
+    // Text overlay
+    overlay: true,
+    overlayText: "COLLAGES X MENSCHENERFOLG AG",
+    overlayColor: "#ffffff",
+    overlaySize: "48px",
+    overlayPosition: "center",
+
+    // Carousel
+    images: [
+        "images/avakkarten/avakkarten1.jpg",
+        "images/avakkarten/avakkarten2.jpg",
+        "images/avakkarten/avakkarten3.jpg",
+        "images/avakkarten/avakkarten4.jpg",
+        "images/avakkarten/avakkarten5.jpg",
+        "images/avakkarten/avakkarten6.jpg",
+        "images/avakkarten/avakkarten7.jpg",
+        "images/avakkarten/avakkarten8.jpg"
+    ],
+
+    autoplay: true
+},
 
     // PROJECT 08
     {
