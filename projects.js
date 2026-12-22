@@ -218,12 +218,27 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
     autoplay: true
 },
 
-    // PROJECT 08
-    {
-        id: "project-08",
-        title: "Project 08",
-        category: "Graphic Design",
-        image: "https://picsum.photos/seed/design08/900/1300"
+    // LOGOS
+     {
+        id: "logos",
+        title: "Logos",
+        category: "Graphic design",
+        year: "2023",
+        align: "right",
+        image: "images/logos/logos1.jpg",
+       
+       images: [
+              "images/logos/logos1.jpg",
+         "images/logos/logos1.jpg",
+         "images/logos/logos2.jpg",
+         "images/logos/logos3.jpg",
+         "images/logos/logos4.jpg",
+         "images/logos/logos5.jpg",
+         "images/logos/logos6.jpg",
+         "images/logos/logos7.jpg",
+         "images/logos/logos8.jpg",
+               
+              ]
     },
 
     // PROJECT 09
