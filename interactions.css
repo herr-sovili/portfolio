@@ -72,9 +72,9 @@ body:has(#homepage) {
 /* SCROLL WAVE SETTINGS */
 
 :root {
-    --wave-width: 80px;
-    --wave-height: 320px;
-    --wave-gap: 6px;
+    --wave-width: 10px;
+    --wave-height: auto;
+    --wave-gap: 7px;
     --wave-position-x: 85%;
     --wave-position-y: 900px;
 }
@@ -95,7 +95,10 @@ body:has(#homepage) {
 }
 
 .wave-bar {
-    flex: 1;
+    flex: none;
+    width: var(--wave-width);
+    height: var(--wave-width);
+    border-radius: 50%;
     background-color: #999999;
 }
 
