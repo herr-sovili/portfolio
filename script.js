@@ -49,7 +49,7 @@ function createGalleryItem(project, index) {
 }
 
 if (project.align === "right") {
-    image.style.marginLeft = "auto";
+    image.style.marginLeft = `calc(100% - ${image.style.width})`;
 }
     image.alt = project.title;
     image.loading = index < 2 ? "eager" : "lazy";
