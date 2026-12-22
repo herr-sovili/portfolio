@@ -1408,3 +1408,11 @@ body.archive-page {
     justify-content: flex-end;
     text-align: right;
 }
+
+/* INDIVIDUAL PROJECT VERTICAL OFFSETS */
+
+@media (min-width: 769px) {
+    .gallery-item {
+        top: var(--project-offset-y, 0px);
+    }
+}
