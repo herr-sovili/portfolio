@@ -246,7 +246,7 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
         id: "project-11",
         title: "Project 11",
         category: "Illustration",
-        image: "images/wine/wine1.jpg"
+        image: "images/kolo/kolo1.jpg"
     },
   
     {
@@ -262,5 +262,11 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
         title: "Project 12",
         category: "Packaging",
         image: "images/wandschmuck/wandschmuck1.jpg"
+    },
+   {
+        id: "project-11",
+        title: "Project 11",
+        category: "Illustration",
+        image: "images/wine/wine1.jpg"
     }
 ];
