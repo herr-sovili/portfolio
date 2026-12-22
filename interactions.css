@@ -190,3 +190,12 @@ body:has(#homepage) {
 #wolf-interaction {
     display: none !important;
 }
+
+/* PALETTE IN ITS OWN SPACE */
+
+#colour-palette {
+    position: static;
+    transform: none;
+    width: max-content;
+    margin: 0 auto 35px;
+}
