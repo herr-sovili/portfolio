@@ -125,7 +125,7 @@ const shuffled = selectedCategory
         project.visibility === "featured"
     );
 
-    const sectionSize = 6;
+    const sectionSize = 5;
 
     for (let i = 0; i < shuffled.length; i += sectionSize) {
 
