@@ -181,3 +181,9 @@ body:has(#homepage) {
         margin: 0 auto;
     }
 }
+
+/* Temporarily hide wolf interaction */
+
+#wolf-interaction {
+    display: none !important;
+}
