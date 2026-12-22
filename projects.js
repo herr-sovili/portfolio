@@ -82,6 +82,11 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
     // HOMEPAGE
 
     image: "images/archiveenvalise/archiveenvalise1.jpg",
+    overlay: true,
+    overlayText: "Archive-en-Valise",
+    overlayColor: "#ff5500",
+    overlaySize: "160px",
+    overlayPosition: "center",
 
     // PROJECT PAGE
 
