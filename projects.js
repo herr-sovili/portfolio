@@ -248,25 +248,25 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
         title: "Project 09",
         category: "Painting",
         size: "80%",
-        image: "images/neithermidwives/neithermidwives"
+        image: "images/neithermidwives/neithermidwives.jpg"
     },
     {
         id: "project-10",
         title: "Project 10",
         category: "Other Projects",
         year: "2025",
-        image: "images/notfordeco/notfordeco1"
+        image: "images/notfordeco/notfordeco1.jpg"
     },
     {
         id: "project-11",
         title: "Project 11",
         category: "Illustration",
-        image: "images/wine/wine1"
+        image: "images/wine/wine1.jpg"
     },
     {
         id: "project-12",
         title: "Project 12",
         category: "Packaging",
-        image: "images/wandschmuck/wandschmuck1"
+        image: "images/wandschmuck/wandschmuck1.jpg"
     }
 ];
