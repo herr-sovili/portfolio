@@ -187,13 +187,13 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
 
     // Homepage cover
     image: "images/avakkarten/avakkarten3.jpg",
-    offsetY: 80,
+    offsetY: 120,
 
     // Text overlay
     overlay: true,
     overlayText: "Collages x Menschenerfolg AG",
     overlayColor: "#ff5500",
-    overlaySize: "120px",
+    overlaySize: "160px",
     overlayPosition: "center",
 
     // Carousel
@@ -218,6 +218,7 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
         category: "Graphic design",
         year: "2023",
         image: "images/logos/logos1.jpg",
+        size: "60%",
        
        images: [
               "images/logos/logos1.jpg",
