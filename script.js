@@ -282,7 +282,17 @@ function buildProjectPage() {
                     });
 
                 }
+if (block.type === "carousel" && block.images?.length) {
 
+    element.classList.add("editorial-carousel");
+
+    buildCarousel({
+        title: project.title,
+        images: block.images,
+        autoplay: block.autoplay
+    }, element);
+
+}
                 if (block.type === "text") {
 
                     element.classList.add("editorial-text");
@@ -369,7 +379,7 @@ function createProjectFigure(source, title) {
 
 function buildCarousel(project) {
 
-    const gallery = document.getElementById("project-images");
+    function buildCarousel(project, gallery = document.getElementById("project-images")) {
 
     const images = (
         project.images?.length
