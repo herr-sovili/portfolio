@@ -35,6 +35,7 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
         category: "Painting",
         year: "2026",
         image: "images/algorithm/algorithm3.jpg",
+        offsetY: -25,
        
        images: [
               "images/algorithm/algorithm.jpg",
@@ -164,6 +165,7 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
         category: "Painting",
         year: "2026", 
         image: "images/blendingin/blendingin3.jpg",
+        offsetY: 40,
 
       images: [
               "images/blendingin/blendingin.jpg",
