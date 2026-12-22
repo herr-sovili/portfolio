@@ -1,5 +1,5 @@
 const projects = [
-       
+  // MARTYRS     
     {
         id: "martyrs",
         title: "Martyrs",
@@ -28,6 +28,8 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
 
         autoplay: true
     },
+
+       // ALGORITHM
     {
         id: "algorithm",
         title: "Algorithm",
@@ -43,6 +45,7 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
                "images/algorithm/algorithm3.jpg"
               ]
     },
+       // EVENING
     {
         id: "evening",
         title: "Evening",
@@ -58,6 +61,7 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
                "images/evening/evening3.jpg"
               ]
     },
+              // PROJECT4
     {
         id: "project-04",
         title: "Project 04",
@@ -65,6 +69,11 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
         visibility: "portfolio",
         image: "https://picsum.photos/seed/packaging04/1200/900"
     },
+
+
+       
+
+       // ARCHIVE-EN-VALISE
     {
         id: "archive-en-valise",
         title: "Archive-en-Valise",
@@ -100,12 +109,16 @@ I can place text anywhere between my images.`,
         align: "center",
     },
 ],
-        category: "Drawing",
-        image: "https://picsum.photos/seed/drawing05/800/1200",
-       size: "80%",
+        category: "Conceptual",
+        image: "images/archiveenvalise/archiveenvalise1.jpg",
+       size: "60%",
        position: "center",
        align: "center",
     },
+
+
+       
+           //PROJECT 6
     {
         id: "project-06",
         title: "Project 06",
