@@ -73,49 +73,56 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
 
        
 
-       // ARCHIVE-EN-VALISE
-    {
-        id: "archive-en-valise",
-        title: "Archive-en-Valise",
-        layout: "editorial",
+  // ARCHIVE-EN-VALISE
+{
+    // GENERAL INFORMATION
 
-content: [
-    {
-    type: "image",
-    src: "images/archiveenvalise/archiveenvalise1.jpg",
-    caption: "prvi caption"
-},
-    {
-        type: "row",
-        images: [
-             {
-            src: "images/archiveenvalise/archiveenvalise2.jpg",
-            caption: "drugi caption"
+    id: "archive-en-valise",
+    title: "Archive-en-Valise",
+    category: "Conceptual",
+    year: "2015",
+    layout: "editorial",
+
+    // HOMEPAGE
+
+    image: "images/archiveenvalise/archiveenvalise1.jpg",
+    size: "60%",
+    position: "center",
+    align: "center",
+
+    // PROJECT PAGE
+
+    content: [
+        {
+            type: "image",
+            src: "images/archiveenvalise/archiveenvalise1.jpg",
+            caption: "prvi caption"
         },
-            "images/archiveenvalise/archiveenvalise3.jpg",
-        ],
-    },
-    {
-        type: "text",
-        heading: "The creative process",
-        text: `This is an additional text block.
+        {
+            type: "row",
+            images: [
+                {
+                    src: "images/archiveenvalise/archiveenvalise2.jpg",
+                    caption: "drugi caption"
+                },
+                "images/archiveenvalise/archiveenvalise3.jpg"
+            ]
+        },
+        {
+            type: "text",
+            heading: "The creative process",
+            text: `This is an additional text block.
 
-I can place text anywhere between my images.`,
-    },
-    {
-        type: "image",
-        src: "images/archiveenvalise/archiveenvalise4.jpg",
-        size: "70%",
-        align: "center",
-    },
-],
-        category: "Conceptual",
-        year: "2015",
-        image: "images/archiveenvalise/archiveenvalise1.jpg",
-       size: "60%",
-       position: "center",
-       align: "center",
-    },
+I can place text anywhere between my images.`
+        },
+        {
+            type: "image",
+            src: "images/archiveenvalise/archiveenvalise4.jpg",
+            size: "70%",
+            align: "center"
+        }
+    ]
+},
 
 
        
