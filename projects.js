@@ -85,6 +85,7 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
 
     image: "images/archiveenvalise/archiveenvalise1.jpg",
     size: "60%",
+    align: "center",
 
     // PROJECT PAGE
 
