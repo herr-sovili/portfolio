@@ -100,7 +100,7 @@ document.addEventListener(
 // SCROLL WAVE SETTINGS
 
 const waveSettings = {
-    bars: 11,
+    bars: 24,
     darkest: 26,
     lightest: 90,
     speed: 0.008
