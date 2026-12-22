@@ -48,6 +48,7 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
         title: "Evening",
         category: "Painting",
         year: "2026",
+        size: "60%",
       
           image: "images/evening/evening.jpg",
        
