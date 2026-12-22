@@ -261,7 +261,13 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
         id: "project-12",
         title: "Project 12",
         category: "Packaging",
-        image: "images/wandschmuck/wandschmuck1.jpg"
+        image: "images/wandschmuck/wandschmuck1.jpg",
+      
+      overlay: true,
+      overlayText: "Wandschmuck Wandschmuck Wandschmuck",
+      overlayColor: "#ffffff",
+      overlaySize: "160px",
+      overlayPosition: "center",
     },
    {
         id: "project-11",
