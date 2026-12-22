@@ -170,7 +170,7 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
         title: "Blending In",
         category: "Painting",
         year: "2026", 
-        image: "images/blendingin/blendingin.jpg",
+        image: "images/blendingin/blendingin3.jpg",
 
       images: [
               "images/blendingin/blendingin.jpg",
