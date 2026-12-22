@@ -66,24 +66,24 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
         image: "https://picsum.photos/seed/packaging04/1200/900"
     },
     {
-        id: "project-05",
-        title: "Project 05",
+        id: "archive-en-valise",
+        title: "Archive-en-Valise",
         layout: "editorial",
 
 content: [
     {
     type: "image",
-    src: "https://picsum.photos/seed/test01/1400/800",
-    caption: "Editorial caption test"
+    src: "images/archiveenvalise/archiveenvalise1.jpg",
+    caption: "prvi caption"
 },
     {
         type: "row",
         images: [
              {
-            src: "https://picsum.photos/seed/test02/800/800",
-            caption: "First image — Detail"
+            src: "images/archiveenvalise/archiveenvalise2.jpg",
+            caption: "drugi caption"
         },
-            "https://picsum.photos/seed/test03/800/800",
+            "images/archiveenvalise/archiveenvalise3.jpg",
         ],
     },
     {
@@ -95,7 +95,7 @@ I can place text anywhere between my images.`,
     },
     {
         type: "image",
-        src: "https://picsum.photos/seed/test04/1400/900",
+        src: "images/archiveenvalise/archiveenvalise4.jpg",
         size: "70%",
         align: "center",
     },
