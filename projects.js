@@ -195,6 +195,18 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
         category: "Graphic design",
         year: "2023",
         image: "images/logos/logos1.jpg",
+
+       // Circular text overlay
+overlay: true,
+overlayText: "HANDPAINTED LOGO ILLUSTRATIONS",
+overlayColor: "#FF5500",
+overlayPosition: "center",
+overlayStyle: "circle",
+overlaySpin: true,
+overlaySpeed: 20,
+overlayCircleSize: "100%",
+overlayCircleFontSize: 22,
+overlayRepeat: 1,
        
        images: [
          "images/logos/logos1.jpg",
