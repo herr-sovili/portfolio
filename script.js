@@ -377,7 +377,6 @@ function createProjectFigure(source, title) {
 
 // IMAGE CAROUSEL
 
-function buildCarousel(project) {
 
     function buildCarousel(project, gallery = document.getElementById("project-images")) {
 
