@@ -199,7 +199,7 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
     // Text overlay
     overlay: true,
     overlayText: "COLLAGES X MENSCHENERFOLG AG",
-    overlayColor: "#ffffff",
+    overlayColor: "#ff5500",
     overlaySize: "120px",
     overlayPosition: "center",
 
