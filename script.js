@@ -55,16 +55,47 @@ if (project.align === "right") {
     image.loading = index < 2 ? "eager" : "lazy";
     image.decoding = "async";
 
-  const caption = document.createElement("div");
-caption.className = "gallery-caption";
-caption.textContent = project.title;
+  if (project.overlay === true) {
 
-caption.style.width = image.style.width;
-caption.style.marginInline = image.style.marginInline;
-caption.style.marginLeft = image.style.marginLeft;
+    const cover = document.createElement("div");
+    cover.className = "gallery-cover-overlay";
+
+    cover.style.width = image.style.width || "100%";
+    cover.style.marginInline = image.style.marginInline;
+    cover.style.marginLeft = image.style.marginLeft;
+
+    image.style.width = "100%";
+    image.style.marginInline = "0";
+    image.style.marginLeft = "0";
+
+    const overlay = document.createElement("div");
+    overlay.className = "gallery-overlay-text";
+    overlay.textContent = project.overlayText || project.title;
+    overlay.dataset.position = project.overlayPosition || "center";
+
+    overlay.style.color = project.overlayColor || "#ffffff";
+    overlay.style.setProperty("--overlay-size", project.overlaySize || "48px");
+
+    overlay.setAttribute("aria-hidden", "true");
+
+    cover.appendChild(image);
+    cover.appendChild(overlay);
+    link.appendChild(cover);
+
+} else {
+
+    const caption = document.createElement("div");
+    caption.className = "gallery-caption";
+    caption.textContent = project.title;
+
+    caption.style.width = image.style.width;
+    caption.style.marginInline = image.style.marginInline;
+    caption.style.marginLeft = image.style.marginLeft;
 
     link.appendChild(image);
     link.appendChild(caption);
+
+}
 
     return link;
 
