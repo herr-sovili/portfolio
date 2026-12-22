@@ -224,7 +224,8 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
         title: "Logos",
         category: "Graphic design",
         year: "2023",
-        align: "right",
+        align: "left",
+        size: "30%",
         image: "images/logos/logos1.jpg",
        
        images: [
