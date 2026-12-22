@@ -128,7 +128,7 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
         },
 
       {
-            type: "row",
+            type: "carousel",
             images: [
                 {
                     src: "images/archiveenvalise/archiveenvalise6.jpg",
