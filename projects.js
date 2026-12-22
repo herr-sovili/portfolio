@@ -187,7 +187,6 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
 
     // Homepage cover
     image: "images/avakkarten/avakkarten3.jpg",
-    offsetY: 120,
 
     // Text overlay
     overlay: true,
@@ -218,7 +217,6 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
         category: "Graphic design",
         year: "2023",
         image: "images/logos/logos1.jpg",
-        size: "60%",
        
        images: [
               "images/logos/logos1.jpg",
