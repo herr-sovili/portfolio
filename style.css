@@ -144,7 +144,7 @@ img {
 #gallery {
     display: flex;
     flex-direction: column;
-    gap: 35px;
+    gap: 80px;
 }
 
 .gallery-section {
