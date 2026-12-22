@@ -32,7 +32,7 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
         id: "algorithm",
         title: "Algorithm",
         category: "Painting",
-        image: "images/algorithm/algorithm.jpg",
+        image: "images/algorithm/algorithm3.jpg",
        
        images: [
               "images/algorithm/algorithm.jpg",
