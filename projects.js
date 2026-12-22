@@ -5,7 +5,6 @@ const projects = [
         title: "Martyrs",
         category: "Painting",
         year: "2026",
-        size: "60%",
 
         image: "images/martyrs/Martyrs.jpg",
 
@@ -35,7 +34,6 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
         title: "Algorithm",
         category: "Painting",
         year: "2026",
-        size: "100%",
         image: "images/algorithm/algorithm3.jpg",
        
        images: [
@@ -84,8 +82,6 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
     // HOMEPAGE
 
     image: "images/archiveenvalise/archiveenvalise1.jpg",
-    size: "60%",
-    align: "center",
 
     // PROJECT PAGE
 
@@ -191,7 +187,6 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
 
     // Homepage cover
     image: "images/avakkarten/avakkarten3.jpg",
-    size: "100%",
 
     // Text overlay
     overlay: true,
@@ -221,8 +216,6 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
         title: "Logos",
         category: "Graphic design",
         year: "2023",
-        size: "50%",
-       align: "right",
         image: "images/logos/logos1.jpg",
        
        images: [
@@ -263,7 +256,6 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
         id: "project-12",
         title: "Project 12",
         category: "Packaging",
-        size: "80%",
         image: "images/wandschmuck/wandschmuck1.jpg"
     }
 ];
