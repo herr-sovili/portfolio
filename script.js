@@ -77,7 +77,66 @@ if (project.align === "right") {
     overlay.style.setProperty("--overlay-size", project.overlaySize || "48px");
 
     overlay.setAttribute("aria-hidden", "true");
+// CIRCULAR TEXT OVERLAY
 
+if (project.overlayStyle === "circle") {
+
+    const ns = "http://www.w3.org/2000/svg";
+
+    const label = project.overlayText || project.title;
+    const repeat = Math.max(1, Math.min(12, Math.floor(project.overlayRepeat || 1)));
+
+    const sentence = repeat > 1
+        ? (label + " • ").repeat(repeat)
+        : label;
+
+    const letters = Array.from(sentence);
+
+    const svg = document.createElementNS(ns, "svg");
+    svg.setAttribute("viewBox", "0 0 240 240");
+    svg.setAttribute("class", "gallery-circle-svg");
+
+    const rotor = document.createElementNS(ns, "g");
+    rotor.setAttribute("class", "gallery-circle-rotor");
+
+    if (project.overlaySpin === true) {
+        rotor.classList.add("is-spinning");
+    }
+
+    const fontSize = Math.min(
+        project.overlayCircleFontSize || 22,
+        565 / Math.max(letters.length, 1)
+    );
+
+    letters.forEach((letter, index) => {
+
+        const character = document.createElementNS(ns, "text");
+        const angle = index * 360 / letters.length;
+
+        character.setAttribute("x", "120");
+        character.setAttribute("y", "30");
+        character.setAttribute("text-anchor", "middle");
+        character.setAttribute("dominant-baseline", "middle");
+        character.setAttribute("font-size", fontSize);
+        character.setAttribute("transform", `rotate(${angle} 120 120)`);
+
+        character.textContent = letter;
+
+        rotor.appendChild(character);
+
+    });
+
+    svg.appendChild(rotor);
+
+    overlay.textContent = "";
+    overlay.classList.add("gallery-overlay-circle");
+
+    overlay.style.setProperty("--circle-size", project.overlayCircleSize || "100%");
+    overlay.style.setProperty("--circle-duration", `${project.overlaySpeed || 20}s`);
+
+    overlay.appendChild(svg);
+
+}
     cover.appendChild(image);
     cover.appendChild(overlay);
     link.appendChild(cover);
