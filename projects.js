@@ -34,9 +34,11 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
         category: "Painting",
         image: "images/algorithm/algorithm.jpg",
        
-       images: "images/algorithm/algorithm.jpg",
+       images: [
+              "images/algorithm/algorithm.jpg",
                "images/algorithm/algorithm2.jpg",
-               "images/algorithm/algorithm3.jpg
+               "images/algorithm/algorithm3.jpg"
+              ]
     },
     {
         id: "project-03",
