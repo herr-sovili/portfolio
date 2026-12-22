@@ -151,7 +151,7 @@ img {
     display: grid;
     grid-template-columns: repeat(12, minmax(0, 1fr));
     column-gap: 80px;
-    row-gap: 35px;
+    row-gap: 80px;
     align-items: start;
 }
 
