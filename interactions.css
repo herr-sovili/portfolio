@@ -199,3 +199,11 @@ body:has(#homepage) {
     width: max-content;
     margin: 0 auto 35px;
 }
+/* TEMPORARILY DISABLE INTERACTIONS */
+
+#colour-palette,
+#scroll-wave,
+#wolf-interaction,
+.scroll-lines {
+    display: none !important;
+}
