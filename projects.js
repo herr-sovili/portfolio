@@ -247,7 +247,6 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
         id: "project-09",
         title: "Project 09",
         category: "Painting",
-        size: "80%",
         image: "images/neithermidwives/neithermidwives1.jpg"
     },
     {
@@ -267,6 +266,7 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
         id: "project-12",
         title: "Project 12",
         category: "Packaging",
+        size: "80%",
         image: "images/wandschmuck/wandschmuck1.jpg"
     }
 ];
