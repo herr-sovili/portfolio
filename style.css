@@ -1344,3 +1344,25 @@ body.archive-page {
     height: 100%;
     object-fit: contain;
 }
+/* EDITORIAL ROWS — EQUAL IMAGE HEIGHT */
+
+@media (min-width: 769px) {
+
+    .equal-height-row {
+        justify-content: center;
+        align-items: flex-start;
+    }
+
+    .layout-editorial .equal-height-row .project-image-figure {
+        flex: 0 0 var(--matched-width) !important;
+        width: var(--matched-width);
+        min-width: 0;
+        margin: 0;
+    }
+
+    .layout-editorial #project-images .equal-height-row .project-image-figure img {
+        width: 100%;
+        height: auto;
+    }
+
+}
