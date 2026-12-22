@@ -198,7 +198,7 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
 
        // Circular text overlay
 overlay: true,
-overlayText: "HANDPAINTED LOGO ILLUSTRATIONS  ",
+overlayText: "HANDPAINTED LOGO ILLUSTRATIONS ",
 overlayColor: "#FF5500",
 overlayPosition: "center",
 overlayStyle: "circle",
