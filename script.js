@@ -96,7 +96,7 @@ if (project.align === "right") {
     link.appendChild(caption);
 
 }
-
+link.style.setProperty("--project-offset-y", `${project.offsetY ?? 0}px`);
     return link;
 
 }
