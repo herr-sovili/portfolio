@@ -44,11 +44,18 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
               ]
     },
     {
-        id: "project-03",
-        title: "Project 03",
-        category: "Drawing",
-       visibility: "archive",
-        image: "https://picsum.photos/seed/illustration03/900/900"
+        id: "evening",
+        title: "Evening",
+        category: "Painting",
+        year: "2026",
+      
+          image: "images/evening/evening.jpg",
+       
+       images: [
+              "images/evening/evening.jpg",
+               "images/evening/evening2.jpg",
+               "images/evening/evening3.jpg"
+              ]
     },
     {
         id: "project-04",
