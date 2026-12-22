@@ -1329,3 +1329,18 @@ body.archive-page {
         flex: none !important;
     }
 }
+/* EDITORIAL CAROUSEL */
+
+.editorial-carousel .carousel-stage {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    max-height: 65svh;
+    flex: none;
+}
+
+.layout-editorial #project-images .editorial-carousel .carousel-stage img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
