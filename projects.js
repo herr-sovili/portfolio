@@ -174,7 +174,38 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
 
 
   
-  // AVAK KARTEN
+
+    // PROJECT 09
+    {
+        id: "project-09",
+        title: "Project 09",
+        category: "Painting",
+        image: "images/neithermidwives/neithermidwives1.jpg"
+    },
+
+     // LOGOS
+     {
+        id: "logos",
+        title: "Logos",
+        category: "Graphic design",
+        year: "2023",
+        image: "images/logos/logos1.jpg",
+       
+       images: [
+              "images/logos/logos1.jpg",
+         "images/logos/logos1.jpg",
+         "images/logos/logos2.jpg",
+         "images/logos/logos3.jpg",
+         "images/logos/logos4.jpg",
+         "images/logos/logos5.jpg",
+         "images/logos/logos6.jpg",
+         "images/logos/logos7.jpg",
+         "images/logos/logos8.jpg",
+               
+              ]
+    },
+
+    // AVAK KARTEN
 {
     id: "avakkarten",
     title: "Collages X Menschenerfolg AG",
@@ -209,36 +240,6 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
 
     autoplay: true
 },
-
-    // LOGOS
-     {
-        id: "logos",
-        title: "Logos",
-        category: "Graphic design",
-        year: "2023",
-        image: "images/logos/logos1.jpg",
-       
-       images: [
-              "images/logos/logos1.jpg",
-         "images/logos/logos1.jpg",
-         "images/logos/logos2.jpg",
-         "images/logos/logos3.jpg",
-         "images/logos/logos4.jpg",
-         "images/logos/logos5.jpg",
-         "images/logos/logos6.jpg",
-         "images/logos/logos7.jpg",
-         "images/logos/logos8.jpg",
-               
-              ]
-    },
-
-    // PROJECT 09
-    {
-        id: "project-09",
-        title: "Project 09",
-        category: "Painting",
-        image: "images/neithermidwives/neithermidwives1.jpg"
-    },
 
   {
         id: "project-11",
