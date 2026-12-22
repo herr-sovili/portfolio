@@ -193,7 +193,7 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
     description: `Your project description goes here.`,
 
     // Homepage cover
-    image: "images/avakkarten/avakkarten7.jpg",
+    image: "images/avakkarten/avakkarten3.jpg",
     size: "100%",
 
     // Text overlay
