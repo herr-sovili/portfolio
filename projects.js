@@ -147,7 +147,14 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
                     src: "images/archiveenvalise/archiveenvalise11.jpg",
                     caption: "peti ili sesti"
                 },
-               
+               {
+                    src: "images/archiveenvalise/archiveenvalise12.jpg",
+                    caption: "peti ili sesti"
+                },
+                {
+                    src: "images/archiveenvalise/archiveenvalise8.jpg",
+                    caption: "peti ili sesti"
+                },
             ]
         },
 
