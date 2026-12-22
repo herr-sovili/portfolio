@@ -1416,3 +1416,11 @@ body.archive-page {
         margin-top: max(-25px, var(--project-offset-y, 0px));
     }
 }
+/* STICKY HEADER */
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: #efeee8;
+}
