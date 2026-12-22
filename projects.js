@@ -164,25 +164,40 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
 
 
        
-           //PROJECT 6
+           // BLENDING IN 
     {
-        id: "project-06",
-        title: "Project 06",
+        id: "blendingin",
+        title: "Blending In",
         category: "Painting",
-        image: "https://picsum.photos/seed/art06/1400/1000"
+        year: "2026", 
+        image: "images/blendingin/blendingin.jpg"
+
+      images: [
+              "images/blendingin.blendingin.jpg",
+               "images/blendingin.blendingin2.jpg",
+               "images/blendingin.blendingin3.jpg"
+              ]
     },
+
+
+  
+   // PROJECT 07
     {
         id: "project-07",
         title: "Project 07",
         category: "Photography",
         image: "https://picsum.photos/seed/photo07/1200/800"
     },
+
+    // PROJECT 08
     {
         id: "project-08",
         title: "Project 08",
         category: "Graphic Design",
         image: "https://picsum.photos/seed/design08/900/1300"
     },
+
+    // PROJECT 09
     {
         id: "project-09",
         title: "Project 09",
