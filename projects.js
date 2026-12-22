@@ -241,6 +241,14 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
         category: "Painting",
         image: "images/neithermidwives/neithermidwives1.jpg"
     },
+
+  {
+        id: "project-11",
+        title: "Project 11",
+        category: "Illustration",
+        image: "images/wine/wine1.jpg"
+    },
+  
     {
         id: "project-10",
         title: "Project 10",
@@ -248,12 +256,7 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
         year: "2025",
         image: "images/notfordeco/notfordeco4.jpg"
     },
-    {
-        id: "project-11",
-        title: "Project 11",
-        category: "Illustration",
-        image: "images/wine/wine1.jpg"
-    },
+    
     {
         id: "project-12",
         title: "Project 12",
