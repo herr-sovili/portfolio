@@ -112,15 +112,41 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
             type: "text",
             heading: "The creative process",
             text: `This is an additional text block.
-
-I can place text anywhere between my images.`
+                   I can place text anywhere between my images.`
         },
         {
             type: "image",
             src: "images/archiveenvalise/archiveenvalise4.jpg",
             size: "70%",
             align: "center"
-        }
+        },
+
+       {
+            type: "text",
+            text: `This is an additional text block.
+                   it´s to continue explaining if needed.`
+        },
+
+      {
+            type: "row",
+            images: [
+                {
+                    src: "images/archiveenvalise/archiveenvalise5.jpg",
+                    caption: "jel i ovo treci caption"
+                },
+               {
+                    src: "images/archiveenvalise/archiveenvalise6.jpg",
+                    caption: "onda je ovo cetvrti ili peti"
+                },
+               {
+                    src: "images/archiveenvalise/archiveenvalise7.jpg",
+                    caption: "peti ili sesti"
+                },
+               
+            ]
+        },
+
+      
     ]
 },
 
