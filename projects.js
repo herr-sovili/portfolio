@@ -131,15 +131,15 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
             type: "row",
             images: [
                 {
-                    src: "images/archiveenvalise/archiveenvalise5.jpg",
+                    src: "images/archiveenvalise/archiveenvalise6.jpg",
                     caption: "jel i ovo treci caption"
                 },
                {
-                    src: "images/archiveenvalise/archiveenvalise6.jpg",
+                    src: "images/archiveenvalise/archiveenvalise9.jpg",
                     caption: "onda je ovo cetvrti ili peti"
                 },
                {
-                    src: "images/archiveenvalise/archiveenvalise7.jpg",
+                    src: "images/archiveenvalise/archiveenvalise11.jpg",
                     caption: "peti ili sesti"
                 },
                
