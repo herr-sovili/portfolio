@@ -1175,3 +1175,60 @@ document.addEventListener(
     "DOMContentLoaded",
     buildCustomCursor
 );
+
+// EDITORIAL ROWS — EQUAL IMAGE HEIGHT
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    document.querySelectorAll(".editorial-row").forEach(row => {
+
+        const figures = [...row.querySelectorAll(".project-image-figure")];
+
+        const images = figures.map(figure => figure.querySelector("img"));
+
+        const weights = figures.map(figure =>
+            parseFloat(figure.style.flexGrow) || 1
+        );
+
+        function resizeRow() {
+
+            if (images.length < 2 ||
+                images.some(img => !img || !img.naturalWidth || !img.naturalHeight)) return;
+
+            const gap = parseFloat(getComputedStyle(row).columnGap) || 0;
+            const available = row.clientWidth - gap * (images.length - 1);
+
+            if (available <= 0) return;
+
+            const totalWeight = weights.reduce((sum, weight) => sum + weight, 0);
+
+            const ratios = images.map(img =>
+                img.naturalWidth / img.naturalHeight
+            );
+
+            const height = Math.min(...ratios.map((ratio, i) =>
+                (available * weights[i] / totalWeight) / ratio
+            ));
+
+            figures.forEach((figure, i) => {
+                figure.style.setProperty(
+                    "--matched-width",
+                    `${height * ratios[i]}px`
+                );
+            });
+
+            row.classList.add("equal-height-row");
+        }
+
+        images.forEach(img => {
+            if (img) img.addEventListener("load", resizeRow);
+        });
+
+        const observer = new ResizeObserver(resizeRow);
+        observer.observe(row);
+
+        resizeRow();
+
+    });
+
+});
