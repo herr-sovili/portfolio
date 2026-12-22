@@ -150,7 +150,7 @@ img {
 .gallery-section {
     display: grid;
     grid-template-columns: repeat(12, minmax(0, 1fr));
-    column-gap: 40px;
+    column-gap: 80px;
     row-gap: 35px;
     align-items: start;
 }
