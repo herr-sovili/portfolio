@@ -268,7 +268,7 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
         image: "images/wandschmuck/wandschmuck1.jpg",
       
       overlay: true,
-      overlayText: "Wandschmuck Wandschmuck Wandschmuck",
+      overlayText: "Wandschmuck Exhibition",
       overlayColor: "#ffffff",
       overlaySize: "160px",
       overlayPosition: "center",
