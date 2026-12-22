@@ -1413,6 +1413,6 @@ body.archive-page {
 
 @media (min-width: 769px) {
     .gallery-item {
-        top: var(--project-offset-y, 0px);
+        margin-top: max(-25px, var(--project-offset-y, 0px));
     }
 }
