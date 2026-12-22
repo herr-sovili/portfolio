@@ -222,6 +222,7 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
         category: "Graphic design",
         year: "2023",
         size: "50%",
+       align: "right",
         image: "images/logos/logos1.jpg",
        
        images: [
