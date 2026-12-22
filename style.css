@@ -144,14 +144,14 @@ img {
 #gallery {
     display: flex;
     flex-direction: column;
-    gap: 100px;
+    gap: 60px;
 }
 
 .gallery-section {
     display: grid;
     grid-template-columns: repeat(12, minmax(0, 1fr));
     column-gap: var(--grid-gap);
-    row-gap: 70px;
+    row-gap: 35px;
     align-items: start;
 }
 
