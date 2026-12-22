@@ -29,11 +29,14 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
         autoplay: true
     },
     {
-        id: "project-02",
-        title: "Project 02",
-        layout: "editorial",
-        category: "Graphic Design",
-        image: "https://picsum.photos/seed/design02/1200/800"
+        id: "algorithm",
+        title: "Algorithm",
+        category: "Painting",
+        image: "images/algorithm/algorithm.jpg",
+       
+       images: "images/algorithm/algorithm.jpg",
+               "images/algorithm/algorithm2.jpg",
+               "images/algorithm/algorithm3.jpg
     },
     {
         id: "project-03",
