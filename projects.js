@@ -239,15 +239,14 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
         id: "project-09",
         title: "Project 09",
         category: "Painting",
-        image: "images/neithermidwives/neithermidwives1.jpg",
-        size: "120%"
+        image: "images/neithermidwives/neithermidwives1.jpg"
     },
     {
         id: "project-10",
         title: "Project 10",
         category: "Other Projects",
         year: "2025",
-        image: "images/notfordeco/notfordeco1.jpg"
+        image: "images/notfordeco/notfordeco4.jpg"
     },
     {
         id: "project-11",
