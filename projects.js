@@ -114,11 +114,15 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
             text: `This is an additional text block.
                    I can place text anywhere between my images.`
         },
-        {
-            type: "image",
-            src: "images/archiveenvalise/archiveenvalise4.jpg",
-            size: "70%",
-            align: "center"
+      {
+            type: "row",
+            images: [
+                {
+                    src: "images/archiveenvalise/archiveenvalise4.jpg",
+                    caption: "drugi caption"
+                },
+                "images/archiveenvalise/archiveenvalise10.jpg"
+            ]
         },
 
        {
@@ -141,30 +145,6 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
                 },
                {
                     src: "images/archiveenvalise/archiveenvalise11.jpg",
-                    caption: "peti ili sesti"
-                },
-               
-            ]
-        },
-       {
-            type: "image",
-            src: "images/archiveenvalise/archiveenvalise10.jpg",
-            size: "70%",
-            align: "center"
-        },
-      {
-            type: "row",
-            images: [
-                {
-                    src: "images/archiveenvalise/archiveenvalise12.jpg",
-                    caption: "jel i ovo treci caption"
-                },
-               {
-                    src: "images/archiveenvalise/archiveenvalise7.jpg",
-                    caption: "onda je ovo cetvrti ili peti"
-                },
-               {
-                    src: "images/archiveenvalise/archiveenvalise8.jpg",
                     caption: "peti ili sesti"
                 },
                
