@@ -36,7 +36,6 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
         category: "Painting",
         year: "2026",
         size: "120%",
-        align: "right",
         image: "images/algorithm/algorithm3.jpg",
        
        images: [
@@ -51,7 +50,6 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
         title: "Evening",
         category: "Painting",
         year: "2026",
-        size: "60%",
       
           image: "images/evening/evening.jpg",
        
@@ -87,7 +85,6 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
 
     image: "images/archiveenvalise/archiveenvalise1.jpg",
     size: "60%",
-    align: "center",
 
     // PROJECT PAGE
 
@@ -223,8 +220,7 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
         title: "Logos",
         category: "Graphic design",
         year: "2023",
-        align: "center",
-        size: "30%",
+        size: "50%",
         image: "images/logos/logos1.jpg",
        
        images: [
