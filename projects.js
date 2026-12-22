@@ -197,7 +197,6 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
         image: "images/logos/logos1.jpg",
        
        images: [
-              "images/logos/logos1.jpg",
          "images/logos/logos1.jpg",
          "images/logos/logos2.jpg",
          "images/logos/logos3.jpg",
