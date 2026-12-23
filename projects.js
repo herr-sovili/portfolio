@@ -364,6 +364,7 @@ overlayRepeat: 1,
     // Homepage
 
     image: "images/wederendungen/wederendungen2.jpg",
+  coverVideo: "images/wederendungen/Wurstschatztest.mp4",
     overlay: true,
     overlayText: "Wederendungen",
     overlayColor: "#ff5500",
