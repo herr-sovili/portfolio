@@ -157,3 +157,77 @@ body.home-page {
 .home-page .site-footer {
     display: none;
 }
+/* NEWS TICKER DESIGN */
+
+:root {
+    --ticker-background: #ff5000;
+    --ticker-colour: #171717;
+    --ticker-font-size: 15px;
+    --ticker-padding: 10px;
+}
+
+#news-ticker {
+    width: 100%;
+    flex-shrink: 0;
+    border: none;
+    overflow: hidden;
+    background: var(--ticker-background);
+    color: var(--ticker-colour);
+    padding: var(--ticker-padding) 0;
+    font-family: var(--font-body);
+    font-size: var(--ticker-font-size);
+    letter-spacing: 2px;
+    white-space: nowrap;
+    text-transform: uppercase;
+}
+
+.news-ticker-track {
+    display: flex;
+    width: max-content;
+    animation: ticker-scroll
+        var(--ticker-speed, 25s)
+        linear infinite;
+}
+
+.news-ticker-group {
+    display: flex;
+    min-width: 100vw;
+    justify-content: space-around;
+    align-items: center;
+    gap: 50px;
+    padding-right: 50px;
+}
+
+@keyframes ticker-scroll {
+
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+
+}
+
+#news-ticker.paused .news-ticker-track {
+    animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .news-ticker-track {
+        animation: none;
+        width: 100%;
+    }
+
+    .news-ticker-group {
+        white-space: normal;
+    }
+
+    .news-ticker-group + .news-ticker-group,
+    .news-ticker-group span:not(:first-child) {
+        display: none;
+    }
+
+}
