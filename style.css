@@ -1104,7 +1104,7 @@ body:has(#homepage) {
     --font: var(--font-body);
     --archive-mono: var(--font-mono);
 
-    --name-size: 28px;
+    --name-size: 48px;
     --name-weight: 700;
 
     --navigation-size: 15px;
