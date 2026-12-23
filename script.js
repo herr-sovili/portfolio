@@ -1354,3 +1354,37 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
 });
+// ACTIVE NAVIGATION PAGE
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    const page =
+        window.location.pathname.split("/").pop() || "index.html";
+
+    const category = new URLSearchParams(
+        window.location.search
+    ).get("category");
+
+    const categoryPage = page === "work.html" && category;
+
+    const activePage = categoryPage
+        ? "index-of-work.html"
+        : page;
+
+    document.querySelectorAll(".navigation a").forEach(link => {
+
+        const destination =
+            new URL(link.href).pathname.split("/").pop();
+
+        if (destination === activePage) {
+
+            link.setAttribute(
+                "aria-current",
+                categoryPage ? "location" : "page"
+            );
+
+        }
+
+    });
+
+});
