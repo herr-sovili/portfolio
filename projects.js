@@ -192,7 +192,7 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
                "images/neithermidwives/neithermidwives2.jpg",
                "images/neithermidwives/neithermidwives3.jpg",
                "images/neithermidwives/neithermidwives4.jpg"
-              ]
+              ],
       autoplay: true
     },
 
