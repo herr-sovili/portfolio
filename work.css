@@ -139,3 +139,73 @@
 .work-page .navigation {
     flex-wrap: wrap;
 }
+/* INTERACTIVE MASONRY BRICKS */
+
+.interaction-brick {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    aspect-ratio: var(--interaction-ratio, 1 / 1);
+    container-type: inline-size;
+    gap: 12px;
+}
+
+/* RESET OLD FLOATING POSITIONS */
+
+.interaction-brick > #colour-palette,
+.interaction-brick > #scroll-wave,
+.interaction-brick > #wolf-interaction,
+.interaction-brick > .scroll-lines {
+    position: static;
+    inset: auto;
+    transform: none;
+    translate: none;
+    margin: 0;
+}
+
+/* COLOUR PALETTE */
+
+.interaction-brick > #colour-palette {
+    display: grid;
+    width: max-content;
+    --palette-dot-size: clamp(16px, 8cqw, 24px);
+    --palette-gap: clamp(6px, 4cqw, 12px);
+}
+
+/* HORIZONTAL SCROLL WAVE */
+
+.interaction-brick > #scroll-wave {
+    display: flex;
+    flex-direction: row;
+    width: auto;
+    height: auto;
+
+    --wave-width: min(
+        24px,
+        calc(60cqw / var(--wave-count, 24))
+    );
+
+    --wave-gap: min(
+        16px,
+        calc(30cqw / var(--wave-count, 24))
+    );
+}
+
+/* WOLF */
+
+.interaction-brick > #wolf-interaction {
+    display: block !important;
+    width: 100%;
+    max-width: 460px;
+    aspect-ratio: 460 / 345;
+    height: auto;
+    border: none;
+}
+
+/* SCROLL LINES */
+
+.interaction-brick > .scroll-lines {
+    display: flex;
+    max-width: 100%;
+}
