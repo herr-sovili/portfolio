@@ -61,7 +61,7 @@ document.addEventListener("DOMContentLoaded", () => {
         image.src = project.homepageImage || project.image;
         image.alt = project.title;
 
-        title.textContent = project.title + " ↗";
+        title.textContent = project.title;
 
         title.href =
             `project.html?id=${encodeURIComponent(project.id)}`;
@@ -85,7 +85,33 @@ document.addEventListener("DOMContentLoaded", () => {
 
     next.addEventListener("click", () => navigate(1));
 
-    artwork.addEventListener("click", () => navigate(1));
+    artwork.addEventListener("click", event => {
+
+    const bounds = artwork.getBoundingClientRect();
+
+    const middle = bounds.left + bounds.width / 2;
+
+    navigate(
+        event.detail !== 0 && event.clientX < middle
+            ? -1
+            : 1
+    );
+
+});
+
+artwork.addEventListener("keydown", event => {
+
+    if (event.key === "ArrowLeft") {
+        event.preventDefault();
+        navigate(-1);
+    }
+
+    if (event.key === "ArrowRight") {
+        event.preventDefault();
+        navigate(1);
+    }
+
+});
 
     if (slides.length === 1) {
 
