@@ -152,3 +152,8 @@ body.home-page {
 #home-year {
     display: none;
 }
+/* HIDE HOMEPAGE FOOTER */
+
+.home-page .site-footer {
+    display: none;
+}
