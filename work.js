@@ -40,14 +40,14 @@ const interactionBricks = [
         size:"50%",
         after: 12,
         ratio: "3 / 1",
-        enabled: true
+        enabled: false
     },
 
     {
         interaction: "wolf",
         after: 10,
         ratio: "4 / 1",
-        enabled: true
+        enabled: false
     },
 
     {
