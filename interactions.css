@@ -205,5 +205,5 @@ body:has(#homepage) {
 #scroll-wave,
 #wolf-interaction,
 .scroll-lines {
-    display: none !important;
+    /* display: none !important; */
 }
