@@ -1465,3 +1465,10 @@ body.archive-page {
 .work-page .site-header {
     background-color: #ffffff;
 }
+/* MATCH HEADER TO PAGE BACKGROUND */
+
+.site-header,
+.home-page .site-header,
+.work-page .site-header {
+    background-color: inherit;
+}
