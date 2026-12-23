@@ -1459,3 +1459,9 @@ body.archive-page {
         animation: none;
     }
 }
+/* WHITE HEADER — HOME AND WORK */
+
+.home-page .site-header,
+.work-page .site-header {
+    background-color: #ffffff;
+}
