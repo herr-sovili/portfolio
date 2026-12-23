@@ -352,4 +352,72 @@ overlayRepeat: 1,
     ],
       autoplay: true
     },
+
+  // WEDERENDUNGEN
+{
+    // General Information
+
+    id: "wederendungen",
+    title: "Wederendungen",
+    category: "Illustration",
+    year: "2021",
+    layout: "editorial",
+
+    // Homepage
+
+    image: "images/wederendungen/wederendungen6.jpg",
+    overlay: true,
+    overlayText: "Wederendungen",
+    overlayColor: "#ff5500",
+    overlaySize: "160px",
+    overlayPosition: "center",
+
+    // PROJECT PAGE
+
+    content: [
+        {
+            type: "image",
+            src: "images/wederendungen/wederendungen6.jpg",
+            caption: "dimensions 100x60cm"
+        },
+        {
+            type: "row",
+            images: [
+                {
+                    src: "images/wederendungen/wederendungen2.jpg",
+                    caption: "drugi caption"
+                },
+                "images/wederendungen/wederendungen3.jpg"
+            ]
+        },
+        {
+            type: "text",
+            heading: "The creative process",
+            text: `This is an additional text block.
+                   I can place text anywhere between my images.`
+        },
+      {
+            type: "row",
+            images: [
+                {
+                    src: "images/wederendungen/wederendungen4.jpg",
+                    caption: "drugi caption"
+                },
+               "images/wederendungen/wederendungen5.jpg"
+            ]
+        },
+
+       {
+            type: "text",
+            text: `This is an additional text block.
+                   it´s to continue explaining if needed.`
+        },
+
+      
+            ]
+        },
+
+      
+    ]
+},
 ];
