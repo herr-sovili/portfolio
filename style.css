@@ -1472,3 +1472,10 @@ body.archive-page {
 .work-page .site-header {
     background-color: inherit;
 }
+/* ACTIVE NAVIGATION ITEM */
+
+.navigation a[aria-current] {
+    text-decoration: line-through;
+    text-decoration-color: var(--accent);
+    text-decoration-thickness: 2px;
+}
