@@ -363,7 +363,7 @@ overlayRepeat: 1,
 
     // Homepage
 
-    image: "images/wederendungen/wederendungen6.jpg",
+    image: "images/wederendungen/wederendungen2.jpg",
     overlay: true,
     overlayText: "Wederendungen",
     overlayColor: "#ff5500",
