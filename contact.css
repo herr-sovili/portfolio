@@ -1,0 +1,104 @@
+/* CONTACT PAGE */
+
+body.contact-page {
+    background: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+#contact-content {
+    width: 90%;
+    max-width: 1200px;
+    margin: 60px auto 100px;
+    flex: 1;
+    font-family: var(--font-body);
+}
+
+
+/* HEADING */
+
+#contact-content h1 {
+    font-family: var(--font-heading);
+    font-size: clamp(30px, 4vw, 56px);
+    font-weight: 600;
+    margin: 0 0 45px;
+}
+
+
+/* EMAIL */
+
+.contact-email {
+    margin-bottom: 30px;
+}
+
+.contact-label {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 13px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.contact-email a {
+    font-size: clamp(20px, 3.5vw, 48px);
+    font-weight: 500;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.contact-email a span {
+    color: var(--accent, #ff5000);
+}
+
+
+/* LOCATION */
+
+.contact-location {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 60px;
+}
+
+
+/* EXTERNAL LINKS */
+
+.contact-links {
+    max-width: 650px;
+    border-bottom: 1px solid #d5d5d5;
+}
+
+.contact-links a {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 20px;
+    padding: 18px 0;
+    border-top: 1px solid #d5d5d5;
+    text-decoration: none;
+}
+
+.contact-links a span {
+    color: var(--accent, #ff5000);
+}
+
+.contact-links a:hover,
+.contact-email a:hover {
+    color: var(--accent, #ff5000);
+}
+
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    #contact-content {
+        margin-top: 30px;
+        margin-bottom: 60px;
+    }
+
+    .contact-location {
+        font-size: 16px;
+    }
+
+}
