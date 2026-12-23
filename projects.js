@@ -458,10 +458,10 @@ overlayRepeat: 1,
 
       
              ]
-    }
+    },
 
   // MAGNUS HIRSHFELD
-{
+  {
     // General information
 
     id: "hirschfeld",
