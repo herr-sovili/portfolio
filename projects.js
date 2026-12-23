@@ -323,7 +323,7 @@ overlayRepeat: 1,
         "images/wandschmuck/wandschmuck7.jpg",
         "images/wandschmuck/wandschmuck8.jpg"
     ],
-      autoplay: true 
+      autoplay: true, 
       
       overlay: true,
       overlayText: "Wandschmuck Exhibition",
