@@ -71,7 +71,7 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
 
   // ARCHIVE-EN-VALISE
 {
-    // GENERAL INFORMATION
+    // General information
 
     id: "archive-en-valise",
     title: "Archive-en-Valise",
@@ -79,7 +79,7 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
     year: "2015",
     layout: "editorial",
 
-    // HOMEPAGE
+    // Workpage cover
 
     image: "images/archiveenvalise/archiveenvalise1.jpg",
     overlay: true,
@@ -88,7 +88,7 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
     overlaySize: "160px",
     overlayPosition: "center",
 
-    // PROJECT PAGE
+    // Project page
 
     content: [
         {
@@ -162,7 +162,7 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
 
 
        
-           // BLENDING IN 
+  // BLENDING IN 
     {
         id: "blendingin",
         title: "Blending In",
@@ -180,12 +180,20 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
 
   
 
-    // PROJECT 09
+    // NEITHER MIDWIVES
     {
-        id: "project-09",
-        title: "Project 09",
+        id: "neithermidwives",
+        title: "Neither Midwives, nor Border Guards nor Undertaker",
         category: "Painting",
-        image: "images/neithermidwives/neithermidwives1.jpg"
+        image: "images/neithermidwives/neithermidwives1.jpg",
+
+      images: [
+              "images/neithermidwives/neithermidwives1.jpg",
+               "images/neithermidwives/neithermidwives2.jpg",
+               "images/neithermidwives/neithermidwives3.jpg",
+               "images/neithermidwives/neithermidwives4.jpg"
+              ]
+      autoplay: true
     },
 
      // LOGOS
@@ -284,7 +292,18 @@ overlayRepeat: 1,
         title: "Project 10",
         category: "Other Projects",
         year: "2025",
-        image: "images/notfordeco/notfordeco4.jpg"
+        image: "images/notfordeco/notfordeco4.jpg",
+
+      images: [
+        "images/notfordeco/notfordeco1.jpg",
+        "images/notfordeco/notfordeco2.jpg",
+        "images/notfordeco/notfordeco3.jpg",
+        "images/notfordeco/notfordeco4.jpg",
+        "images/notfordeco/notfordeco5.jpg",
+        "images/notfordeco/notfordeco6.jpg",
+        "images/notfordeco/notfordeco7.jpg"
+    ],
+      autoplay: true 
     },
 
 
