@@ -1,24 +1,22 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Igor Sovilj — Portfolio</title>
-    <meta name="description" content="Igor Sovilj — Art, design and selected projects.">
 
     <link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="interactions.css">
+    <link rel="stylesheet" href="home.css">
 
-<script src="projects.js" defer></script>
-<script src="script.js" defer></script>
-<script src="interactions.js" defer></script>
+    <script src="projects.js" defer></script>
+    <script src="script.js" defer></script>
+    <script src="home.js" defer></script>
 </head>
 
-<body>
+<body class="home-page">
 
-    <!-- Navigation -->
     <header class="site-header">
 
         <a class="site-name" href="./">
@@ -26,6 +24,7 @@
         </a>
 
         <nav class="navigation">
+            <a href="work.html">Work</a>
             <a href="index-of-work.html">Index</a>
             <a href="archive.html">Archive</a>
             <a href="about.html">About</a>
@@ -34,19 +33,41 @@
 
     </header>
 
-    <!-- Optional news ticker -->
-    <div id="news-ticker" hidden></div>
+    <main id="home-carousel">
 
-    <!-- Homepage -->
-    <main id="homepage">
+        <h1 class="home-heading">Latest</h1>
 
-        <!-- Dynamic gallery -->
-        <section id="gallery" aria-label="Selected works">
-        </section>
+        <div class="carousel-stage home-stage">
+
+            <button id="home-prev" class="home-arrow"
+                aria-label="Previous artwork">
+                ←
+            </button>
+
+            <button id="home-artwork" class="home-artwork"
+                aria-label="Next artwork">
+
+                <img id="home-image" class="active" alt="">
+
+            </button>
+
+            <button id="home-next" class="home-arrow"
+                aria-label="Next artwork">
+                →
+            </button>
+
+        </div>
+
+        <div class="home-caption" aria-live="polite">
+
+            <a id="home-title"></a>
+
+            <div id="home-year"></div>
+
+        </div>
 
     </main>
 
-    <!-- Footer -->
     <footer class="site-footer">
         <span>© Igor Sovilj</span>
         <a href="contact.html">Contact</a>
