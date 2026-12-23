@@ -1322,3 +1322,21 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
 });
+// ADD WORK TO MAIN NAVIGATION
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    document.querySelectorAll(".navigation").forEach(nav => {
+
+        if (nav.querySelector('a[href="work.html"]')) return;
+
+        const link = document.createElement("a");
+
+        link.href = "work.html";
+        link.textContent = "Work";
+
+        nav.prepend(link);
+
+    });
+
+});
