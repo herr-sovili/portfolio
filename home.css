@@ -90,7 +90,7 @@ body.home-page {
 }
 
 #home-title {
-    font-family: var(--font-body);
+    font-family: var(--font-heading);
     font-size: var(--home-title-size);
     text-transform: uppercase;
     letter-spacing: 2px;
