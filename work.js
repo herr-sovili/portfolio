@@ -142,7 +142,56 @@ entries.forEach((project, index) => {
 
         item.setAttribute("aria-label", project.title);
 
-        const image = item.querySelector("img");
+        let image = item.querySelector("img");
+
+// VIDEO COVER
+
+if (project.coverVideo && !textOnly && image) {
+
+    const video = document.createElement("video");
+
+    video.poster = project.image;
+    video.loop = true;
+    video.muted = true;
+    video.defaultMuted = true;
+    video.playsInline = true;
+    video.preload = "none";
+
+    video.style.cssText = image.style.cssText;
+
+    image.replaceWith(video);
+    image = video;
+
+    const videoObserver = new IntersectionObserver(entries => {
+
+        entries.forEach(entry => {
+
+            if (
+                entry.isIntersecting &&
+                !window.matchMedia(
+                    "(prefers-reduced-motion: reduce)"
+                ).matches
+            ) {
+
+                if (!video.src) {
+                    video.src = project.coverVideo;
+                }
+
+                video.play().catch(() => {});
+
+            } else {
+
+                video.pause();
+
+            }
+
+        });
+
+    }, { threshold: 0.1 });
+
+    videoObserver.observe(video);
+
+}
 
         const cover = item.querySelector(
             ".gallery-cover-overlay"
