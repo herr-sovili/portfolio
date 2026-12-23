@@ -308,6 +308,7 @@ const collisionSettings = {
 // AUTOMATIC COLLISION PROTECTION
 
 function buildCollisionProtection() {
+    if (document.getElementById("work-gallery")) return;
 
     const homepage = document.getElementById("homepage");
 
@@ -459,3 +460,52 @@ document.addEventListener(
     "DOMContentLoaded",
     buildCollisionProtection
 );
+// MOUNT INTERACTIONS INTO MASONRY BRICKS
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    const gallery = document.getElementById("work-gallery");
+
+    if (!gallery) return;
+
+    const interactions = {
+        palette: "#colour-palette",
+        wave: "#scroll-wave",
+        wolf: "#wolf-interaction",
+        lines: ".scroll-lines"
+    };
+
+    Object.entries(interactions).forEach(([name, selector]) => {
+
+        const tile = gallery.querySelector(
+            `[data-interaction="${name}"]`
+        );
+
+        const elements = document.querySelectorAll(selector);
+
+        if (tile) {
+
+            elements.forEach(element => {
+                tile.appendChild(element);
+            });
+
+            if (name === "wave") {
+                tile.style.setProperty(
+                    "--wave-count",
+                    waveSettings.bars
+                );
+            }
+
+        } else {
+
+            elements.forEach(element => element.remove());
+
+            if (name === "palette" && elements.length) {
+                document.body.style.backgroundColor = "";
+            }
+
+        }
+
+    });
+
+});
