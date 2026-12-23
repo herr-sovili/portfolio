@@ -258,10 +258,10 @@ overlayRepeat: 1,
 },
 
   {
-        id: "project-11",
-        title: "Project 11",
+        id: "kolo",
+        title: "Kolo",
         category: "Illustration",
-        image: "images/kolo/kolo1.jpg"
+        image: "images/kolo/kolo2.jpg"
     },
   
     {
