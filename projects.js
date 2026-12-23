@@ -482,11 +482,7 @@ overlayRepeat: 1,
     // Project page
 
     content: [
-        {
-            type: "image",
-            src: "images/hirschfeld/hirschfeld10.jpg",
-            caption: "prvi caption"
-        },
+        
         {
             type: "row",
             images: [
