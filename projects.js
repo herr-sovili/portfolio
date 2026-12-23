@@ -257,13 +257,28 @@ overlayRepeat: 1,
     autoplay: true
 },
 
+  // KOLO
   {
         id: "kolo",
         title: "Kolo",
         category: "Illustration",
         image: "images/kolo/kolo2.jpg"
+
+     // Carousel
+     
+     images: [
+        "images/kolo/kolo1.jpg",
+        "images/kolo/kolo2.jpg",
+        "images/kolo/kolo2.jpg",
+        "images/kolo/kolo2.jpg",
+        "images/kolo/kolo2.jpg",
+        "images/kolo/kolo2.jpg",
+    ],
+      autoplay: true
     },
-  
+
+
+  // NOT FOR DECO
     {
         id: "project-10",
         title: "Project 10",
@@ -271,7 +286,9 @@ overlayRepeat: 1,
         year: "2025",
         image: "images/notfordeco/notfordeco4.jpg"
     },
-    
+
+
+  // WANDSCHMUCK
     {
         id: "project-12",
         title: "Project 12",
@@ -284,6 +301,9 @@ overlayRepeat: 1,
       overlaySize: "160px",
       overlayPosition: "center",
     },
+
+
+  // WINES
    {
         id: "project-11",
         title: "Project 11",
