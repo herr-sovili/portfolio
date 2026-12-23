@@ -1,0 +1,123 @@
+/* HOMEPAGE — DISPLAY SETTINGS */
+
+:root {
+    --home-image-height: 62svh;
+    --home-image-max-height: 750px;
+    --home-arrow-size: 32px;
+    --home-title-size: 24px;
+}
+
+/* HOMEPAGE LAYOUT */
+
+body.home-page {
+    background: #ffffff;
+    background-image: none;
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+}
+
+.home-page .navigation {
+    flex-wrap: wrap;
+}
+
+#home-carousel {
+    flex: 1;
+    padding: 25px var(--page-margin) 40px;
+    text-align: center;
+}
+
+.home-heading {
+    font-size: 15px;
+    font-weight: 400;
+    letter-spacing: 4px;
+    margin: 0 0 25px;
+}
+
+/* ARTWORK STAGE */
+
+#home-carousel .home-stage {
+    display: grid;
+    grid-template-columns: 40px minmax(0, 1fr) 40px;
+    align-items: center;
+    justify-items: center;
+    gap: 20px;
+    height: min(
+        var(--home-image-height),
+        var(--home-image-max-height)
+    );
+    background: transparent;
+}
+
+.home-artwork {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 100%;
+    padding: 0;
+    border: none;
+    background: transparent;
+}
+
+#home-carousel .carousel-stage img.active {
+    position: static;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: min(
+        var(--home-image-height),
+        var(--home-image-max-height)
+    );
+    object-fit: contain;
+    opacity: 1;
+}
+
+/* ORANGE ARROWS */
+
+.home-arrow {
+    background: none;
+    border: none;
+    color: var(--accent);
+    font-size: var(--home-arrow-size);
+    padding: 0;
+    cursor: pointer;
+}
+
+/* PROJECT TITLE */
+
+.home-caption {
+    margin-top: 25px;
+}
+
+#home-title {
+    font-family: var(--font-body);
+    font-size: var(--home-title-size);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+#home-title:hover {
+    color: var(--accent);
+}
+
+#home-year {
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    :root {
+        --home-image-height: 55svh;
+        --home-arrow-size: 24px;
+        --home-title-size: 18px;
+    }
+
+    #home-carousel .home-stage {
+        grid-template-columns: 24px minmax(0, 1fr) 24px;
+        gap: 8px;
+    }
+
+}
