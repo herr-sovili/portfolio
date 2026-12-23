@@ -288,8 +288,8 @@ overlayRepeat: 1,
 
   // NOT FOR DECO
     {
-        id: "project-10",
-        title: "Project 10",
+        id: "notfordeco",
+        title: "Not for decorative purposes only",
         category: "Other Projects",
         year: "2025",
         image: "images/notfordeco/notfordeco4.jpg",
@@ -309,9 +309,9 @@ overlayRepeat: 1,
 
   // WANDSCHMUCK
     {
-        id: "project-12",
-        title: "Project 12",
-        category: "Packaging",
+        id: "wandschmuck",
+        title: "Wandschmuck",
+        category: "Curatorial",
         image: "images/wandschmuck/wandschmuck1.jpg",
       images: [
         "images/wandschmuck/wandschmuck1.jpg",
@@ -335,9 +335,9 @@ overlayRepeat: 1,
 
   // WINES
    {
-        id: "project-11",
-        title: "Project 11",
-        category: "Illustration",
+        id: "wines",
+        title: "Label Art",
+        category: "Design",
         image: "images/wine/wine1.jpg",
      images: [
         "images/wine/wine1.jpg",
