@@ -262,7 +262,7 @@ overlayRepeat: 1,
         id: "kolo",
         title: "Kolo",
         category: "Illustration",
-        image: "images/kolo/kolo2.jpg"
+        image: "images/kolo/kolo2.jpg",
 
      // Carousel
      
