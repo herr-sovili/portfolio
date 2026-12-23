@@ -37,6 +37,7 @@ const interactionBricks = [
 
     {
         interaction: "wave",
+        size:"50%",
         after: 12,
         ratio: "3 / 1",
         enabled: true
