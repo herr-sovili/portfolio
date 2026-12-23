@@ -1,0 +1,141 @@
+/* WORK — MASONRY SETTINGS */
+
+:root {
+    --work-columns: 4;
+    --work-column-gap: 40px;
+    --work-row-gap: 40px;
+}
+
+#work-gallery {
+    display: grid;
+    grid-template-columns: repeat(
+        var(--work-columns), minmax(0, 1fr)
+    );
+    grid-auto-rows: 4px;
+    grid-auto-flow: row dense;
+    column-gap: var(--work-column-gap);
+    align-items: start;
+}
+
+.work-brick {
+    min-width: 0;
+    align-self: start;
+}
+
+.work-brick > .gallery-item {
+    margin: 0;
+    max-width: 100%;
+}
+
+.work-brick img {
+    max-width: 100%;
+    aspect-ratio: auto 4 / 5;
+}
+
+
+/* TEXT-ONLY COVERS */
+
+.work-text-cover {
+    overflow: hidden;
+}
+
+.work-text-cover .gallery-overlay-text {
+    font-size: min(var(--overlay-size), 20cqw);
+    white-space: pre-line;
+}
+
+
+/* VERTICAL TEXT */
+
+.gallery-overlay-text[data-style="vertical"] {
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+}
+
+.gallery-overlay-text[data-style="vertical-up"] {
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+    rotate: 180deg;
+}
+
+
+/* ANIMATED TYPOGRAPHY */
+
+.gallery-overlay-text[data-animation="float"] {
+    animation: work-text-float
+        var(--text-duration, 6s)
+        ease-in-out infinite;
+}
+
+@keyframes work-text-float {
+    0%, 100% {
+        translate: 0 -4%;
+    }
+
+    50% {
+        translate: 0 4%;
+    }
+}
+
+
+/* CUSTOM COVER SHAPES */
+
+.work-cover-frame[data-shape="rounded"] {
+    border-radius: var(--cover-radius, 24px);
+    overflow: hidden;
+}
+
+.work-cover-frame[data-shape="beveled"] {
+    clip-path: polygon(
+        var(--cover-bevel) 0,
+        calc(100% - var(--cover-bevel)) 0,
+        100% var(--cover-bevel),
+        100% calc(100% - var(--cover-bevel)),
+        calc(100% - var(--cover-bevel)) 100%,
+        var(--cover-bevel) 100%,
+        0 calc(100% - var(--cover-bevel)),
+        0 var(--cover-bevel)
+    );
+}
+
+.work-cover-frame[data-shape="round"] {
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    overflow: hidden;
+    object-fit: cover;
+}
+
+.gallery-cover-overlay[data-shape="round"] > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* RESPONSIVE MASONRY */
+
+@media (max-width: 1000px) {
+    :root {
+        --work-columns: 3;
+        --work-column-gap: 25px;
+        --work-row-gap: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    :root {
+        --work-columns: 2;
+        --work-column-gap: 20px;
+        --work-row-gap: 25px;
+    }
+}
+
+@media (max-width: 480px) {
+    :root {
+        --work-columns: 1;
+    }
+}
+
+.work-page .navigation {
+    flex-wrap: wrap;
+}
