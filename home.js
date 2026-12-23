@@ -140,7 +140,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const ticker = document.getElementById("news-ticker");
 
-    if (!ticker || !newsTickerSettings.enabled) return;
+    const category = new URLSearchParams(
+    window.location.search
+).get("category");
+
+if (!ticker || !newsTickerSettings.enabled || category) return;
 
     const track = document.createElement("div");
 
