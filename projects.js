@@ -309,5 +309,47 @@ overlayRepeat: 1,
         title: "Project 11",
         category: "Illustration",
         image: "images/wine/wine1.jpg"
-    }
+    },
+
+  // TANTE AUS DE
+  {
+        id: "tad",
+        title: "Collab with Mila Panic",
+        category: "Design",
+        image: "images/tad/tad1.jpg",
+        year:"2022", 
+
+     // Carousel
+     
+     images: [
+        "images/tad/tad1.jpg",
+        "images/tad/tad2.jpg",
+        "images/tad/tad3.jpg",
+        "images/tad/tad4.jpg",
+        "images/tad/tad5.jpg",
+        "images/tad/tad6.jpg",
+    ],
+      autoplay: true
+    },
+
+     // WENEVER
+  {
+        id: "wenever",
+        title: "We never hold hands in public",
+        category: "Painting",
+        image: "images/tad/tad1.jpg",
+        year: "2024",
+
+     // Carousel
+     
+     images: [
+        "images/tad/tad1.jpg",
+        "images/tad/tad2.jpg",
+        "images/tad/tad3.jpg",
+        "images/tad/tad4.jpg",
+        "images/tad/tad5.jpg",
+        "images/tad/tad6.jpg",
+    ],
+      autoplay: true
+    },
 ];
