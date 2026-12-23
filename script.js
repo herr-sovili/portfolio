@@ -77,6 +77,7 @@ if (project.align === "right") {
     overlay.style.setProperty("--overlay-size", project.overlaySize || "48px");
 
     overlay.setAttribute("aria-hidden", "true");
+      
 // CIRCULAR TEXT OVERLAY
 
 if (project.overlayStyle === "circle") {
@@ -518,9 +519,17 @@ function createProjectFigure(source, title) {
             String(index !== 0)
         );
 
-        image.addEventListener("click", () => {
-            navigate(current + 1);
-        });
+        image.addEventListener("click", event => {
+
+    const bounds = image.getBoundingClientRect();
+
+    const middle = bounds.left + bounds.width / 2;
+
+    navigate(
+        event.clientX < middle ? current - 1 : current + 1
+    );
+
+});
 
         image.addEventListener("keydown", event => {
 
@@ -1237,12 +1246,10 @@ function buildCustomCursor() {
     ".carousel-stage img.active"
 );
 
-const homeArtwork = event.target.closest("#home-artwork");
+const carouselBounds = carouselImage?.getBoundingClientRect();
 
-const homeBounds = homeArtwork?.getBoundingClientRect();
-
-const goBack = homeBounds &&
-    event.clientX < homeBounds.left + homeBounds.width / 2;
+const goBack = carouselBounds &&
+    event.clientX < carouselBounds.left + carouselBounds.width / 2;
 
 cursor.textContent = carouselImage
     ? (goBack ? "←" : "→")
