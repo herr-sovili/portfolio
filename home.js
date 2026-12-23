@@ -72,14 +72,86 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // NAVIGATION
 
-    function navigate(direction) {
+   let transitioning = false;
 
-        current =
+async function navigate(direction) {
+
+    if (transitioning) return;
+
+    transitioning = true;
+
+    try {
+
+        const nextIndex =
             (current + direction + slides.length) % slides.length;
 
+        const nextProject = slides[nextIndex];
+
+        // PRELOAD THE NEXT ARTWORK
+
+        const preload = new Image();
+
+        preload.src =
+            nextProject.homepageImage || nextProject.image;
+
+        await preload.decode().catch(() => {});
+
+        // RESPECT REDUCED MOTION
+
+        if (
+            window.matchMedia(
+                "(prefers-reduced-motion: reduce)"
+            ).matches
+        ) {
+
+            current = nextIndex;
+            showArtwork();
+
+            return;
+
+        }
+
+        // FADE OUT
+
+        const fadeOut = image.animate(
+            [{ opacity: 1 }, { opacity: 0 }],
+            {
+                duration: 180,
+                fill: "forwards"
+            }
+        );
+
+        await fadeOut.finished;
+
+        // CHANGE ARTWORK
+
+        current = nextIndex;
         showArtwork();
 
+        // FADE IN
+
+        const fadeIn = image.animate(
+            [{ opacity: 0 }, { opacity: 1 }],
+            {
+                duration: 300,
+                easing: "ease-out",
+                fill: "forwards"
+            }
+        );
+
+        fadeOut.cancel();
+
+        await fadeIn.finished;
+
+        fadeIn.cancel();
+
+    } finally {
+
+        transitioning = false;
+
     }
+
+}
 
     previous.addEventListener("click", () => navigate(-1));
 
