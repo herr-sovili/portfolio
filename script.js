@@ -1237,8 +1237,15 @@ function buildCustomCursor() {
     ".carousel-stage img.active"
 );
 
+const homeArtwork = event.target.closest("#home-artwork");
+
+const homeBounds = homeArtwork?.getBoundingClientRect();
+
+const goBack = homeBounds &&
+    event.clientX < homeBounds.left + homeBounds.width / 2;
+
 cursor.textContent = carouselImage
-    ? "→"
+    ? (goBack ? "←" : "→")
     : clickable
         ? "↗"
         : "";
