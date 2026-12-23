@@ -313,6 +313,17 @@ overlayRepeat: 1,
         title: "Project 12",
         category: "Packaging",
         image: "images/wandschmuck/wandschmuck1.jpg",
+      images: [
+        "images/wandschmuck/wandschmuck1.jpg",
+        "images/wandschmuck/wandschmuck2.jpg",
+        "images/wandschmuck/wandschmuck3.jpg",
+        "images/wandschmuck/wandschmuck4.jpg",
+        "images/wandschmuck/wandschmuck5.jpg",
+        "images/wandschmuck/wandschmuck6.jpg",
+        "images/wandschmuck/wandschmuck7.jpg",
+        "images/wandschmuck/wandschmuck8.jpg"
+    ],
+      autoplay: true 
       
       overlay: true,
       overlayText: "Wandschmuck Exhibition",
@@ -327,7 +338,21 @@ overlayRepeat: 1,
         id: "project-11",
         title: "Project 11",
         category: "Illustration",
-        image: "images/wine/wine1.jpg"
+        image: "images/wine/wine1.jpg",
+     images: [
+        "images/wine/wine1.jpg",
+        "images/wine/wine2.jpg",
+        "images/wine/wine3.jpg",
+        "images/wine/wine4.jpg",
+        "images/wine/wine5.jpg",
+        "images/wine/wine6.jpg",
+        "images/wine/wine7.jpg",
+        "images/wine/wine8.jpg",
+        "images/wine/wine9.jpg",
+        "images/wine/wine10.jpg",
+        "images/wine/wine11.jpg"
+    ],
+      autoplay: true 
     },
 
   // TANTE AUS DE
