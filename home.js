@@ -51,6 +51,18 @@ document.addEventListener("DOMContentLoaded", () => {
     const previous = document.getElementById("home-prev");
     const next = document.getElementById("home-next");
     const artwork = document.getElementById("home-artwork");
+    image.addEventListener("load", () => {
+
+    if (image.naturalWidth && image.naturalHeight) {
+
+        artwork.style.setProperty(
+            "--home-art-ratio",
+            image.naturalWidth / image.naturalHeight
+        );
+
+    }
+
+});
 
     // DISPLAY ARTWORK
 
