@@ -337,18 +337,16 @@ overlayRepeat: 1,
         id: "wenever",
         title: "We never hold hands in public",
         category: "Painting",
-        image: "images/tad/tad1.jpg",
+        image: "images/wenever/wenever1.jpg",
         year: "2024",
 
      // Carousel
      
      images: [
-        "images/tad/tad1.jpg",
-        "images/tad/tad2.jpg",
-        "images/tad/tad3.jpg",
-        "images/tad/tad4.jpg",
-        "images/tad/tad5.jpg",
-        "images/tad/tad6.jpg",
+        "images/wenever/wenever1.jpg",
+        "images/wenever/wenever2.jpg",
+        "images/wenever/wenever3.jpg",
+        
     ],
       autoplay: true
     },
@@ -411,6 +409,11 @@ overlayRepeat: 1,
             type: "text",
             text: `This is an additional text block.
                    it´s to continue explaining if needed.`
+        },
+      {
+            type: "image",
+            src: "images/wederendungen/wederendungen1.jpg",
+            caption: "Instagram page"
         },
 
       
