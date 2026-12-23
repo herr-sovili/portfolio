@@ -212,3 +212,19 @@
 .work-page .gallery-caption {
     font-family: var(--font-heading);
 }
+/* VIDEO COVERS */
+
+.work-brick video {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: auto 4 / 5;
+    pointer-events: auto;
+}
+
+.gallery-cover-overlay[data-shape="round"] > video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
