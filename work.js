@@ -24,9 +24,88 @@ document.addEventListener("DOMContentLoaded", () => {
 
     });
 
-    const tiles = [];
+   // INTERACTION SETTINGS
 
-    collection.forEach((project, index) => {
+const interactionBricks = [
+
+    {
+        interaction: "palette",
+        after: 2,
+        ratio: "1 / 1",
+        enabled: true
+    },
+
+    {
+        interaction: "wave",
+        after: 4,
+        ratio: "3 / 1",
+        enabled: true
+    },
+
+    {
+        interaction: "wolf",
+        after: 7,
+        ratio: "4 / 3",
+        enabled: true
+    },
+
+    {
+        interaction: "lines",
+        after: 10,
+        ratio: "4 / 1",
+        enabled: true
+    }
+
+];
+
+const entries = [...collection];
+
+if (!category) {
+
+    let inserted = 0;
+
+    interactionBricks
+        .filter(item => item.enabled)
+        .sort((a, b) => a.after - b.after)
+        .forEach(item => {
+
+            const position = Math.max(
+                0,
+                Math.min(collection.length, item.after)
+            );
+
+            entries.splice(position + inserted, 0, item);
+            inserted++;
+
+        });
+
+}
+
+const tiles = [];
+
+entries.forEach((project, index) => {
+
+    // INTERACTIVE MASONRY BRICK
+
+    if (project.interaction) {
+
+        const tile = document.createElement("div");
+
+        tile.className = "work-brick interaction-brick";
+
+        tile.dataset.interaction = project.interaction;
+
+        tile.style.setProperty(
+            "--interaction-ratio",
+            project.ratio || "1 / 1"
+        );
+
+        gallery.appendChild(tile);
+        tiles.push(tile);
+
+        return;
+
+    }
 
         const textOnly = project.coverType === "text";
 
