@@ -1,0 +1,129 @@
+/* ABOUT PAGE */
+
+body.about-page {
+    background: #ffffff;
+}
+
+#about {
+    width: 90%;
+    max-width: 1200px;
+    margin: 60px auto 120px;
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.65;
+}
+
+
+/* BIOGRAPHY */
+
+.about-bio {
+    max-width: 850px;
+    margin-bottom: 100px;
+}
+
+.about-bio h1 {
+    font-family: var(--font-heading);
+    font-size: clamp(36px, 5vw, 72px);
+    font-weight: 600;
+    line-height: 1.1;
+    margin: 0 0 35px;
+}
+
+.about-bio p {
+    font-size: clamp(18px, 1.6vw, 23px);
+    margin: 0 0 20px;
+}
+
+
+/* SECTION HEADINGS */
+
+.about-section {
+    margin-bottom: 75px;
+}
+
+.about-section h2 {
+    font-family: var(--font-heading);
+    font-size: clamp(25px, 3vw, 40px);
+    font-weight: 600;
+    line-height: 1.2;
+    margin: 0 0 25px;
+}
+
+
+/* CV ROWS */
+
+.cv-row {
+    display: grid;
+    grid-template-columns: 170px minmax(0, 1fr);
+    gap: 30px;
+    padding: 22px 0;
+    border-top: 1px solid #d5d5d5;
+}
+
+.cv-year {
+    font-family: var(--font-mono);
+    font-size: 15px;
+    color: var(--accent, #ff5000);
+}
+
+.cv-entry {
+    max-width: 800px;
+}
+
+.cv-entry p {
+    margin: 0 0 18px;
+}
+
+.cv-entry p:last-child {
+    margin-bottom: 0;
+}
+
+.cv-entry strong {
+    font-weight: 600;
+}
+
+
+/* CULTURAL INITIATIVES */
+
+.initiative-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    padding: 18px 0;
+    border-top: 1px solid #d5d5d5;
+}
+
+.initiative-row span {
+    color: #777777;
+}
+
+
+/* MOBILE LAYOUT */
+
+@media (max-width: 700px) {
+
+    #about {
+        margin-top: 30px;
+        margin-bottom: 60px;
+    }
+
+    .about-bio {
+        margin-bottom: 60px;
+    }
+
+    .about-section {
+        margin-bottom: 50px;
+    }
+
+    .cv-row,
+    .initiative-row {
+        grid-template-columns: 1fr;
+        gap: 8px;
+        padding: 18px 0;
+    }
+
+    .cv-year {
+        font-size: 13px;
+    }
+
+}
