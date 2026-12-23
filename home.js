@@ -124,3 +124,73 @@ artwork.addEventListener("keydown", event => {
     showArtwork();
 
 });
+// NEWS TICKER SETTINGS
+
+const newsTickerSettings = {
+
+    enabled: true,
+
+    text: "STUDIO NEWS — PORTFOLIO IN PROGRESS",
+
+    speed: 25
+
+};
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    const ticker = document.getElementById("news-ticker");
+
+    if (!ticker || !newsTickerSettings.enabled) return;
+
+    const track = document.createElement("div");
+
+    track.className = "news-ticker-track";
+
+    track.style.setProperty(
+        "--ticker-speed",
+        `${newsTickerSettings.speed}s`
+    );
+
+    track.setAttribute("aria-hidden", "true");
+
+    for (let i = 0; i < 2; i++) {
+
+        const group = document.createElement("div");
+
+        group.className = "news-ticker-group";
+
+        for (let j = 0; j < 4; j++) {
+
+            const message = document.createElement("span");
+
+            message.textContent =
+                "◆　 " + newsTickerSettings.text;
+
+            group.appendChild(message);
+
+        }
+
+        track.appendChild(group);
+
+    }
+
+    ticker.appendChild(track);
+
+    ticker.setAttribute(
+        "aria-label",
+        "Pause scrolling news: " + newsTickerSettings.text
+    );
+
+    ticker.setAttribute("aria-pressed", "false");
+
+    ticker.addEventListener("click", () => {
+
+        const paused = ticker.classList.toggle("paused");
+
+        ticker.setAttribute("aria-pressed", String(paused));
+
+    });
+
+    ticker.hidden = false;
+
+});
