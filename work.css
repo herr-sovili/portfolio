@@ -209,3 +209,6 @@
     display: flex;
     max-width: 100%;
 }
+.work-page .gallery-caption {
+    font-family: var(--font-heading);
+}
