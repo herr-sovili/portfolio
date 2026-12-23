@@ -459,4 +459,94 @@ overlayRepeat: 1,
       
              ]
     }
+
+  // MAGNUS HIRSHFELD
+{
+    // General information
+
+    id: "hirschfeld",
+    title: "Monument to the World´s First Homosexual Emancipation Movement",
+    category: "Conceptual",
+    year: "2015",
+    layout: "editorial",
+
+    // Workpage cover
+
+    image: "images/hirschfeld/hirschfeld4.jpg",
+    overlay: true,
+    overlayText: "Monument to the World´s First Homosexual Emancipation Movement",
+    overlayColor: "#ff5500",
+    overlaySize: "160px",
+    overlayPosition: "center",
+
+    // Project page
+
+    content: [
+        {
+            type: "image",
+            src: "images/hirschfeld/hirschfeld10.jpg",
+            caption: "prvi caption"
+        },
+        {
+            type: "row",
+            images: [
+                {
+                    src: "images/hirschfeld/hirschfeld9.jpg",
+                    caption: "drugi caption"
+                },
+                "images//hirschfeld/hirschfeld10.jpg"
+            ]
+        },
+        {
+            type: "text",
+            heading: "The creative process",
+            text: `This is an additional text block.
+                   I can place text anywhere between my images.`
+        },
+   
+
+       {
+            type: "text",
+            text: `This is an additional text block.
+                   it´s to continue explaining if needed.`
+        },
+
+      {
+            type: "carousel",
+            size: "60%",
+            images: [
+                {
+                    src: "images/hirschfeld/hirschfeld2.jpg",
+                    caption: "jel i ovo treci caption"
+                },
+               {
+                    src: "images/hirschfeld/hirschfeld3.jpg",
+                    caption: "onda je ovo cetvrti ili peti"
+                },
+               {
+                    src: "images/hirschfeld/hirschfeld4.jpg",
+                    caption: "peti ili sesti"
+                },
+               {
+                    src: "images/hirschfeld/hirschfeld5.jpg",
+                    caption: "peti ili sesti"
+                },
+                {
+                    src: "images/hirschfeld/hirschfeld6.jpg",
+                    caption: "peti ili sesti"
+                },
+               {
+                    src: "images/hirschfeld/hirschfeld7.jpg",
+                    caption: "peti ili sesti"
+                },
+               {
+                    src: "images/hirschfeld/hirschfeld8.jpg",
+                    caption: "peti ili sesti"
+                },
+            ]
+        },
+
+      
+    ]
+},
 ];
