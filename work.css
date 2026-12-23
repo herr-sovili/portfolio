@@ -228,3 +228,10 @@
     height: 100%;
     object-fit: cover;
 }
+/* RESPONSIVE COVER TITLES */
+
+.work-page .gallery-caption {
+    text-transform: none;
+    font-size: clamp(13px, 1.25vw, 20px);
+    letter-spacing: 0.5px;
+}
