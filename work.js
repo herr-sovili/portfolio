@@ -30,22 +30,22 @@ const interactionBricks = [
 
     {
         interaction: "palette",
-        after: 2,
+        after: 5,
         ratio: "1 / 1",
         enabled: true
     },
 
     {
         interaction: "wave",
-        after: 4,
+        after: 12,
         ratio: "3 / 1",
         enabled: true
     },
 
     {
         interaction: "wolf",
-        after: 7,
-        ratio: "4 / 3",
+        after: 10,
+        ratio: "4 / 1",
         enabled: true
     },
 
