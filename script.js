@@ -1060,7 +1060,7 @@ projects.forEach((project) => {
         link.textContent = category;
 
         link.href =
-            `index.html?category=${encodeURIComponent(category)}`;
+            `work.html?category=${encodeURIComponent(category)}`;
 
         link.addEventListener("mouseenter", () => {
             showPreview(category, project);
