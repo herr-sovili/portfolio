@@ -149,3 +149,6 @@ body.home-page {
         --home-image-height: 68svh;
     }
 }
+#home-year {
+    display: none;
+}
