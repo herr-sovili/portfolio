@@ -365,11 +365,6 @@ overlayRepeat: 1,
 
     image: "images/wederendungen/wederendungen2.jpg",
   coverVideo: "images/wederendungen/Wurstschatztest.mp4",
-    overlay: true,
-    overlayText: "Wederendungen",
-    overlayColor: "#ff5500",
-    overlaySize: "160px",
-    overlayPosition: "center",
 
     // PROJECT PAGE
 
