@@ -121,3 +121,31 @@ body.home-page {
     }
 
 }
+/* HOMEPAGE REFINEMENTS */
+
+:root {
+    --home-image-height: 93svh;
+    --home-image-max-height: 1125px;
+}
+
+.home-arrow {
+    display: none;
+}
+
+#home-carousel .home-stage {
+    grid-template-columns: minmax(0, 1fr);
+}
+
+#home-carousel .carousel-stage img.active {
+    height: min(
+        var(--home-image-height),
+        var(--home-image-max-height)
+    );
+    width: auto;
+}
+
+@media (max-width: 600px) {
+    :root {
+        --home-image-height: 68svh;
+    }
+}
