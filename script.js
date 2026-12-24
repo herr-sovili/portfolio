@@ -285,7 +285,27 @@ function buildProjectPage() {
         return;
 
     }
+// NORMALIZE PROJECT TEXT
 
+function normalizeProjectText(text) {
+    return text
+        .split(/\n\s*\n/)
+        .map(paragraph => paragraph.replace(/\s+/g, " ").trim())
+        .filter(Boolean)
+        .join("\n\n");
+}
+
+if (typeof project.description === "string") {
+    project.description = normalizeProjectText(project.description);
+}
+
+if (Array.isArray(project.content)) {
+    project.content.forEach(block => {
+        if (block.type === "text" && typeof block.text === "string") {
+            block.text = normalizeProjectText(block.text);
+        }
+    });
+}
     document.title = `${project.title} — Igor Sovilj`;
 
     document.getElementById("project-category").textContent =
