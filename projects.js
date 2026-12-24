@@ -58,7 +58,7 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
         id: "evening",
         title: "Evening",
         category: "Painting",
-        year: "2026",
+        year: "2025",
       
           image: "images/evening/evening.jpg",
        
@@ -66,9 +66,18 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
               "images/evening/evening.jpg",
                "images/evening/evening2.jpg",
                "images/evening/evening3.jpg"
-              ]
+              ],
+
+       details: "2025\n119 × 200 × 4 cm\nAcrylic on canvas",
+
+        
+        description:`Before Eve became Eve, she and the serpent may have been one. Their bodies are entangled in a moment that could be an embrace or captivity. Is the serpent swallowing her, giving birth to her, or becoming her? 
+        Even their eyes seem to belong to the same creature. Nothing reveals what came before, or what will happen next.`,
     },
-              // PROJECT4
+             
+  
+  
+  // PROJECT4
     {
         id: "project-04",
         title: "Project 04",
@@ -119,9 +128,12 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
         },
         {
             type: "text",
-            heading: "The creative process",
-            text: `This is an additional text block.
-                   I can place text anywhere between my images.`
+            heading: "Artistic - political statements in the public space in Bosnia and Herzegovina 2010-2015",
+            text: `The Archive-en-Valise inventory consists of photographic and video material, texts, interviews and media reports around a number of protests in public spaces in the towns of Prijedor, 
+            Banja Luka, Brcko and Sarajevo. All the protests are divided into 4 categories, depending on which political and social issue it was trying to tackle, and physically organised into material folders (3). 
+            For each folder there is a cover with a summary of the most important information that I called archival plates(2). When presented to the public the folder are placed into hanging containers (7) all displayed 
+            in a foldable archival rack (9). Additional photo material is found in the marked envelopes (5) and video material is projected (8&10) on the suitcase cover or a nearby wall if there is one. There are additional tools 
+            and gadgets in the suitcase that come handy when setting up a public presentation of the archival inventory. `,
         },
       {
             type: "row",
@@ -136,8 +148,11 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
 
        {
             type: "text",
-            text: `This is an additional text block.
-                   it´s to continue explaining if needed.`
+         heading: "The Categories",
+            text: `The archive collects the protests into categories. Each category with its single showcases is contained in a physical folder. The main criteria for defining the separate categories was the intention of the 
+            protest organizers i.e. the goal of their action or protest, the problem it tried to solve or address. For example, all the protests in public spaces that were addressing the refusal to deal with the events of the 
+            past were defined as protests against oblivion. For each action or protest within one category I created a summary cover called "archival plate"  that serve as introductory info-sheet containing 
+            the name and type or format of the action, the picture, the names of the organizers, a short description, the location the protest or action took place, the media coverage and so on. `
         },
 
       {
@@ -146,23 +161,23 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
             images: [
                 {
                     src: "images/archiveenvalise/archiveenvalise6.jpg",
-                    caption: "jel i ovo treci caption"
+                    caption: "Pop up Exhibitions, BASOC Centre Banja Luka (BIH) 2016"
                 },
                {
                     src: "images/archiveenvalise/archiveenvalise9.jpg",
-                    caption: "onda je ovo cetvrti ili peti"
+                    caption: "Art matters but Art is not enough, Contemporary Arts Centre Celje (SLO), 2016"
                 },
                {
                     src: "images/archiveenvalise/archiveenvalise11.jpg",
-                    caption: "peti ili sesti"
+                    caption: "Workshop during the '16 days of Activism' in Banja Luka (BIH), 2016" 
                 },
                {
                     src: "images/archiveenvalise/archiveenvalise12.jpg",
-                    caption: "peti ili sesti"
+                    caption: "University of Arts Berlin, Rundgang Exhibition 2015"
                 },
                 {
                     src: "images/archiveenvalise/archiveenvalise8.jpg",
-                    caption: "peti ili sesti"
+                    caption: "An Archive-Plate, example"
                 },
             ]
         },
