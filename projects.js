@@ -100,9 +100,12 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
     layout: "editorial",
     details: "2015\nMaster's thesis\nArt in Context, UdK Berlin",
 
-    description: `Your actual project description goes here.
+    descriptionHeading: "Artistic - political statements in the public space in Bosnia and Herzegovina 2010-2015",
+    description: `Developed alongside the written component of my master's thesis, *Archive-en-Valise* is a mobile archive designed for temporary, pop-up exhibitions in diverse settings. 
+    Its portable format is technically inspired by Marcel Duchamp’s *Boîte-en-valise*, while pursuing an entirely different conceptual approach.
 
-You can also have multiple paragraphs.`,
+    The project grew out of my personal involvement in the activist scene in Bosnia and Herzegovina and a desire to preserve its collective memory. It also examines how independent activist 
+    and protest movements increasingly appropriated the language of contemporary art, employing performance and installation as forms of political expression in public space.`,
 
     // Workpage cover
 
@@ -133,7 +136,7 @@ You can also have multiple paragraphs.`,
         },
         {
             type: "text",
-            heading: "Artistic - political statements in the public space in Bosnia and Herzegovina 2010-2015",
+            heading: "Organization",
             text: `The Archive-en-Valise inventory consists of photographic and video material, texts, interviews and media reports around a number of protests in public spaces in the towns of Prijedor, 
             Banja Luka, Brcko and Sarajevo. All the protests are divided into 4 categories, depending on which political and social issue it was trying to tackle, and physically organised into material folders (3). 
             For each folder there is a cover with a summary of the most important information that I called archival plates(2). When presented to the public the folder are placed into hanging containers (7) all displayed 
@@ -166,11 +169,11 @@ You can also have multiple paragraphs.`,
             images: [
                 {
                     src: "images/archiveenvalise/archiveenvalise6.jpg",
-                    caption: "Pop up Exhibitions, BASOC Centre Banja Luka (BIH) 2016"
+                    caption: "Art matters but Art is not enough, Contemporary Arts Centre Celje (SLO), 2016"
                 },
                {
                     src: "images/archiveenvalise/archiveenvalise9.jpg",
-                    caption: "Art matters but Art is not enough, Contemporary Arts Centre Celje (SLO), 2016"
+                    caption: "Pop up Exhibitions, BASOC Centre Banja Luka (BIH) 2016"
                 },
                {
                     src: "images/archiveenvalise/archiveenvalise11.jpg",
