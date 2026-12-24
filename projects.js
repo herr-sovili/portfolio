@@ -360,6 +360,7 @@ overlayRepeat: 1,
         id: "tad",
         title: "Collab with Mila Panic",
         category: "Design",
+        tags: ["Illustration", "Packaging"],
         image: "images/tad/tad1.jpg",
         year:"2022", 
 
