@@ -19,9 +19,10 @@ const projects = [
 
         details: "2026\n150 × 100 × 4 cm\nAcrylic on canvas",
 
-        description: `Hovering somewhere between a still life, a ritual, and an absurd theatrical performance, Martyrs depicts two flute players emerging from flower-filled vases, their legs transformed into the legs of a table. As they continue playing, the thorns of the roses pierce their skin, drawing blood. Yet the music never stops.
-
-Blending beauty with cruelty, humor with suffering, the painting explores the uneasy relationship between devotion, sacrifice, and endurance. It leaves open whether the musicians are prisoners of their performance or willing participants in their own martyrdom.`,
+        description: `Hovering somewhere between a still life, a ritual, and an absurd theatrical performance, Martyrs depicts two flute players emerging from flower-filled vases,\
+        their legs transformed into the legs of a table. As they continue playing, the thorns of the roses pierce their skin, drawing blood. Yet the music never stops.\
+        Blending beauty with cruelty, humor with suffering, the painting explores the uneasy relationship between devotion, sacrifice, and endurance.\
+        It leaves open whether the musicians are prisoners of their performance or willing participants in their own martyrdom.`,
 
 
         autoplay: true
@@ -44,11 +45,11 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
       details: "2026\n150 × 200 × 4 cm\nAcrylic on canvas",
 
         
-        description: `*Algorithm* takes us into a peculiar Garden of Eden, where a pale pink tree grows among winding black lines and geometric paths. Its roots spread across the ground like wandering limbs, while a network of patterned passages seems to follow a logic of its own.
-
-                      Among the branches appears a solitary woman's face, belonging to the serpent. Inspired by medieval depictions of the biblical tempter, she seems both part of the garden and strangely trapped within it.
-
-                      The garden is full of patterns, repetitions and connections, as though everything were following instructions written long before the story began. But who decides where the paths lead? Is the serpent following the rules, or does she know how to change them? And was the temptation ever really a choice?`,
+        description: `*Algorithm* takes us into a peculiar Garden of Eden, where a pale pink tree grows among winding black lines and geometric paths.\
+        Its roots spread across the ground like wandering limbs, while a network of patterned passages seems to follow a logic of its own./
+        Among the branches appears a solitary woman's face, belonging to the serpent. Inspired by medieval depictions of the biblical tempter, she seems both part of the\
+        garden and strangely trapped within it.The garden is full of patterns, repetitions and connections, as though everything were following instructions written\ 
+        long before the story began. But who decides where the paths lead? Is the serpent following the rules, or does she know how to change them? And was the temptation ever really a choice?`,
     },
 
   
@@ -70,7 +71,7 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
        details: "2025\n119 × 200 × 4 cm\nAcrylic on canvas",
 
         
-        description:`Before Eve became Eve, she and the serpent may have been one. Their bodies are entangled in a moment that could be an embrace or captivity. Is the serpent swallowing her, giving birth to her, or becoming her? 
+        description:`Before Eve became Eve, she and the serpent may have been one. Their bodies are entangled in a moment that could be an embrace or captivity. Is the serpent swallowing her, giving birth to her, or becoming her?\ 
         Even their eyes seem to belong to the same creature. Nothing reveals what came before, or what will happen next.`,
     },
              
@@ -100,10 +101,10 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
     details: "2015\nMaster's thesis\nArt in Context, UdK Berlin",
 
     descriptionHeading: "Artistic - political statements in the public space in Bosnia and Herzegovina 2010-2015",
-    description: `Developed alongside the written component of my master's thesis, *Archive-en-Valise* is a mobile archive designed for temporary, pop-up exhibitions in diverse settings. 
-    Its portable format is technically inspired by Marcel Duchamp’s *Boîte-en-valise*, while pursuing an entirely different conceptual approach.
+    description: `Developed alongside the written component of my master's thesis, *Archive-en-Valise* is a mobile archive designed for temporary, pop-up exhibitions in diverse settings.\ 
+    Its portable format is technically inspired by Marcel Duchamp’s *Boîte-en-valise*, while pursuing an entirely different conceptual approach.\
 
-    The project grew out of my personal involvement in the activist scene in Bosnia and Herzegovina and a desire to preserve its collective memory. It also examines how independent activist 
+    The project grew out of my personal involvement in the activist scene in Bosnia and Herzegovina and a desire to preserve its collective memory. It also examines how independent activist\ 
     and protest movements increasingly appropriated the language of contemporary art, employing performance and installation as forms of political expression in public space.`,
 
     
@@ -137,10 +138,10 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
         {
             type: "text",
             heading: "Organization",
-            text: `The Archive-en-Valise inventory consists of photographic and video material, texts, interviews and media reports around a number of protests in public spaces in the towns of Prijedor, 
-            Banja Luka, Brcko and Sarajevo. All the protests are divided into 4 categories, depending on which political and social issue it was trying to tackle, and physically organised into material folders (3). 
-            For each folder there is a cover with a summary of the most important information that I called archival plates(2). When presented to the public the folder are placed into hanging containers (7) all displayed 
-            in a foldable archival rack (9). Additional photo material is found in the marked envelopes (5) and video material is projected (8&10) on the suitcase cover or a nearby wall if there is one. There are additional tools 
+            text: `The Archive-en-Valise inventory consists of photographic and video material, texts, interviews and media reports around a number of protests in public spaces in the towns of Prijedor,\ 
+            Banja Luka, Brcko and Sarajevo. All the protests are divided into 4 categories, depending on which political and social issue it was trying to tackle, and physically organised into material folders (3).\ 
+            For each folder there is a cover with a summary of the most important information that I called archival plates(2). When presented to the public the folder are placed into hanging containers (7) all displayed\ 
+            in a foldable archival rack (9). Additional photo material is found in the marked envelopes (5) and video material is projected (8&10) on the suitcase cover or a nearby wall if there is one. There are additional tools\
             and gadgets in the suitcase that come handy when setting up a public presentation of the archival inventory. `,
         },
       {
@@ -157,9 +158,9 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
        {
             type: "text",
          heading: "The Categories",
-            text: `The archive collects the protests into categories. Each category with its single showcases is contained in a physical folder. The main criteria for defining the separate categories was the intention of the 
-            protest organizers i.e. the goal of their action or protest, the problem it tried to solve or address. For example, all the protests in public spaces that were addressing the refusal to deal with the events of the 
-            past were defined as protests against oblivion. For each action or protest within one category I created a summary cover called "archival plate"  that serve as introductory info-sheet containing 
+            text: `The archive collects the protests into categories. Each category with its single showcases is contained in a physical folder. The main criteria for defining the separate categories was the intention of the\ 
+            protest organizers i.e. the goal of their action or protest, the problem it tried to solve or address. For example, all the protests in public spaces that were addressing the refusal to deal with the events of the\ 
+            past were defined as protests against oblivion. For each action or protest within one category I created a summary cover called "archival plate"  that serve as introductory info-sheet containing\ 
             the name and type or format of the action, the picture, the names of the organizers, a short description, the location the protest or action took place, the media coverage and so on. `
         },
 
@@ -212,11 +213,11 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
       details: "2025\n155 × 200 × 4 cm\nAcrylic on canvas",
 
         
-        description:`*Blending In* is part of my ongoing exploration of identity, belonging and the often absurd ways we try to fit in. Through humour and playful imagery, 
-        I return to a rather serious question: how much of ourselves are we willing to disguise out of fear of exclusion? Here, two flower-headed figures appear to have found their place in a 
-        peculiar garden. Their attempt to blend into their surroundings seems successful at first, but gradually becomes rather grotesque. No matter how hard they try, something about them will always stand out.
-        Drawing on the ornamental language of folk art, with its flourishing botanical forms and cheerful colours, I wanted to approach this familiar human struggle with a sense of humour rather than tragedy. 
-        After all, our differences are as much a part of nature as everything else around us. Perhaps the real absurdity lies in believing we ever needed to hide them.
+        description:`*Blending In* is part of my ongoing exploration of identity, belonging and the often absurd ways we try to fit in. Through humour and playful imagery,\ 
+        I return to a rather serious question: how much of ourselves are we willing to disguise out of fear of exclusion? Here, two flower-headed figures appear to have found their place in a\
+        peculiar garden. Their attempt to blend into their surroundings seems successful at first, but gradually becomes rather grotesque. No matter how hard they try, something about them will always stand out.\
+        Drawing on the ornamental language of folk art, with its flourishing botanical forms and cheerful colours, I wanted to approach this familiar human struggle with a sense of humour rather than tragedy.\ 
+        After all, our differences are as much a part of nature as everything else around us. Perhaps the real absurdity lies in believing we ever needed to hide them.\
         And perhaps blending in was a lie all along.`,
     },
 
@@ -240,9 +241,9 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
       details: "2025\n150 × 200 × 4 cm\nAcrylic on canvas",
 
         
-        description:`A man lies beneath an ancient, flowering womb, connected to it by an umbilical cord. Around its centre, generations of mothers appear among the branches, their faces preserved like memories of lives long gone.
-                     A knife attempts to sever the cord, but breaks instead. The connection remains. Neither birth, nor borders, nor death can entirely separate us from where we came from. The mother, the ancestors, the motherland — each lives within us, 
-                     whether we choose to remember and honor them or not.
+        description:`A man lies beneath an ancient, flowering womb, connected to it by an umbilical cord. Around its centre, generations of mothers appear among the branches, their faces preserved like memories of lives long gone.\
+                     A knife attempts to sever the cord, but breaks instead. The connection remains. Neither birth, nor borders, nor death can entirely separate us from where we came from. The mother, the ancestors, the motherland — each lives within us,\ 
+                     whether we choose to remember and honor them or not.\
 
                     Mother, I am you.`,
 
@@ -282,8 +283,8 @@ overlayRepeat: 1,
                
               ],
 
-       description: `A selection of illustration-driven logos exploring the relationship between visual identity and storytelling. Drawing on historical imagery, 
-       traditional printmaking aesthetics and playful symbolism, I approach the logo as a miniature visual narrative, combining expressive figurative elements with 
+       description: `A selection of illustration-driven logos exploring the relationship between visual identity and storytelling. Drawing on historical imagery,\ 
+       traditional printmaking aesthetics and playful symbolism, I approach the logo as a miniature visual narrative, combining expressive figurative elements with\ 
        typography and a distinctly handcrafted aesthetic.`, 
     },
 
