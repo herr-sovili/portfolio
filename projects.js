@@ -17,7 +17,7 @@ const projects = [
             "images/martyrs/MartyrsMockup.jpg"
         ],
 
-        details: "2026\n150 × 100 × 4 cm",
+        details: "2026\n150 × 100 × 4 cm\nAcrylic on canvas",
 
         
         description: `Hovering somewhere between a still life, a ritual, and an absurd theatrical performance, Martyrs depicts two flute players emerging from flower-filled vases, their legs transformed into the legs of a table. As they continue playing, the thorns of the roses pierce their skin, drawing blood. Yet the music never stops.
