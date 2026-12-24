@@ -200,7 +200,7 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
      {
         id: "logos",
         title: "Logos",
-        category: "Graphic design",
+        category: "Design",
         year: "2023",
         image: "images/logos/logos1.jpg",
 
