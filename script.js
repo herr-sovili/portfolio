@@ -306,6 +306,31 @@ function buildProjectPage() {
 const descriptionElement =
     document.getElementById("project-description");
 
+    // ITALICS IN PROJECT DESCRIPTIONS
+
+if (descriptionElement) {
+
+    const parts = descriptionElement.textContent.split(
+        /(\*[^*\n]+\*)/g
+    );
+
+    descriptionElement.replaceChildren(
+        ...parts.map((part, index) => {
+
+            if (index % 2 === 0) {
+                return document.createTextNode(part);
+            }
+
+            const italic = document.createElement("em");
+
+            italic.textContent = part.slice(1, -1);
+
+            return italic;
+
+        })
+    );
+
+}
 if (project.descriptionHeading && descriptionElement) {
 
     const heading = document.createElement("h2");
