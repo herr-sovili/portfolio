@@ -257,7 +257,7 @@ project.details = project.details ||
 
 const projectSettings = {
     carouselSpeed: 6000,
-    homeLabel: "↖ Back to home",
+    homeLabel: "↖ Home",
     nextLabel: "Next project ↗"
 };
 
