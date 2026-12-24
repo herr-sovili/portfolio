@@ -300,6 +300,22 @@ function buildProjectPage() {
     document.getElementById("project-description").textContent =
         project.description || "";
 
+    
+// OPTIONAL DESCRIPTION HEADING
+
+const descriptionElement =
+    document.getElementById("project-description");
+
+if (project.descriptionHeading && descriptionElement) {
+
+    const heading = document.createElement("h2");
+
+    heading.className = "project-description-heading";
+    heading.textContent = project.descriptionHeading;
+
+    descriptionElement.before(heading);
+
+}
 
    // BOTTOM NAVIGATION
 
