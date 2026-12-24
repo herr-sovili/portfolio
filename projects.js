@@ -19,7 +19,6 @@ const projects = [
 
         details: "2026\n150 × 100 × 4 cm\nAcrylic on canvas",
 
-        
         description: `Hovering somewhere between a still life, a ritual, and an absurd theatrical performance, Martyrs depicts two flute players emerging from flower-filled vases, their legs transformed into the legs of a table. As they continue playing, the thorns of the roses pierce their skin, drawing blood. Yet the music never stops.
 
 Blending beauty with cruelty, humor with suffering, the painting explores the uneasy relationship between devotion, sacrifice, and endurance. It leaves open whether the musicians are prisoners of their performance or willing participants in their own martyrdom.`,
@@ -107,7 +106,8 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
     The project grew out of my personal involvement in the activist scene in Bosnia and Herzegovina and a desire to preserve its collective memory. It also examines how independent activist 
     and protest movements increasingly appropriated the language of contemporary art, employing performance and installation as forms of political expression in public space.`,
 
-    // Workpage cover
+    
+  // Workpage cover
 
     image: "images/archiveenvalise/archiveenvalise1.jpg",
     overlay: true,
@@ -122,14 +122,14 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
         {
             type: "image",
             src: "images/archiveenvalise/archiveenvalise1.jpg",
-            caption: "prvi caption"
+            caption: "Closed Archive´s suitcase"
         },
         {
             type: "row",
             images: [
                 {
                     src: "images/archiveenvalise/archiveenvalise2.jpg",
-                    caption: "drugi caption"
+                    caption: "the archival content"
                 },
                 "images/archiveenvalise/archiveenvalise3.jpg"
             ]
@@ -148,7 +148,7 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
             images: [
                 {
                     src: "images/archiveenvalise/archiveenvalise4.jpg",
-                    caption: "drugi caption"
+                    caption: "Documentation and photos (L), Excerpet from the Instructional Video"
                 },
                 "images/archiveenvalise/archiveenvalise10.jpg"
             ]
