@@ -40,8 +40,19 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
               "images/algorithm/algorithm.jpg",
                "images/algorithm/algorithm2.jpg",
                "images/algorithm/algorithm3.jpg"
-              ]
+              ],
+
+      details: "2026\n150 × 200 × 4 cm\nAcrylic on canvas",
+
+        
+        description: `*Algorithm* takes us into a peculiar Garden of Eden, where a pale pink tree grows among winding black lines and geometric paths. Its roots spread across the ground like wandering limbs, while a network of patterned passages seems to follow a logic of its own.
+
+                      Among the branches appears a solitary woman's face, belonging to the serpent. Inspired by medieval depictions of the biblical tempter, she seems both part of the garden and strangely trapped within it.
+
+                      The garden is full of patterns, repetitions and connections, as though everything were following instructions written long before the story began. But who decides where the paths lead? Is the serpent following the rules, or does she know how to change them? And was the temptation ever really a choice?`,
     },
+
+  
        // EVENING
     {
         id: "evening",
