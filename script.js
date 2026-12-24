@@ -306,6 +306,14 @@ function buildProjectPage() {
 const descriptionElement =
     document.getElementById("project-description");
 
+if (descriptionElement) {
+    descriptionElement.textContent =
+        descriptionElement.textContent
+        .split(/\n\s*\n/)
+        .map(paragraph => paragraph.replace(/\s+/g, " ").trim())
+        .join("\n\n");
+}
+
     // ITALICS IN PROJECT DESCRIPTIONS
 
 if (descriptionElement) {
