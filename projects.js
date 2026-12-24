@@ -208,7 +208,16 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
               "images/blendingin/blendingin.jpg",
                "images/blendingin/blendingin2.jpg",
                "images/blendingin/blendingin3.jpg"
-              ]
+              ],
+      details: "2025\n155 × 200 × 4 cm\nAcrylic on canvas",
+
+        
+        description:`*Blending In* is part of my ongoing exploration of identity, belonging and the often absurd ways we try to fit in. Through humour and playful imagery, 
+        I return to a rather serious question: how much of ourselves are we willing to disguise out of fear of exclusion? Here, two flower-headed figures appear to have found their place in a 
+        peculiar garden. Their attempt to blend into their surroundings seems successful at first, but gradually becomes rather grotesque. No matter how hard they try, something about them will always stand out.
+        Drawing on the ornamental language of folk art, with its flourishing botanical forms and cheerful colours, I wanted to approach this familiar human struggle with a sense of humour rather than tragedy. 
+        After all, our differences are as much a part of nature as everything else around us. Perhaps the real absurdity lies in believing we ever needed to hide them.
+        And perhaps blending in was a lie all along.`,
     },
 
 
@@ -227,6 +236,17 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
                "images/neithermidwives/neithermidwives3.jpg",
                "images/neithermidwives/neithermidwives4.jpg"
               ],
+      
+      details: "2025\n150 × 200 × 4 cm\nAcrylic on canvas",
+
+        
+        description:`A man lies beneath an ancient, flowering womb, connected to it by an umbilical cord. Around its centre, generations of mothers appear among the branches, their faces preserved like memories of lives long gone.
+                     A knife attempts to sever the cord, but breaks instead. The connection remains. Neither birth, nor borders, nor death can entirely separate us from where we came from. The mother, the ancestors, the motherland — each lives within us, 
+                     whether we choose to remember and honor them or not.
+
+                    Mother, I am you.`,
+
+      
       autoplay: true
     },
 
@@ -260,7 +280,11 @@ overlayRepeat: 1,
          "images/logos/logos7.jpg",
          "images/logos/logos8.jpg",
                
-              ]
+              ],
+
+       description: `A selection of illustration-driven logos exploring the relationship between visual identity and storytelling. Drawing on historical imagery, 
+       traditional printmaking aesthetics and playful symbolism, I approach the logo as a miniature visual narrative, combining expressive figurative elements with 
+       typography and a distinctly handcrafted aesthetic.`, 
     },
 
     // AVAK KARTEN
