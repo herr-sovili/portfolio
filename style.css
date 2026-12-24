@@ -1494,7 +1494,7 @@ body:not(:has(.carousel-stage:hover, #home-artwork:hover))
 
 ::view-transition-old(root),
 ::view-transition-new(root) {
-    animation-duration: 200ms;
+    animation-duration: 400ms;
 }
 
 @media (prefers-reduced-motion: reduce) {
