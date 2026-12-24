@@ -1479,3 +1479,10 @@ body.archive-page {
     text-decoration-color: var(--accent);
     text-decoration-thickness: 2px;
 }
+/* COMPACT CURSOR FOR REGULAR LINKS */
+
+body:not(:has(.carousel-stage:hover, #home-artwork:hover))
+.custom-cursor.is-hovering {
+    width: 28px;
+    height: 28px;
+}
