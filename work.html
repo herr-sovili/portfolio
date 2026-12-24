@@ -48,6 +48,23 @@
         <span>© Igor Sovilj</span>
         <a href="contact.html">Contact</a>
     </footer>
+<script>
+    (() => {
+        const category = new URLSearchParams(
+            window.location.search
+        ).get("category");
 
+        const gallery = document.getElementById("work-gallery");
+
+        if (category && gallery) {
+            const heading = document.createElement("h1");
+
+            heading.className = "category-heading";
+            heading.textContent = category;
+
+            gallery.before(heading);
+        }
+    })();
+</script>
 </body>
 </html>
