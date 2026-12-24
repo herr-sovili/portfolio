@@ -98,6 +98,11 @@ Blending beauty with cruelty, humor with suffering, the painting explores the un
     category: "Conceptual",
     year: "2015",
     layout: "editorial",
+    details: "2015\nMaster's thesis\nArt in Context, UdK Berlin",
+
+    description: `Your actual project description goes here.
+
+You can also have multiple paragraphs.`,
 
     // Workpage cover
 
