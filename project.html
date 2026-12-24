@@ -65,7 +65,7 @@
 
         <section class="project-navigation">
 
-            <a href="./">← Back to home</a>
+            <a id="project-back" href="work.html">↖ Back</a>
 
             <a id="next-project" href="./">
                 Next project →
@@ -74,7 +74,62 @@
         </section>
 
     </main>
+<script>
+    (() => {
 
+        const backLink = document.getElementById("project-back");
+        const root = new URL("./", window.location.href);
+        const fallback = new URL("work.html", root);
+
+        const allowedPages = [
+            root.pathname,
+            root.pathname + "index.html",
+            root.pathname + "work.html",
+            root.pathname + "archive.html",
+            root.pathname + "index-of-work.html"
+        ];
+
+        function isOverview(url) {
+            return url.origin === root.origin &&
+                   allowedPages.includes(url.pathname);
+        }
+
+        let destination = fallback;
+
+        try {
+
+            const previous = document.referrer
+                ? new URL(document.referrer)
+                : null;
+
+            if (previous && isOverview(previous)) {
+
+                destination = previous;
+
+            } else if (
+                previous &&
+                previous.origin === root.origin &&
+                previous.pathname === window.location.pathname
+            ) {
+
+                const saved = sessionStorage.getItem("project-return");
+
+                if (saved && isOverview(new URL(saved))) {
+                    destination = new URL(saved);
+                }
+
+            }
+
+            sessionStorage.setItem("project-return", destination.href);
+
+        } catch (error) {
+            // Keep the default destination if storage is unavailable.
+        }
+
+        backLink.href = destination.href;
+
+    })();
+</script>
 </body>
 
 </html>
