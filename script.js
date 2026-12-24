@@ -235,7 +235,7 @@ project.year = project.year || "2026";
 project.details = project.details ||
     `${project.year}\nMaterials and dimensions\nAdditional project information`;
 
-    project.description =
+    project.description = project.description ||
         "This is a temporary project description. " +
         "The final text will introduce the artwork, its concept, " +
         "context and creative process.\n\n" +
