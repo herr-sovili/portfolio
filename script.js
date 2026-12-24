@@ -301,23 +301,97 @@ function buildProjectPage() {
         project.description || "";
 
 
-    // BOTTOM NAVIGATION
+   // BOTTOM NAVIGATION
 
-    const currentIndex = projects.indexOf(project);
+const returnPage = new URL(
+    document.getElementById("project-back")?.href || "work.html",
+    window.location.href
+);
 
-    const nextProject =
-        projects[(currentIndex + 1) % projects.length];
+const returnCategory = returnPage.searchParams.get("category");
+const pageName = returnPage.pathname.split("/").pop();
 
-    const nextLink = document.getElementById("next-project");
+const availableProjects = projects.filter(
+    item => item.type !== "decoration"
+);
+
+const featuredProjects = availableProjects.filter(
+    item => !item.visibility || item.visibility === "featured"
+);
+
+let nextCollection = featuredProjects;
+
+
+// ARCHIVE
+
+if (pageName === "archive.html") {
+
+    nextCollection = [...availableProjects].sort(
+        (a, b) => (parseInt(b.year, 10) || 0) -
+                  (parseInt(a.year, 10) || 0)
+    );
+
+}
+
+
+// CATEGORY
+
+else if (pageName === "work.html" && returnCategory) {
+
+    nextCollection = availableProjects.filter(
+        item => item.visibility !== "archive" &&
+        getProjectCategories(item).includes(returnCategory)
+    );
+
+}
+
+
+// HOMEPAGE
+
+else if (pageName === "" || pageName === "index.html") {
+
+    const homeProjects = availableProjects.filter(
+        item => item.homepage === true &&
+        item.visibility !== "archive"
+    );
+
+    nextCollection = homeProjects.length
+        ? homeProjects
+        : featuredProjects.filter(
+            item => ["painting", "drawing"].includes(
+                String(item.category).toLowerCase()
+            )
+        ).slice(0, 5);
+
+}
+
+
+// NEXT LINK
+
+const currentIndex = nextCollection.indexOf(project);
+
+const nextProject = nextCollection.length
+    ? nextCollection[(currentIndex + 1) % nextCollection.length]
+    : null;
+
+const nextLink = document.getElementById("next-project");
+
+if (nextProject && nextProject.id !== project.id) {
 
     nextLink.href =
         `project.html?id=${encodeURIComponent(nextProject.id)}`;
 
     nextLink.textContent = projectSettings.nextLabel;
 
-    document.querySelector(
-        ".project-navigation a:first-child"
-    ).textContent = projectSettings.homeLabel;
+} else {
+
+    nextLink.style.display = "none";
+
+}
+
+document.querySelector(
+    ".project-navigation a:first-child"
+).textContent = projectSettings.homeLabel;
 
 
  
