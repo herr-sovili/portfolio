@@ -1486,3 +1486,19 @@ body:not(:has(.carousel-stage:hover, #home-artwork:hover))
     width: 28px;
     height: 28px;
 }
+/* SMOOTH PAGE TRANSITIONS */
+
+@view-transition {
+    navigation: auto;
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+    animation-duration: 200ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    @view-transition {
+        navigation: none;
+    }
+}
