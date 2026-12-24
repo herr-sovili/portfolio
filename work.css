@@ -235,3 +235,12 @@
     font-size: clamp(13px, 1.25vw, 20px);
     letter-spacing: 0.5px;
 }
+/* CATEGORY PAGE HEADING */
+
+.category-heading {
+    font-family: var(--font-heading);
+    font-size: clamp(24px, 3vw, 42px);
+    font-weight: 600;
+    text-transform: none;
+    margin: 20px var(--page-margin, 5vw) 30px;
+}
