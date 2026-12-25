@@ -381,7 +381,6 @@ queueMicrotask(() => {
 
 });
 
-}
 if (project.descriptionHeading && descriptionElement) {
 
     const heading = document.createElement("h2");
