@@ -214,7 +214,7 @@ const newsTickerSettings = {
 
     enabled: true,
 
-    text: "STUDIO NEWS — PORTFOLIO IN PROGRESS",
+    text: "NEW WEBSITE – OLD AND NEW WORKS",
 
     speed: 25
 
