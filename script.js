@@ -1553,3 +1553,48 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
 });
+// ========================================
+// SHARED WEBSITE FOOTER
+// ========================================
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    let footer = document.querySelector(".site-footer");
+
+    if (!footer) {
+        footer = document.createElement("footer");
+        document.body.appendChild(footer);
+    }
+
+    footer.classList.add("site-footer", "portfolio-footer");
+
+    footer.innerHTML = `
+        <div class="footer-main">
+            <div class="footer-identity">
+                <a class="footer-name" href="./">Igor Sovilj</a>
+                <span>Visual Artist &amp; Designer</span>
+                <a href="mailto:hello@igorsovilj.com">hello@igorsovilj.com</a>
+                <a href="https://www.instagram.com/igorsbetrieb"
+                   target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+            </div>
+
+            <nav class="footer-menu" aria-label="Footer navigation">
+                <a href="./">Home</a>
+                <a href="work.html">Work</a>
+                <a href="index-of-work.html">Index</a>
+                <a href="archive.html">Archive</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+
+        <div class="footer-bottom">
+            <span>© ${new Date().getFullYear()} Igor Sovilj</span>
+
+            <div class="footer-legal">
+                <a href="impressum.html">Impressum</a>
+                <a href="privacy.html">Privacy Policy</a>
+            </div>
+        </div>
+    `;
+});
