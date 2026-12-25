@@ -75,18 +75,6 @@ const projects = [
         Even their eyes seem to belong to the same creature. Nothing reveals what came before, or what will happen next.`,
     },
              
-  
-  
-  // PROJECT4
-    {
-        id: "project-04",
-        title: "Project 04",
-        category: "Packaging",
-        visibility: "portfolio",
-        image: "https://picsum.photos/seed/packaging04/1200/900"
-    },
-
-
        
 
   // ARCHIVE-EN-VALISE
