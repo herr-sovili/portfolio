@@ -496,7 +496,7 @@ the portrait of Honeke and so on.`,
         category: "Design",
         tags: ["Illustration", "Packaging"],
         image: "images/tad/tad1.jpg",
-        year:"2022", 
+        year:"2019", 
 
      // Carousel
      
@@ -509,11 +509,13 @@ the portrait of Honeke and so on.`,
         "images/tad/tad6.jpg",
     ],
 
-     details:"2025–ongoing\nMixed media\nVarious dimensions",
+     details:"2019\nCollab with Mila Panic\nIllustration and editorial",
 
-        description: `The project began with a collection of inexpensive oval wooden panels I purchased second-hand. Originally intended for amateur 
-        decorative painting, these objects would typically find their way into kitchens and other domestic spaces, adorned with flowers, cheerful ornaments and comforting sayings.
-For me, painting these small objects has become both a personal commentary`,
+        description: `A chocolate bar and an exhibition catalogue might seem like an unlikely combination, yet both grew out of my collaboration with 
+        fellow artist Mila Panić. For her conceptual chocolate project, I created the illustration and packaging, and later contributed to the design of one of 
+        her exhibition catalogues. Working with other artists often leads me into unexpected territory. A seemingly ordinary object can become an artistic statement, 
+        and the boundaries between design and art become pleasantly blurred. These unconventional assignments are precisely what makes such collaborations so much fun.`,
+    
       autoplay: true
     },
 
