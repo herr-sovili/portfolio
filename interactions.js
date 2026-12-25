@@ -36,11 +36,6 @@ function buildColourPalette() {
 
     let selectedColour = "#FFFFFF";
 
-    try {
-        selectedColour = localStorage.getItem(
-            "featured-background"
-        ) || "#FFFFFF";
-    } catch (error) {}
 
     if (!paletteColours.some(
         item => item.colour === selectedColour
@@ -75,12 +70,6 @@ function buildColourPalette() {
 
             dot.setAttribute("aria-pressed", "true");
 
-            try {
-                localStorage.setItem(
-                    "featured-background",
-                    item.colour
-                );
-            } catch (error) {}
 
         });
 
