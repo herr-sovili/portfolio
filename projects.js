@@ -314,7 +314,7 @@ overlayRepeat: 1,
         "images/avakkarten/avakkarten8.jpg"
     ],
  
-  details: "2020-2022\various dimension\ nDigital art",
+  details: "2020-2022\nDigital collage, various dimensions",
 
         description: `My collaboration with Catherine Avak remains one of the most rewarding experiences in my design practice. Her creative vision and openness to experimentation gave rise 
         to numerous projects, including this series of collages, which became part of the visual language of the then newly established Menschenerfolg AG.
@@ -346,7 +346,7 @@ its visual narrative. Playful and expressive, the works represent a particularly
         "images/kolo/kolo6.jpg",
     ],
 
-    details: "2025\100 x 100cm\ nDigital drawing",
+    details: "2025\100 x 100cm\nDigital drawing",
 
         
         description:`Conceived as digital studies for future paintings, *Kolo* explores the traditional circular folk dances of the Balkans. 
@@ -420,7 +420,7 @@ The project remains open-ended, growing alongside my own experiences and evolvin
         "images/wandschmuck/wandschmuck8.jpg"
     ],
 
-      details: "2014 \ Research and Exhibition project\nMuseum der Dinge Berlin",
+      details: "2014 \nResearch and Exhibition project\nMuseum der Dinge Berlin",
 
         description: `Wandschmuck is a general term for art prints produced in extremely high runs, often glass framed and destined to serve as wall decoration in flats, hotel rooms and offices. 
         They had reached their peak popularity around 1860. Very popular were the copies of works of famous artists such as Michelangelo, but also depictions of children, family scenes, 
@@ -567,7 +567,7 @@ To this day, we do not hold hands in public, and our farewells at train stations
     For over a year, the project extended beyond the poster through daily Instagram posts under the hashtag #wederendungen. Individual illustrations were presented 
     alongside explanations and translations of the corresponding expressions, turning the poster into a playful exploration of language and its cultural peculiarities.
 
-    Visit the [Instagram Page here] (https://www.instagram.com/wederendungen) For further information and available products, visit my [online shop](ieb-shop.com)`,
+   Visit my [Instagram page](https://www.instagram.com/wederendungen). For further information and available products, visit my [online shop](https://ieb-shop.com).`,
 
     // Homepage
 
@@ -592,12 +592,7 @@ To this day, we do not hold hands in public, and our farewells at train stations
                 "images/wederendungen/wederendungen3.jpg"
             ]
         },
-        {
-            type: "text",
-            heading: "The creative process",
-            text: `This is an additional text block.
-                   I can place text anywhere between my images.`
-        },
+       
       {
             type: "row",
             images: [
@@ -609,11 +604,7 @@ To this day, we do not hold hands in public, and our farewells at train stations
             ]
         },
 
-       {
-            type: "text",
-            text: `This is an additional text block.
-                   it´s to continue explaining if needed.`
-        },
+      
       {
             type: "image",
             src: "images/wederendungen/wederendungen1.jpg",
@@ -679,13 +670,6 @@ Ino Varvariti`,
                 },
                 "images//hirschfeld/hirschfeld10.jpg"
             ]
-        },
-     
-  
-       {
-            type: "text",
-            text: `This is an additional text block.
-                   it´s to continue explaining if needed.`
         },
 
       {
