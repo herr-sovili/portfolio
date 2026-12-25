@@ -31,7 +31,7 @@ const interactionBricks = [
     {
         interaction: "palette",
         after: 5,
-        ratio: "2 / 1",
+        ratio: "3 / 1",
         enabled: true
     },
 
