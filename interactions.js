@@ -256,6 +256,7 @@ function buildWolfInteraction() {
     const homepage = document.getElementById("homepage");
 
     if (!homepage) return;
+    if (!document.querySelector('[data-interaction="wolf"]')) return;
 
     const category = new URLSearchParams(
         window.location.search
