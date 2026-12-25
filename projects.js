@@ -652,7 +652,7 @@ Ino Varvariti`,
 
     image: "images/hirschfeld/hirschfeld4.jpg",
     overlay: true,
-    overlayText: "Monument to the World´s First Homosexual Emancipation Movement",
+    overlayText: "Magnus Hirschfeld Working Group",
     overlayColor: "#ff5500",
     overlaySize: "160px",
     overlayPosition: "center",
