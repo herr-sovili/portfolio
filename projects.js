@@ -461,7 +461,7 @@ the portrait of Honeke and so on.`,
         title: "Label Art",
         category: "Design",
         tags: ["Illustration", "Packaging"],
-        image: "images/wine/wine1.jpg",
+        image: "images/wine/winestuttoaposto.jpg",
      images: [
         "images/wine/wine1.jpg",
         "images/wine/wine2.jpg",
@@ -473,7 +473,8 @@ the portrait of Honeke and so on.`,
         "images/wine/wine8.jpg",
         "images/wine/wine9.jpg",
         "images/wine/wine10.jpg",
-        "images/wine/wine11.jpg"
+        "images/wine/wine11.jpg",
+       "images/wine/winestuttoaposto.jpg"
     ],
 
      details:"2022–ongoing\nWine labels \nVarious dimensions",
