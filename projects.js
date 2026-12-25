@@ -477,7 +477,7 @@ the portrait of Honeke and so on.`,
        "images/wine/winestuttoaposto.jpg"
     ],
 
-     details:"2022–ongoing\nWine labels \nVarious dimensions",
+     details:"2020–2025\nWine labels \nVarious clients",
 
         description: `What I particularly enjoy about designing labels for wines and spirits is the opportunity to explore a different visual language with each project. For most of the works presented here, 
         I was responsible for the entire creative process, from illustration and typography — including custom-drawn letterforms — through to final artwork preparation and print production. The illustrations 
