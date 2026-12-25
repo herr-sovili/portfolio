@@ -552,19 +552,18 @@ the portrait of Honeke and so on.`,
     category: "Illustration",
     year: "2021",
     layout: "editorial",
-  details: "2015\nMaster's thesis\nArt in Context, UdK Berlin",
+  details: "2021\nIllustration, Poster,\nPersonal project",
 
-    descriptionHeading: "Artistic - political statements in the public space in Bosnia and Herzegovina 2010-2015",
+    descriptionHeading: "Over 250 German idioms illustrated",
     description: `Wederendungen is an illustration project inspired by Pieter Bruegel’s *Netherlandish Proverbs* and the German tradition of *Wimmelbilder*, or hidden-object 
     illustrations. It combines my love of illustration with my slightly nerdy fascination with all things language-related. The project took shape as a poster bringing together 
     over 250 German proverbs and idioms within a single urban scene. The setting is real: a street intersection in Berlin-Friedrichshain, where I used to have my studio. The characters, 
     however, are entirely fictional — with two exceptions.
 
-    For over a year, the project extended beyond the poster through daily Instagram posts under the hashtag #wederendungen. Individual illustrations were presented alongside explanations and translations of the corresponding expressions, turning the poster into a playful exploration of language and its cultural peculiarities.
+    For over a year, the project extended beyond the poster through daily Instagram posts under the hashtag #wederendungen. Individual illustrations were presented 
+    alongside explanations and translations of the corresponding expressions, turning the poster into a playful exploration of language and its cultural peculiarities.
 
     Visit the [Instagram Page here] (https://www.instagram.com/wederendungen) For further information and available products, visit my [online shop](ieb-shop.com)`,
-
-  
 
     // Homepage
 
