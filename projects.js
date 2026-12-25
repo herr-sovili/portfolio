@@ -687,7 +687,7 @@ Ino Varvariti`,
             images: [
                 {
                     src: "images/hirschfeld/hirschfeld9.jpg",
-                    caption: "drugi caption"
+                    caption: "The working group members and the professor Wolfgang Knapp"
                 },
                 "images//hirschfeld/hirschfeld10.jpg"
             ]
