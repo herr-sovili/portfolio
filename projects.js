@@ -227,8 +227,9 @@ const projects = [
     // NEITHER MIDWIVES
     {
         id: "neithermidwives",
-        title: "Neither Midwives, nor Border Guards nor Undertaker",
+        title: "Neither Midwives, nor Border Guards nor Undertakers",
         category: "Painting",
+        year:"2025",
         image: "images/neithermidwives/neithermidwives1.jpg",
 
       images: [
@@ -343,6 +344,7 @@ its visual narrative. Playful and expressive, the works represent a particularly
         id: "kolo",
         title: "Kolo",
         category: "Illustration",
+        year:"2025", 
         image: "images/kolo/kolo2.jpg",
 
      // Carousel
@@ -417,6 +419,7 @@ The project remains open-ended, growing alongside my own experiences and evolvin
         id: "wandschmuck",
         title: "Wandschmuck",
         category: "Curatorial",
+        year:"2014", 
         image: "images/wandschmuck/wandschmuck1.jpg",
       images: [
         "images/wandschmuck/wandschmuck1.jpg",
@@ -429,7 +432,7 @@ The project remains open-ended, growing alongside my own experiences and evolvin
         "images/wandschmuck/wandschmuck8.jpg"
     ],
 
-      details: "2014-now\ Research and Exhibition project",
+      details: "2014 \ Research and Exhibition project\nMuseum der Dinge Berlin",
 
         description: `Wandschmuck is a general term for art prints produced in extremely high runs, often glass framed and destined to serve as wall decoration in flats, hotel rooms and offices. 
         They had reached their peak popularity around 1860. Very popular were the copies of works of famous artists such as Michelangelo, but also depictions of children, family scenes, 
@@ -464,6 +467,7 @@ the portrait of Honeke and so on.`,
         id: "wines",
         title: "Label Art",
         category: "Design",
+        year:"2020",
         tags: ["Illustration", "Packaging"],
         image: "images/wine/winestuttoaposto.jpg",
      images: [
@@ -541,6 +545,14 @@ the portrait of Honeke and so on.`,
         "images/wenever/wenever3.jpg",
         
     ],
+
+    details:"2025\n100x100cm\nAcrylic on canvas",
+    description:`Even after more than a decade of living in Berlin, my partner and I remain shaped by our experiences of growing up in places where homosexuality was not 
+      merely stigmatised but actively suppressed. Public displays of affection between men were taboo, and the habit of withholding such gestures has become almost instinctive.
+To this day, we do not hold hands in public, and our farewells at train stations remain brief and kissless. The work forms part of a broader exploration of intimacy, 
+  physical affection and the lasting effects of social repression on the body. By drawing on personal experience, I seek to give an otherwise abstract discussion of 
+  social repression a human dimension. It is a reflection on how deeply cultural conditioning manifests itself in the seemingly insignificant gestures of everyday life — including those that never take place.`,
+    
       autoplay: true
     },
 
@@ -634,17 +646,28 @@ the portrait of Honeke and so on.`,
 
     id: "hirschfeld",
     title: "Monument to the World´s First Homosexual Emancipation Movement",
-    category: "Conceptual",
+    category: "Public Art",
     year: "2015",
     layout: "editorial",
-    details: "2015\nMaster's thesis\nArt in Context, UdK Berlin",
+    details: "2015\nArt in Public Space\n commissioned by LSVD Berlin",
 
-    descriptionHeading: "Artistic - political statements in the public space in Bosnia and Herzegovina 2010-2015",
-    description: `Developed alongside the written component of my master's thesis, *Archive-en-Valise* is a mobile archive designed for temporary, pop-up exhibitions in diverse settings. \ 
-    Its portable format is technically inspired by Marcel Duchamp’s *Boîte-en-valise*, while pursuing an entirely different conceptual approach. \
+    descriptionHeading: "Honouring Magnus Hirschfeld´s work",
+    description: `From 2014 to 2016 I was part of the team who built the Monument to the World´s First Homosexual Emancipation Movement in Tiergarten in Berlin. 
+    The monument was erected in the place where Magnus Hirschfeld, scholar and scientist, founded the ever first Institut for Sexual Studies during the Weimar Republic. 
+    Already in 1897 he was actively advocating the abolishment of the infamous Paragraph 175 that criminalized sexual intercourse between adults of the same sex. 
+Together with 8 other artists from China, Germany, Greece, Great Britain, Spain and Nepal and under the coordination of Wolfgang Knapp we worked on the concepts for 
+the monument and presented our results in December 2016 in HKW Berlin where a 9 head Jury chose the winning proposal. The selected monument was finally built and inaugurated in Fall 2017 in Berlin. 
 
-    The project grew out of my personal involvement in the activist scene in Bosnia and Herzegovina and a desire to preserve its collective memory. It also examines how independent activist \ 
-    and protest movements increasingly appropriated the language of contemporary art, employing performance and installation as forms of political expression in public space.`,
+Magnus Hirschfeld Working Group:
+Martin Binder
+Giannis Delagrammatikas
+Raju G.C.
+Sajana Joshi
+Malvina Panagiotidi
+Jonathan Ryall
+Igor Sovilj
+Xue Wang
+Ino Varvariti`,
 
     // Workpage cover
 
