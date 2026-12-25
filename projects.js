@@ -555,18 +555,23 @@ the portrait of Honeke and so on.`,
   details: "2015\nMaster's thesis\nArt in Context, UdK Berlin",
 
     descriptionHeading: "Artistic - political statements in the public space in Bosnia and Herzegovina 2010-2015",
-    description: `Developed alongside the written component of my master's thesis, *Archive-en-Valise* is a mobile archive designed for temporary, pop-up exhibitions in diverse settings. \ 
-    Its portable format is technically inspired by Marcel Duchamp’s *Boîte-en-valise*, while pursuing an entirely different conceptual approach. \
+    description: `Wederendungen is an illustration project inspired by Pieter Bruegel’s *Netherlandish Proverbs* and the German tradition of *Wimmelbilder*, or hidden-object 
+    illustrations. It combines my love of illustration with my slightly nerdy fascination with all things language-related. The project took shape as a poster bringing together 
+    over 250 German proverbs and idioms within a single urban scene. The setting is real: a street intersection in Berlin-Friedrichshain, where I used to have my studio. The characters, 
+    however, are entirely fictional — with two exceptions.
 
-    The project grew out of my personal involvement in the activist scene in Bosnia and Herzegovina and a desire to preserve its collective memory. It also examines how independent activist \ 
-    and protest movements increasingly appropriated the language of contemporary art, employing performance and installation as forms of political expression in public space.`,
+    For over a year, the project extended beyond the poster through daily Instagram posts under the hashtag #wederendungen. Individual illustrations were presented alongside explanations and translations of the corresponding expressions, turning the poster into a playful exploration of language and its cultural peculiarities.
+
+    Visit the [Instagram Page here] (https://www.instagram.com/wederendungen) For further information and available products, visit my [online shop](ieb-shop.com)`,
+
+  
 
     // Homepage
 
     image: "images/wederendungen/wederendungen2.jpg",
   coverVideo: "images/wederendungen/Wurstschatztest.mp4",
 
-    // PROJECT PAGE
+    // Project page
 
     content: [
         {
