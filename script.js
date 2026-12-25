@@ -334,29 +334,52 @@ if (descriptionElement) {
         .join("\n\n");
 }
 
-    // ITALICS IN PROJECT DESCRIPTIONS
+ // PROJECT TEXT FORMATTING
 
-if (descriptionElement) {
+queueMicrotask(() => {
 
-    const parts = descriptionElement.textContent.split(
-        /(\*[^*\n]+\*)/g
-    );
+    document.querySelectorAll(
+        "#project-description, .editorial-text p"
+    ).forEach(element => {
 
-    descriptionElement.replaceChildren(
-        ...parts.map((part, index) => {
+        const parts = element.textContent.split(
+            /(\[[^\]\n]+\]\(https?:\/\/[^\s)]+\)|\*\*[^*\n]+\*\*|\*[^*\n]+\*)/g
+        );
+
+        element.replaceChildren(...parts.map((part, index) => {
 
             if (index % 2 === 0) {
                 return document.createTextNode(part);
             }
 
+            const linkMatch = part.match(
+                /^\[([^\]\n]+)\]\((https?:\/\/[^\s)]+)\)$/
+            );
+
+            if (linkMatch) {
+                const link = document.createElement("a");
+                link.textContent = linkMatch[1];
+                link.href = linkMatch[2];
+                link.target = "_blank";
+                link.rel = "noopener noreferrer";
+                return link;
+            }
+
+            if (part.startsWith("**")) {
+                const bold = document.createElement("strong");
+                bold.textContent = part.slice(2, -2);
+                return bold;
+            }
+
             const italic = document.createElement("em");
-
             italic.textContent = part.slice(1, -1);
-
             return italic;
 
-        })
-    );
+        }));
+
+    });
+
+});
 
 }
 if (project.descriptionHeading && descriptionElement) {
