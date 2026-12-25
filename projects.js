@@ -645,13 +645,13 @@ To this day, we do not hold hands in public, and our farewells at train stations
     // General information
 
     id: "hirschfeld",
-    title: "Monument to the World´s First Homosexual Emancipation Movement",
+    title: "Magnus Hirschfeld WG",
     category: "Public Art",
     year: "2015",
     layout: "editorial",
     details: "2015\nArt in Public Space\n commissioned by LSVD Berlin",
 
-    descriptionHeading: "Honouring Magnus Hirschfeld´s work",
+    descriptionHeading: "Monument to the World´s First Homosexual Emancipation Movement",
     description: `From 2014 to 2016 I was part of the team who built the Monument to the World´s First Homosexual Emancipation Movement in Tiergarten in Berlin. 
     The monument was erected in the place where Magnus Hirschfeld, scholar and scientist, founded the ever first Institut for Sexual Studies during the Weimar Republic. 
     Already in 1897 he was actively advocating the abolishment of the infamous Paragraph 175 that criminalized sexual intercourse between adults of the same sex. 
@@ -692,14 +692,8 @@ Ino Varvariti`,
                 "images//hirschfeld/hirschfeld10.jpg"
             ]
         },
-        {
-            type: "text",
-            heading: "The creative process",
-            text: `This is an additional text block.
-                   I can place text anywhere between my images.`
-        },
-   
-
+     
+  
        {
             type: "text",
             text: `This is an additional text block.
@@ -712,31 +706,31 @@ Ino Varvariti`,
             images: [
                 {
                     src: "images/hirschfeld/hirschfeld2.jpg",
-                    caption: "jel i ovo treci caption"
+                    caption: "proposal sketches"
                 },
                {
                     src: "images/hirschfeld/hirschfeld3.jpg",
-                    caption: "onda je ovo cetvrti ili peti"
+                    caption: "proposal sketches"
                 },
                {
                     src: "images/hirschfeld/hirschfeld4.jpg",
-                    caption: "peti ili sesti"
+                    caption: "CALLA - the winning proposal"
                 },
                {
                     src: "images/hirschfeld/hirschfeld5.jpg",
-                    caption: "peti ili sesti"
+                    caption: "proposal sketches"
                 },
                 {
                     src: "images/hirschfeld/hirschfeld6.jpg",
-                    caption: "peti ili sesti"
+                    caption: "proposal sketch by J.Ryall, one of my personal favorites"
                 },
                {
                     src: "images/hirschfeld/hirschfeld7.jpg",
-                    caption: "peti ili sesti"
+                    caption: "exhbition view"
                 },
                {
                     src: "images/hirschfeld/hirschfeld8.jpg",
-                    caption: "peti ili sesti"
+                    caption: "exhbition view"
                 },
             ]
         },
