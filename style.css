@@ -1514,3 +1514,11 @@ body:not(:has(.carousel-stage:hover, #home-artwork:hover))
 .project-description-heading + #project-description {
     margin-top: 0;
 }
+/* PROJECT TEXT LINKS */
+
+#project-description a,
+.editorial-text p a {
+    color: var(--accent, #ff5000);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
